@@ -1,8 +1,8 @@
-# Chapter 3: Transitioning to Self-Management
+# Chapter 7: Transitioning to Self-Management
 
 Replacing a management company, transferring records, establishing banking controls, and maintaining contractual continuity
 
-## 3.1 Introduction
+## 7.1 Introduction
 
 Transitioning a homeowners association (HOA) from professional management to self-management is a significant operational change. Although a management company may perform administrative, financial, and maintenance coordination functions, the association’s board of directors remains responsible for overseeing those functions.
 
@@ -24,7 +24,7 @@ A successful transition must address four essential responsibilities:
 
 This chapter establishes a practical transition framework designed primarily for Minnesota common-interest communities, with principles applicable to associations in other jurisdictions.
 
-## 3.2 Understanding the Self-Management Model
+## 7.2 Understanding the Self-Management Model
 
 Self-management is an organizational model in which a homeowners association retains direct control over its administrative, financial, and operational functions rather than delegating comprehensive administration to a third-party management company.
 
@@ -34,7 +34,7 @@ Under this model, the association functions as an independent organization suppo
 
 The fundamental distinction between professional management and self-management is not who performs the work, but who controls the administrative infrastructure, financial processes, organizational knowledge, and operational decision-making.
 
-### 3.2.1 Principles of Self-Management
+### 7.2.1 Principles of Self-Management
 
 An effective self-management model should be founded upon the following organizational principles:
 
@@ -49,7 +49,7 @@ An effective self-management model should be founded upon the following organiza
 
 These principles establish self-management as a structured organizational model rather than an informal arrangement among volunteers.
 
-### 3.2.2 Governance, Administration, and Service Delivery
+### 7.2.2 Governance, Administration, and Service Delivery
 
 A sustainable association distinguishes between three fundamental organizational functions: governance, administration, and service delivery.
 
@@ -67,7 +67,7 @@ For example, the board may authorize a landscaping contract, an administrator ma
 
 Delegating administrative or operational responsibilities does not relieve the board of its oversight obligations. Likewise, performing administrative work does not independently grant an individual the authority to establish policy or exercise powers reserved to the board or membership.
 
-### 3.2.3 Organizational Structure
+### 7.2.3 Organizational Structure
 
 A self-managed association should establish an organizational structure that reflects its governing documents, statutory obligations, financial resources, and operational requirements.
 
@@ -91,7 +91,7 @@ This structure is illustrative rather than mandatory. An association may combine
 
 Not every organizational responsibility requires a separate position. Smaller associations may assign multiple compatible responsibilities to one individual, provided appropriate safeguards exist to prevent conflicts of interest, excessive concentration of authority, and inadequate financial oversight.
 
-### 3.2.4 Defining Roles and Responsibilities
+### 7.2.4 Defining Roles and Responsibilities
 
 One of the most important components of self-management is the formal assignment of organizational responsibilities.
 
@@ -116,7 +116,7 @@ When that individual leaves the position, the responsibility, procedures, record
 
 This approach reduces dependence on individual personalities and establishes consistent expectations across successive boards.
 
-### 3.2.5 Delegation of Authority
+### 7.2.5 Delegation of Authority
 
 Delegation allows an association to distribute its workload without requiring the full board to participate in every routine administrative decision.
 
@@ -141,7 +141,7 @@ The board should also avoid unnecessary involvement in routine activities that h
 
 Effective delegation establishes a balance between operational efficiency and organizational accountability.
 
-### 3.2.6 Volunteer Participation
+### 7.2.6 Volunteer Participation
 
 Volunteer participation allows homeowners to contribute their knowledge, experience, time, and professional expertise toward the operation and improvement of their community.
 
@@ -168,7 +168,7 @@ A sustainable volunteer program recognizes that homeowners have employment oblig
 
 The association should not establish essential operating functions that depend indefinitely on the unpaid availability of a single individual.
 
-### 3.2.7 Compensated Administrative and Operational Services
+### 7.2.7 Compensated Administrative and Operational Services
 
 Self-management does not necessarily require all administrative and operational work to be performed without compensation.
 
@@ -218,7 +218,7 @@ All compensated services should be supported by written descriptions of responsi
 
 Compensation should serve a legitimate organizational need rather than create a financial entitlement associated with holding an elected position.
 
-### 3.2.8 Selective Use of Professional Service Providers
+### 7.2.8 Selective Use of Professional Service Providers
 
 Self-management should not be interpreted as an obligation to eliminate outside professional assistance.
 
@@ -243,7 +243,7 @@ This approach allows the association to evaluate each service independently, est
 
 Professional advisers provide expertise, but their recommendations do not replace the decision-making authority of the board or membership.
 
-### 3.2.9 Comparing Management Models
+### 7.2.9 Comparing Management Models
 
 Associations are not limited to a choice between comprehensive professional management and entirely volunteer-based administration.
 
@@ -265,7 +265,7 @@ For smaller associations, a hybrid self-management model may provide a practical
 
 The appropriate model should be determined by the association's actual requirements rather than an assumption that either professional management or volunteer administration is inherently superior.
 
-### 3.2.10 Association Ownership and Organizational Independence
+### 7.2.10 Association Ownership and Organizational Independence
 
 A defining principle of self-management is that the association retains control over the infrastructure necessary to conduct its affairs.
 
@@ -290,7 +290,7 @@ An individual leaving an association position should be able to surrender admini
 
 This principle is equally valuable for professionally managed associations. Engaging an external service provider should not require surrendering control over the association's institutional knowledge or essential operational infrastructure.
 
-### 3.2.11 Financial and Operational Sustainability
+### 7.2.11 Financial and Operational Sustainability
 
 The financial objective of self-management is to maximize the value delivered to homeowners while maintaining adequate administrative capacity, financial controls, service quality, and long-term property maintenance.
 
@@ -316,7 +316,7 @@ Financial savings should result from improved organizational efficiency, appropr
 
 Savings should not be achieved by neglecting maintenance, weakening financial controls, disregarding legal obligations, or transferring unreasonable workloads to homeowners.
 
-### 3.2.12 Self-Management as an Institutional Model
+### 7.2.12 Self-Management as an Institutional Model
 
 Self-management should be designed as a permanent organizational capability rather than a temporary initiative associated with a particular board or group of homeowners.
 
@@ -332,7 +332,7 @@ The association may delegate work, purchase professional expertise, compensate i
 
 A sustainable homeowners association is managed through its organizational systems, governed through its established authority, and accountable to its membership.
 
-## 3.3 Authorizing the Transition
+## 7.3 Authorizing the Transition
 
 Transitioning to self-management is a formal organizational decision that changes how the association administers its financial, operational, and administrative responsibilities. It is not simply the termination of a management agreement or the elimination of a recurring management expense.
 
@@ -350,7 +350,7 @@ Before implementing a self-management model, the association should establish:
 
 The objective is to ensure that self-management is adopted through legitimate governance procedures and implemented through a controlled organizational process.
 
-### 3.3.1 Establishing Legal Authority
+### 7.3.1 Establishing Legal Authority
 
 The authority to transition to self-management originates from applicable law and the association's governing documents.
 
@@ -384,7 +384,7 @@ Similarly, the association should not assume that self-management may be impleme
 
 Where the governing authority is unclear, the association should obtain independent legal advice before proceeding.
 
-### 3.3.2 Distinguishing Board Authority from Membership Authority
+### 7.3.2 Distinguishing Board Authority from Membership Authority
 
 An association's board of directors generally exercises the organizational powers assigned to it through applicable law and the governing documents. However, certain decisions may be reserved to the membership or require additional approval.
 
@@ -412,7 +412,7 @@ Likewise, a membership vote supporting self-management does not necessarily elim
 
 A properly authorized transition preserves the existing constitutional and organizational relationship between the membership and its elected representatives.
 
-### 3.3.3 Homeowner-Initiated Transition Proposals
+### 7.3.3 Homeowner-Initiated Transition Proposals
 
 A proposal to transition to self-management may originate from the board of directors, individual homeowners, a homeowner committee, or a broader membership initiative.
 
@@ -442,7 +442,7 @@ A homeowner's participation in developing a transition proposal does not indepen
 
 The proposal establishes a basis for organizational consideration. Formal authorization must still occur through the appropriate governing authority.
 
-### 3.3.4 Evaluating Organizational Readiness
+### 7.3.4 Evaluating Organizational Readiness
 
 Before committing to self-management, the association should determine whether it possesses, or can reasonably obtain, the resources necessary to administer its affairs.
 
@@ -468,7 +468,7 @@ The association does not need to possess every capability internally. Identified
 
 However, each essential function should have an identified operating solution before the outgoing management company's responsibilities end.
 
-### 3.3.5 Financial Feasibility and Business Case
+### 7.3.5 Financial Feasibility and Business Case
 
 The decision to adopt self-management should be supported by a documented financial and operational business case.
 
@@ -505,7 +505,7 @@ The financial business case should consider:
 
 The purpose of the business case is to determine whether the proposed operating model provides greater organizational value without compromising essential services, legal compliance, or long-term financial stability.
 
-### 3.3.6 Formal Board Resolution
+### 7.3.6 Formal Board Resolution
 
 When the board possesses the necessary authority, the decision to transition to self-management should be documented through a formal board resolution adopted in accordance with applicable meeting and voting requirements.
 
@@ -533,7 +533,7 @@ The board should distinguish between authorizing the transition and authorizing 
 
 A general transition resolution should not be interpreted as unlimited spending authority or unrestricted delegation of board powers.
 
-### 3.3.7 Membership Authorization and Community Support
+### 7.3.7 Membership Authorization and Community Support
 
 Even when the board possesses sufficient legal authority to adopt self-management without a membership vote, obtaining meaningful homeowner support may strengthen the legitimacy and sustainability of the transition.
 
@@ -560,7 +560,7 @@ Membership support does not require unanimous agreement. Homeowners may reasonab
 
 The board should evaluate those concerns fairly and communicate the rationale for its decisions without treating disagreement as opposition to the community itself.
 
-### 3.3.8 Establishing a Transition Committee
+### 7.3.8 Establishing a Transition Committee
 
 The board should consider establishing a temporary transition committee to coordinate the organizational activities necessary to implement self-management.
 
@@ -599,7 +599,7 @@ The committee exists to support the transition rather than establish a parallel 
 
 The board remains responsible for supervising the committee and reviewing its recommendations.
 
-### 3.3.9 Establishing a Transition Charter
+### 7.3.9 Establishing a Transition Charter
 
 Once the transition has been formally authorized, the association should establish a written transition charter.
 
@@ -624,7 +624,7 @@ The transition charter should be maintained as an active organizational document
 
 Changes to the schedule, scope, financial requirements, or assigned responsibilities should be documented and approved by the appropriate authority.
 
-### 3.3.10 Management Company-Initiated Termination
+### 7.3.10 Management Company-Initiated Termination
 
 Not every transition to self-management begins with an association's voluntary decision to terminate its management agreement.
 
@@ -654,7 +654,7 @@ Where time permits, the association should compare available alternatives and de
 
 Where immediate administrative assistance is necessary, the board may consider temporary professional services while developing a permanent operating structure.
 
-### 3.3.11 Governing Document Amendments and Policy Development
+### 7.3.11 Governing Document Amendments and Policy Development
 
 A transition to self-management may reveal weaknesses or ambiguities in governing documents originally developed under a professionally managed operating model.
 
@@ -698,7 +698,7 @@ The transition should not be used to introduce unrelated restrictions, expand bo
 
 Governance reforms should strengthen institutional accountability and provide the organizational foundation necessary for sustainable self-management.
 
-### 3.3.12 Transition Authorization and Readiness Review
+### 7.3.12 Transition Authorization and Readiness Review
 
 Before proceeding from organizational planning to full implementation, the board should conduct a formal readiness review.
 
@@ -731,7 +731,7 @@ The readiness review is not a declaration that the association has successfully 
 
 Where contractual deadlines require immediate action, the association should distinguish between essential readiness requirements and activities that may be completed during implementation.
 
-### 3.3.13 Organizational Accountability During the Transition
+### 7.3.13 Organizational Accountability During the Transition
 
 Throughout the transition, the board remains responsible for exercising its governing authority, protecting association assets, supervising delegated activities, and maintaining compliance with applicable obligations.
 
@@ -747,7 +747,7 @@ Authorizing self-management establishes the association's commitment to institut
 
 Once the transition has been properly authorized, the association may proceed with the contractual termination or conclusion of its existing management arrangement and the controlled transfer of administrative responsibilities.
 
-## ## 3.4 Terminating the Management Agreement
+## ## 7.4 Terminating the Management Agreement
 
 A management agreement establishes a contractual relationship through which an association delegates specified administrative, financial, and operational responsibilities to an external service provider.
 
@@ -768,7 +768,7 @@ The primary objectives of terminating a management agreement are to:
 
 The termination should be conducted professionally, documented thoroughly, and supervised by the association's board of directors.
 
-### 3.4.1 Understanding the Management Agreement
+### 7.4.1 Understanding the Management Agreement
 
 Before issuing a termination notice, the association should obtain and review the complete executed management agreement, including amendments, extensions, supplemental agreements, fee schedules, and incorporated service provisions.
 
@@ -803,7 +803,7 @@ The executed agreement establishes the contractual obligations of both parties.
 
 Where the agreement is ambiguous, incomplete, or disputed, the association should obtain independent legal advice before taking actions that could create unnecessary contractual liability.
 
-### 3.4.2 Methods of Terminating a Management Agreement
+### 7.4.2 Methods of Terminating a Management Agreement
 
 Management agreements may conclude through several contractual mechanisms.
 
@@ -827,7 +827,7 @@ When termination without cause or nonrenewal is available, the association may d
 
 The decision should be based on contractual rights, financial consequences, operational risks, and the association's long-term interests.
 
-### 3.4.3 Documenting Management Performance and Contractual Concerns
+### 7.4.3 Documenting Management Performance and Contractual Concerns
 
 When the decision to terminate a management agreement is influenced by concerns regarding management performance, the association should preserve relevant documentation.
 
@@ -858,7 +858,7 @@ Termination of the management relationship and investigation of historical perfo
 
 The association should not unnecessarily delay a lawful and operationally necessary transition solely because historical concerns remain unresolved.
 
-### 3.4.4 Formal Written Notice
+### 7.4.4 Formal Written Notice
 
 Termination notice should be prepared in accordance with the management agreement and any applicable legal requirements.
 
@@ -895,7 +895,7 @@ Unless required by the circumstances or advised by legal counsel, the terminatio
 
 The primary purpose of the notice is to establish the contractual conclusion of the management relationship and initiate an orderly transition.
 
-### 3.4.5 Establishing the Termination Timeline
+### 7.4.5 Establishing the Termination Timeline
 
 The contractual termination date represents an important milestone, but it should not be treated as the only deadline associated with the transition.
 
@@ -926,7 +926,7 @@ A management company's final accounting, records delivery, or resolution of outs
 
 The association should establish a process for managing those continuing obligations without unnecessarily delaying independent operations.
 
-### 3.4.6 Transition Coordination and Communication
+### 7.4.6 Transition Coordination and Communication
 
 The board should designate an authorized representative to coordinate the contractual separation.
 
@@ -954,7 +954,7 @@ This coordination protocol should not restrict homeowners from independently exe
 
 The association should preserve transition correspondence in association-controlled systems rather than relying exclusively on personal email accounts or the outgoing management company's communication platform.
 
-### 3.4.7 Preservation of Association Records
+### 7.4.7 Preservation of Association Records
 
 Before the management relationship concludes, the association should formally identify the records necessary to preserve its institutional knowledge and continue its operations.
 
@@ -986,7 +986,7 @@ Where litigation, insurance claims, contractual disputes, or other legal proceed
 
 The detailed inventory, transfer, verification, and acceptance of association records are addressed in Section 3.5.
 
-### 3.4.8 Identifying Management Company Dependencies
+### 7.4.8 Identifying Management Company Dependencies
 
 An association may become operationally dependent on a management company through years of delegated administration.
 
@@ -1018,7 +1018,7 @@ The association should avoid replacing one centralized management dependency wit
 
 The objective is to transfer organizational capabilities into association-controlled systems rather than merely transfer responsibilities between individuals.
 
-### 3.4.9 Financial Protection During the Notice Period
+### 7.4.9 Financial Protection During the Notice Period
 
 The period between termination notice and contractual expiration requires particular financial oversight.
 
@@ -1049,7 +1049,7 @@ Any modification of existing financial authority should be documented and commun
 
 Additional financial safeguards should protect association assets without preventing the payment of legitimate obligations or disrupting essential services.
 
-### 3.4.10 Protecting Reserve Funds and Investments
+### 7.4.10 Protecting Reserve Funds and Investments
 
 Reserve funds and investment accounts require particular attention during a management transition because they may involve maturity restrictions, automatic renewal provisions, withdrawal penalties, or administrative access limitations.
 
@@ -1090,7 +1090,7 @@ Maintaining liquidity does not authorize the use of restricted reserve funds for
 
 Long-term reserve administration and investment controls are addressed in Section 3.6.
 
-### 3.4.11 Reviewing Outstanding Financial Obligations
+### 7.4.11 Reviewing Outstanding Financial Obligations
 
 Before the management agreement concludes, the association should obtain a comprehensive inventory of outstanding financial obligations.
 
@@ -1130,7 +1130,7 @@ Likewise, legitimate obligations should not be withheld solely because the manag
 
 The objective is to establish a verified financial position and prevent both improper payments and unintended defaults.
 
-### 3.4.12 Reviewing Third-Party Contracts and Relationships
+### 7.4.12 Reviewing Third-Party Contracts and Relationships
 
 Terminating a management agreement does not necessarily terminate the association's agreements with third-party vendors.
 
@@ -1161,7 +1161,7 @@ Each contract should be evaluated independently according to its terms, performa
 
 Detailed contract evaluation and procurement procedures are addressed in Section 3.7.
 
-### 3.4.13 Maintaining Essential Services
+### 7.4.13 Maintaining Essential Services
 
 The termination of a management agreement should not interrupt services necessary to protect property, homeowner safety, financial stability, or legal compliance.
 
@@ -1194,7 +1194,7 @@ The board should not assume that a service will continue merely because a vendor
 
 Continuity should be verified through direct communication, contractual documentation, and confirmation of administrative responsibilities.
 
-### 3.4.14 Transferring Outstanding Administrative Matters
+### 7.4.14 Transferring Outstanding Administrative Matters
 
 At the time of termination, the management company may be administering numerous matters that have not yet been resolved.
 
@@ -1241,7 +1241,7 @@ Homeowners should not be unnecessarily required to resubmit information already 
 
 Administrative continuity requires preserving the history and status of each matter through the organizational transition.
 
-### 3.4.15 Operational Cutover
+### 7.4.15 Operational Cutover
 
 Operational cutover is the point at which the association assumes primary responsibility for the administrative functions previously performed by the management company.
 
@@ -1268,7 +1268,7 @@ Where both the outgoing management company and successor administrators temporar
 
 The association should document the completion of operational cutover and identify any remaining activities that require cooperation from the outgoing management company.
 
-### 3.4.16 Revoking Delegated Authority and Administrative Access
+### 7.4.16 Revoking Delegated Authority and Administrative Access
 
 Once the management company's contractual authority concludes, the association should review and discontinue access that is no longer necessary or authorized.
 
@@ -1300,7 +1300,7 @@ Any continuing access required for final accounting, records transfer, or other 
 
 The objective is to ensure that the association maintains exclusive control over its ongoing operations while allowing legitimate transition obligations to be completed.
 
-### 3.4.17 Final Financial Accounting
+### 7.4.17 Final Financial Accounting
 
 The outgoing management company should provide the final financial accounting required by the management agreement and applicable law.
 
@@ -1336,7 +1336,7 @@ Where financial records are incomplete or material discrepancies exist, the asso
 
 The scope of that review should reflect the association's financial circumstances, identified risks, contractual requirements, and applicable legal obligations.
 
-### 3.4.18 Independent Review and Historical Accountability
+### 7.4.18 Independent Review and Historical Accountability
 
 The conclusion of a management agreement provides an opportunity to evaluate the association's historical administrative and financial practices.
 
@@ -1380,7 +1380,7 @@ The association should evaluate the probable financial benefit, evidentiary supp
 
 Historical accountability should be based on documented evidence and the association's interests rather than personal disagreements with former directors, administrators, or service providers.
 
-### 3.4.19 Managing Disputed Charges and Outstanding Claims
+### 7.4.19 Managing Disputed Charges and Outstanding Claims
 
 Termination may result in disagreements concerning final management fees, transition charges, records transfer expenses, early termination penalties, reimbursements, or other contractual obligations.
 
@@ -1407,7 +1407,7 @@ The completion of a records transfer or administrative transition should not aut
 
 Likewise, the association should not represent that it possesses a valid claim until the relevant facts, contractual provisions, and legal requirements have been appropriately evaluated.
 
-### 3.4.20 Formal Transition Closeout
+### 7.4.20 Formal Transition Closeout
 
 The termination process should conclude with a documented transition closeout review.
 
@@ -1439,7 +1439,7 @@ Administrative closeout should be distinguished from a legal settlement or relea
 
 The association may achieve operational independence while continuing to address outstanding matters involving the former management company.
 
-### 3.4.21 Management Agreement Termination Checklist
+### 7.4.21 Management Agreement Termination Checklist
 
 #### Contractual Authorization
 
@@ -1511,7 +1511,7 @@ The checklist should be adapted to reflect the association's contractual require
 
 Completion of every checklist item may not be possible before the contractual termination date. Outstanding items should remain actively managed according to their significance and potential organizational impact.
 
-### 3.4.22 Termination as Organizational Independence
+### 7.4.22 Termination as Organizational Independence
 
 The conclusion of a management agreement should represent more than the replacement of an external service provider.
 
@@ -1527,7 +1527,7 @@ The association may delegate administrative responsibilities, purchase professio
 
 The successful termination of a management agreement is therefore measured not merely by the expiration of the contract, but by the association's demonstrated ability to continue operating as an independent organization.
 
-## 3.5 Transferring Association Records
+## 7.5 Transferring Association Records
 
 Association records represent the institutional memory of a homeowners association. They document its legal foundation, financial transactions, contractual obligations, property maintenance, homeowner relationships, governance decisions, and historical operating practices.
 
@@ -1549,7 +1549,7 @@ An effective records transition should accomplish the following objectives:
 
 The association should treat its records as organizational assets requiring defined ownership, administrative oversight, security, accessibility, and long-term preservation.
 
-### 3.5.1 Legal Authority and Records Ownership
+### 7.5.1 Legal Authority and Records Ownership
 
 The association should establish its rights and responsibilities concerning records maintained by its management company, officers, directors, committees, employees, and other service providers.
 
@@ -1583,7 +1583,7 @@ The association should distinguish between:
 
 Where ownership, access rights, or transfer obligations are disputed, the association should obtain independent legal advice.
 
-### 3.5.2 Establishing Records Custodianship
+### 7.5.2 Establishing Records Custodianship
 
 Every association should establish formal responsibility for the administration and preservation of its records.
 
@@ -1611,7 +1611,7 @@ Additional custodians may be designated for specialized records, including finan
 
 The association should maintain sufficient oversight and backup access to ensure that no individual becomes the sole holder of essential organizational information.
 
-### 3.5.3 Establishing the Records Transfer Scope
+### 7.5.3 Establishing the Records Transfer Scope
 
 Before transferring records, the association should identify every location in which association information may be maintained.
 
@@ -1642,7 +1642,7 @@ Certain information may exist only in email correspondence, accounting systems, 
 
 A complete records transfer requires identifying these separate information sources and determining the appropriate method for recovering association records from each source.
 
-### 3.5.4 Comprehensive Records Inventory
+### 7.5.4 Comprehensive Records Inventory
 
 The association should establish a comprehensive records inventory before beginning the transfer process.
 
@@ -1687,7 +1687,7 @@ The absence of records within a particular category should be investigated rathe
 
 Where applicable, the association should request records covering the full available history of its operations, subject to lawful retention schedules and contractual obligations.
 
-### 3.5.5 Formal Records Preservation and Transfer Request
+### 7.5.5 Formal Records Preservation and Transfer Request
 
 The association should issue a written records preservation and transfer request to the outgoing management company and other relevant custodians.
 
@@ -1715,7 +1715,7 @@ A records preservation request does not necessarily establish an unlimited oblig
 
 The association should retain copies of its requests, management company responses, delivery confirmations, and related correspondence.
 
-### 3.5.6 Transferring Electronic Records and Structured Data
+### 7.5.6 Transferring Electronic Records and Structured Data
 
 Electronic records should be transferred in formats that preserve their informational value and allow the association to independently administer its operations.
 
@@ -1756,7 +1756,7 @@ Proprietary software and database structures may be subject to licensing or cont
 
 The objective is information portability rather than ownership of the management company's software.
 
-### 3.5.7 Transferring Information from HOA Management Platforms
+### 7.5.7 Transferring Information from HOA Management Platforms
 
 Modern management companies frequently administer multiple organizational functions through centralized HOA management platforms.
 
@@ -1790,7 +1790,7 @@ The transfer should preserve available associations between records, including p
 
 Where particular information cannot be exported, the outgoing management company should be requested to identify the limitation and explain available alternatives.
 
-### 3.5.8 Preserving Historical Correspondence
+### 7.5.8 Preserving Historical Correspondence
 
 Historical correspondence is frequently one of the most overlooked components of an association's institutional memory.
 
@@ -1829,7 +1829,7 @@ The association should avoid relying exclusively on printed emails, screenshots,
 
 Records involving personal communications, proprietary management company information, privileged material, or unrelated third-party information should be evaluated according to applicable legal and confidentiality requirements.
 
-### 3.5.9 Preserving Historical Governance Decisions
+### 7.5.9 Preserving Historical Governance Decisions
 
 One of the most important purposes of records management is preserving the association's historical decisions.
 
@@ -1875,7 +1875,7 @@ Its validity and continuing applicability should be evaluated according to the o
 
 Preserving historical decisions helps prevent future boards from unintentionally reversing established commitments, applying inconsistent standards, or recreating previously resolved administrative disputes.
 
-### 3.5.10 Records Transfer Register
+### 7.5.10 Records Transfer Register
 
 The association should establish a formal records transfer register to track information requested from the outgoing management company and other custodians.
 
@@ -1917,7 +1917,7 @@ The association may use standardized transfer status classifications.
 
 The register should remain active until outstanding records matters have been resolved or formally assigned for continuing review.
 
-### 3.5.11 Secure Records Transfer
+### 7.5.11 Secure Records Transfer
 
 Association records may contain sensitive financial, personal, contractual, and legal information.
 
@@ -1946,7 +1946,7 @@ The association should establish separate handling procedures for legally privil
 
 Where necessary, particular records may be transferred directly to authorized legal counsel, accountants, or other qualified professionals.
 
-### 3.5.12 Preserving Original Records and Data Integrity
+### 7.5.12 Preserving Original Records and Data Integrity
 
 Transferred records should be preserved in their original form before being reorganized, converted, renamed, redacted, or imported into replacement systems.
 
@@ -1972,7 +1972,7 @@ Where an original record requires correction, the association should preserve th
 
 Financial records should be corrected through appropriate accounting procedures that preserve an understandable audit trail.
 
-### 3.5.13 Verification and Completeness
+### 7.5.13 Verification and Completeness
 
 Receipt of association records does not establish that a records transfer is complete.
 
@@ -2010,7 +2010,7 @@ Examples of verification activities include:
 
 The association should document verification results and identified deficiencies in the records transfer register.
 
-### 3.5.14 Financial Records Verification
+### 7.5.14 Financial Records Verification
 
 Financial records require particular attention because the association must establish a reliable opening financial position for its independent administrative systems.
 
@@ -2059,7 +2059,7 @@ Where significant deficiencies exist, the association should obtain appropriate 
 
 Detailed banking and financial control procedures are addressed in Section 3.6.
 
-### 3.5.15 Managing Missing, Incomplete, or Unavailable Records
+### 7.5.15 Managing Missing, Incomplete, or Unavailable Records
 
 The association may discover that certain historical records are incomplete, unavailable, unreadable, or missing.
 
@@ -2091,7 +2091,7 @@ The association should not create replacement historical records that falsely re
 
 Significant unresolved records deficiencies should be reported to the board and assigned for continuing investigation or corrective action.
 
-### 3.5.16 Formal Records Acceptance
+### 7.5.16 Formal Records Acceptance
 
 The association should establish acceptance criteria before declaring a records transfer complete.
 
@@ -2129,7 +2129,7 @@ Records acceptance should not automatically constitute a release of the outgoing
 
 The board should distinguish between accepting particular records for operational purposes and acknowledging complete satisfaction of all contractual transfer requirements.
 
-### 3.5.17 Establishing an Association-Controlled Digital Archive
+### 7.5.17 Establishing an Association-Controlled Digital Archive
 
 A self-managed association should establish a centralized digital archive under association-controlled accounts.
 
@@ -2167,7 +2167,7 @@ The association should favor technology platforms that permit information portab
 
 The replacement system should not recreate the same information dependency that existed under the outgoing management company.
 
-### 3.5.18 Recommended Digital Archive Structure
+### 7.5.18 Recommended Digital Archive Structure
 
 The association should establish a logical records classification structure that remains consistent across successive boards.
 
@@ -2247,7 +2247,7 @@ Directory names alone do not establish adequate information security. Appropriat
 
 Administrative credentials and sensitive recovery information should be maintained in a separate secure credential-management system.
 
-### 3.5.19 Document Naming and Metadata Standards
+### 7.5.19 Document Naming and Metadata Standards
 
 Consistent document naming improves records accessibility and reduces dependence on individual knowledge.
 
@@ -2289,7 +2289,7 @@ Document identifiers should remain stable even when records are moved or renamed
 
 Sensitive personal information should not be unnecessarily included in filenames or metadata visible to unauthorized individuals.
 
-### 3.5.20 Document Version Control
+### 7.5.20 Document Version Control
 
 Association documents may undergo multiple revisions before approval or implementation.
 
@@ -2323,7 +2323,7 @@ Version control should allow administrators to answer both of the following ques
 
 Both questions are necessary for consistent governance and historical accountability.
 
-### 3.5.21 Complete Document Visibility with Controlled Disclosure
+### 7.5.21 Complete Document Visibility with Controlled Disclosure
 
 Transparency does not necessarily require unrestricted access to every association record.
 
@@ -2367,7 +2367,7 @@ For example, a restricted legal matter may be identified by an administrative re
 
 The objective is to establish maximum lawful visibility into the association's records without unnecessarily exposing protected information.
 
-### 3.5.22 Homeowner Records Access and Disclosure
+### 7.5.22 Homeowner Records Access and Disclosure
 
 The association should establish a standardized process through which homeowners may locate records and request access to information.
 
@@ -2409,7 +2409,7 @@ Administrative policies should not create unnecessary barriers to lawful homeown
 
 Records access should be administered consistently regardless of a homeowner's relationship with the board, participation in association affairs, criticism of management practices, or position on governance matters.
 
-### 3.5.23 Redaction and Confidentiality Management
+### 7.5.23 Redaction and Confidentiality Management
 
 Redaction allows an association to provide appropriate access to records while protecting information that should not be disclosed.
 
@@ -2452,7 +2452,7 @@ Complex or disputed disclosure determinations should be referred to qualified le
 
 Redaction should protect legitimate confidentiality interests rather than prevent homeowners from evaluating authorized association activities.
 
-### 3.5.24 Records Access Governance
+### 7.5.24 Records Access Governance
 
 Records access should be administered according to organizational responsibilities and lawful access rights.
 
@@ -2485,7 +2485,7 @@ Access permissions should be reviewed when:
 
 The association should maintain an access register documenting authorized individuals, assigned roles, approval authority, effective dates, and access removal.
 
-### 3.5.25 Records Retention and Lawful Disposal
+### 7.5.25 Records Retention and Lawful Disposal
 
 The association should establish a written records retention policy identifying how long different categories of information must be preserved.
 
@@ -2535,7 +2535,7 @@ The disposal register should identify:
 
 Records retention should balance institutional preservation with appropriate privacy protection and responsible information management.
 
-### 3.5.26 Information Security and Backup Management
+### 7.5.26 Information Security and Backup Management
 
 The association should protect its records against unauthorized access, accidental deletion, corruption, ransomware, technology failure, and administrative error.
 
@@ -2570,7 +2570,7 @@ The association should periodically verify that important records can be restore
 
 Additional administrative technology and cybersecurity procedures are addressed in Section 3.8.
 
-### 3.5.27 Artificial Intelligence and Institutional Knowledge
+### 7.5.27 Artificial Intelligence and Institutional Knowledge
 
 Artificial intelligence may provide significant administrative value when applied to a properly organized and secured association records repository.
 
@@ -2612,7 +2612,7 @@ AI systems may misinterpret documents, overlook relevant information, generate i
 
 Human reviewers should verify information before relying on it for governance, financial, legal, or operational decisions.
 
-### 3.5.28 Artificial Intelligence Governance and Access Restrictions
+### 7.5.28 Artificial Intelligence Governance and Access Restrictions
 
 The use of artificial intelligence does not eliminate the association's obligations concerning records confidentiality, information security, legal privilege, and member access rights.
 
@@ -2655,7 +2655,7 @@ An AI system should not independently:
 
 Artificial intelligence should function as an administrative and informational resource rather than an independent governing authority.
 
-### 3.5.29 Establishing an Organizational Knowledge Base
+### 7.5.29 Establishing an Organizational Knowledge Base
 
 An association's records archive preserves historical information. An organizational knowledge base helps administrators understand and apply that information.
 
@@ -2697,7 +2697,7 @@ Where historical practices conflict with applicable law or governing documents, 
 
 The knowledge base should remain an organizational reference rather than an alternative source of governing authority.
 
-### 3.5.30 Institutional Memory and Leadership Succession
+### 7.5.30 Institutional Memory and Leadership Succession
 
 One of the greatest organizational risks facing a homeowners association is the loss of institutional knowledge when experienced directors, administrators, or volunteers leave their positions.
 
@@ -2737,7 +2737,7 @@ The transfer of institutional knowledge should occur as part of ordinary organiz
 
 An association should not require a former director or administrator to remain available indefinitely merely because essential information was never properly documented.
 
-### 3.5.31 Records Management Performance
+### 7.5.31 Records Management Performance
 
 Records administration should be evaluated as an ongoing organizational function.
 
@@ -2764,7 +2764,7 @@ Performance indicators should be appropriate to the association's size and admin
 
 The objective is not to create unnecessary reporting obligations but to verify that records administration remains reliable and accountable.
 
-### 3.5.32 Association Records Transition Checklist
+### 7.5.32 Association Records Transition Checklist
 
 #### Records Authorization and Planning
 
@@ -2851,7 +2851,7 @@ The checklist should be adapted to the association's legal obligations, historic
 
 Outstanding records deficiencies should remain documented and assigned until resolved or formally addressed through an appropriate organizational decision.
 
-### 3.5.33 Information Independence as an Organizational Principle
+### 7.5.33 Information Independence as an Organizational Principle
 
 The successful transfer of association records establishes a foundation for organizational independence.
 
@@ -2871,17 +2871,17 @@ The association should own or effectively control its institutional memory in th
 
 Management arrangements may be temporary. The association's institutional knowledge must endure.
 
-## 3.6 Establishing Independent Banking
+## 7.6 Establishing Independent Banking
 
 Financial independence is essential to self-management. The association should maintain bank accounts under its own legal identity and employer identification number, with authorized representatives designated by board resolution. A management company’s departure should not compromise the association’s access to operating cash, reserve funds, or financial records.
 
-### 3.6.1 Banking Transition
+### 7.6.1 Banking Transition
 
 Before the management relationship ends, the board should identify every account holding association funds, confirm account ownership, obtain statements, and determine which individuals have transaction authority. Where existing accounts are already association-owned, it may be preferable to replace authorized signers and electronic access rather than opening unnecessary new accounts.
 
 The transition should address assessment deposits, ACH transactions, checks, recurring payments, investment accounts, and reserve transfers.
 
-### 3.6.2 Separation of Financial Duties
+### 7.6.2 Separation of Financial Duties
 
 A basic internal-control principle is that one individual should not control every stage of a financial transaction.
 
@@ -2897,7 +2897,7 @@ A basic internal-control principle is that one individual should not control eve
 
 For smaller associations, complete separation may be difficult. Compensating controls should include independent bank statement review, transaction alerts, dual approvals for significant payments, and regular reporting.
 
-## 3.6 Establishing Independent Banking
+## 7.6 Establishing Independent Banking
 
 Financial independence is a fundamental requirement of sustainable self-management. An association must retain sufficient control over its financial resources, banking relationships, accounting records, investment holdings, and payment systems to continue operating regardless of changes in directors, administrators, or management arrangements.
 
@@ -2920,7 +2920,7 @@ The primary objectives of independent financial administration are to:
 
 Financial independence should not be confused with unrestricted financial authority. Association-controlled banking must operate within established governance requirements, fiduciary responsibilities, financial policies, and internal controls.
 
-### 3.6.1 Legal Authority and Financial Responsibilities
+### 7.6.1 Legal Authority and Financial Responsibilities
 
 The association's financial authority originates from applicable law, its governing documents, and properly authorized organizational decisions.
 
@@ -2957,7 +2957,7 @@ The board should establish written financial policies identifying the authority 
 
 Financial authority should be exercised through established organizational procedures rather than the informal discretion of individual directors.
 
-### 3.6.2 Association Ownership of Financial Accounts
+### 7.6.2 Association Ownership of Financial Accounts
 
 Association funds should be maintained in accounts established under the association's legal identity and employer identification number (EIN).
 
@@ -2982,7 +2982,7 @@ An individual authorized to administer an account does not personally own the fu
 
 Financial accounts belong to the association as a continuing organization.
 
-### 3.6.3 Establishing a Complete Financial Account Inventory
+### 7.6.3 Establishing a Complete Financial Account Inventory
 
 Before the management relationship concludes, the association should establish a comprehensive inventory of every account, investment, payment arrangement, and financial instrument involving association funds.
 
@@ -3010,7 +3010,7 @@ Sensitive account numbers and credentials should be maintained in a restricted f
 
 The association should periodically compare the financial account inventory against its general ledger and financial statements.
 
-### 3.6.4 Banking Transition
+### 7.6.4 Banking Transition
 
 The banking transition should establish independent financial control without unnecessarily disrupting existing financial relationships.
 
@@ -3048,7 +3048,7 @@ The transition should not be considered complete merely because a replacement ac
 
 Completion requires verification that the association can independently receive funds, authorize payments, access financial records, reconcile transactions, and administer its investment holdings.
 
-### 3.6.5 Selecting a Financial Institution
+### 7.6.5 Selecting a Financial Institution
 
 Financial institutions should be evaluated according to the association's complete financial administration requirements rather than advertised interest rates alone.
 
@@ -3080,7 +3080,7 @@ Similarly, a financial institution offering comprehensive administrative service
 
 The board should document the rationale for selecting its primary financial institution.
 
-### 3.6.6 Establishing Financial Account Structure
+### 7.6.6 Establishing Financial Account Structure
 
 The association should establish a financial account structure appropriate to its operating requirements, reserve obligations, and authorized financial activities.
 
@@ -3104,7 +3104,7 @@ However, funds subject to different legal, contractual, donor-imposed, or govern
 
 Separate bank accounts alone do not establish proper fund accounting. The association must also maintain accounting records identifying the purpose, source, and authorized use of its financial resources.
 
-### 3.6.7 Financial Authorization and Authorized Signers
+### 7.6.7 Financial Authorization and Authorized Signers
 
 The board should establish financial authorization through formal resolutions and written policies.
 
@@ -3140,7 +3140,7 @@ A person may be technically capable of executing a transaction while lacking the
 
 The association should establish both technical and procedural safeguards to prevent these responsibilities from becoming concentrated in a single individual.
 
-### 3.6.8 Separation of Financial Duties
+### 7.6.8 Separation of Financial Duties
 
 Separation of duties is a fundamental internal-control principle intended to reduce the risk of error, unauthorized expenditures, fraud, and inadequate financial oversight.
 
@@ -3178,7 +3178,7 @@ Where responsibilities overlap, the association should implement compensating co
 
 The objective is to prevent any individual from independently authorizing, executing, recording, and concealing a financial transaction.
 
-### 3.6.9 Dual Authorization of Financial Transactions
+### 7.6.9 Dual Authorization of Financial Transactions
 
 The association should establish a dual-authorization policy appropriate to its financial size and operational requirements.
 
@@ -3204,7 +3204,7 @@ Dual authorization does not replace the requirement for lawful expenditure appro
 
 Two authorized individuals should not execute an expenditure that exceeds their delegated authority or conflicts with the association's governing documents.
 
-### 3.6.10 Assessment Collection and Revenue Administration
+### 7.6.10 Assessment Collection and Revenue Administration
 
 Assessment collection represents the primary recurring revenue function of most homeowners associations.
 
@@ -3244,7 +3244,7 @@ The association should not depend on the availability of a particular volunteer 
 
 Assessment administration should operate through documented and repeatable procedures.
 
-### 3.6.11 Homeowner Payment Methods
+### 7.6.11 Homeowner Payment Methods
 
 The association should provide reasonable and secure methods through which homeowners can satisfy their assessment obligations.
 
@@ -3278,7 +3278,7 @@ The association should determine whether applicable law or governing documents r
 
 Where practicable, the association should provide a reasonable payment option that does not impose unnecessary processing charges on homeowners.
 
-### 3.6.12 Assessment Deposits and Revenue Traceability
+### 7.6.12 Assessment Deposits and Revenue Traceability
 
 Every assessment payment should remain traceable from the homeowner's account ledger to the corresponding financial transaction.
 
@@ -3307,7 +3307,7 @@ Processing expenses should be recorded according to appropriate accounting proce
 
 The objective is to maintain a complete and understandable financial audit trail.
 
-### 3.6.13 Vendor Invoice Review and Accounts Payable
+### 7.6.13 Vendor Invoice Review and Accounts Payable
 
 The association should establish a standardized accounts payable process through which vendor invoices are reviewed before payment.
 
@@ -3345,7 +3345,7 @@ Routine invoices may be processed through established delegated authority when t
 
 Additional board approval may be necessary for invoices involving contract changes, unauthorized work, disputed charges, or expenditures exceeding established limits.
 
-### 3.6.14 Vendor Payment Timeliness
+### 7.6.14 Vendor Payment Timeliness
 
 Financial accountability includes paying legitimate contractual obligations accurately and on time.
 
@@ -3375,7 +3375,7 @@ The association should avoid allowing multiple months of ordinary operating obli
 
 Payment timing should not be manipulated to create an inaccurate impression of monthly financial performance.
 
-### 3.6.15 Expenditure Authorization and Spending Limits
+### 7.6.15 Expenditure Authorization and Spending Limits
 
 The association should establish written expenditure authorization policies defining the circumstances under which individuals may commit or spend association funds.
 
@@ -3409,7 +3409,7 @@ The association should prohibit the intentional division of a single expenditure
 
 Expenditure authorization should address the total financial commitment rather than merely the amount of an individual installment.
 
-### 3.6.16 Association Credit Cards and Purchasing Cards
+### 7.6.16 Association Credit Cards and Purchasing Cards
 
 Credit cards may provide administrative convenience for certain authorized association expenditures.
 
@@ -3444,7 +3444,7 @@ The association should review credit card statements monthly and reconcile every
 
 Outstanding balances should ordinarily be paid in full when due unless a separately authorized financing arrangement provides a legitimate organizational benefit.
 
-### 3.6.17 Credit Card Rewards and Financial Incentives
+### 7.6.17 Credit Card Rewards and Financial Incentives
 
 Credit card rewards, rebates, cash-back programs, purchasing incentives, and similar financial benefits may create actual or perceived conflicts of interest.
 
@@ -3474,7 +3474,7 @@ The financial benefit of any reward program should be evaluated after considerin
 
 Association purchasing should maximize organizational value rather than personal incentives.
 
-### 3.6.18 Expense Reimbursement
+### 7.6.18 Expense Reimbursement
 
 Directors, officers, administrators, committee members, and volunteers may occasionally incur expenses while performing authorized association activities.
 
@@ -3508,7 +3508,7 @@ Such an arrangement may be appropriate when direct association purchasing is imp
 
 The reimbursement process should not become a substitute for ordinary procurement controls or a mechanism for systematically routing association expenditures through personal financial accounts.
 
-### 3.6.19 Recurring Payments and Automatic Withdrawals
+### 7.6.19 Recurring Payments and Automatic Withdrawals
 
 Recurring electronic payments may reduce administrative workload and improve payment timeliness.
 
@@ -3544,7 +3544,7 @@ Changes to recurring payment instructions should be independently reviewed.
 
 The association should avoid permitting vendors or service providers to exercise unnecessarily broad withdrawal authority over association financial accounts.
 
-### 3.6.20 Bank Reconciliation
+### 7.6.20 Bank Reconciliation
 
 Bank reconciliation is the process of verifying that accounting records accurately reflect transactions and balances reported by financial institutions.
 
@@ -3587,7 +3587,7 @@ Bank reconciliation provides evidence of transaction consistency but does not in
 
 Financial authorization and transaction legitimacy require separate review.
 
-### 3.6.21 Fund Accounting and Financial Classification
+### 7.6.21 Fund Accounting and Financial Classification
 
 The association should maintain accounting records that distinguish financial resources according to their organizational purposes and applicable restrictions.
 
@@ -3623,7 +3623,7 @@ Improper classification of transfers may distort financial reports and create in
 
 The association should obtain qualified accounting assistance when establishing its chart of accounts, fund classifications, and financial reporting practices.
 
-### 3.6.22 Budget Discipline and Financial Sustainability
+### 7.6.22 Budget Discipline and Financial Sustainability
 
 The annual budget establishes the association's financial operating plan.
 
@@ -3661,7 +3661,7 @@ Where additional assessments would be required to support a discretionary expans
 
 Financial sustainability requires maintaining existing obligations before expanding discretionary organizational commitments.
 
-### 3.6.23 Monthly Budget Variance Analysis
+### 7.6.23 Monthly Budget Variance Analysis
 
 The association should compare actual financial performance against its approved budget on a regular basis.
 
@@ -3713,7 +3713,7 @@ Similarly, an unfavorable monthly variance does not necessarily establish a stru
 
 The board should evaluate financial performance using consistent accounting methods and sufficient supporting information.
 
-### 3.6.24 Cash Flow Management
+### 7.6.24 Cash Flow Management
 
 Cash flow management ensures that the association has sufficient accessible financial resources to satisfy its obligations when they become due.
 
@@ -3747,7 +3747,7 @@ Operating liquidity should not be confused with replacement reserve funding.
 
 Both financial requirements should be evaluated independently.
 
-### 3.6.25 Replacement Reserve Fund Management
+### 7.6.25 Replacement Reserve Fund Management
 
 Replacement reserve funds provide financial resources for future repair, replacement, and capital obligations.
 
@@ -3782,7 +3782,7 @@ Changes in construction costs, inflation, component life expectancy, insurance r
 
 Reserve investment decisions should support the association's anticipated capital obligations rather than an independent objective of maximizing investment income.
 
-### 3.6.26 Establishing an Investment Policy
+### 7.6.26 Establishing an Investment Policy
 
 The association should adopt a written investment policy before placing reserve funds or other available financial resources into investment instruments.
 
@@ -3820,7 +3820,7 @@ The association should generally avoid speculative investments that expose finan
 
 Investment authority should remain subject to applicable law, governing documents, and adopted financial policies.
 
-### 3.6.27 Comparing Financial and Investment Instruments
+### 7.6.27 Comparing Financial and Investment Instruments
 
 An association may have several options for maintaining and investing operating and reserve resources.
 
@@ -3846,7 +3846,7 @@ An investment should be evaluated according to its complete financial characteri
 
 The association should obtain qualified professional assistance when necessary to evaluate investment suitability.
 
-### 3.6.28 Federal Deposit Insurance and Institutional Risk
+### 7.6.28 Federal Deposit Insurance and Institutional Risk
 
 The association should understand the protection applicable to its financial deposits.
 
@@ -3877,7 +3877,7 @@ Securities, mutual funds, and other investment products are not automatically pr
 
 The association should periodically verify applicable protection using authoritative guidance from the FDIC, NCUA, financial institutions, and qualified advisers.
 
-### 3.6.29 Insured Cash Sweep Arrangements
+### 7.6.29 Insured Cash Sweep Arrangements
 
 An insured cash sweep arrangement may allow an association to distribute eligible deposits among multiple participating financial institutions while administering the funds through a primary banking relationship.
 
@@ -3914,7 +3914,7 @@ Coverage depends on the program structure, participating institutions, applicabl
 
 The association should periodically verify that its financial resources remain within applicable protection limits.
 
-### 3.6.30 Certificates of Deposit
+### 7.6.30 Certificates of Deposit
 
 Certificates of deposit may provide predictable interest income while preserving principal when maintained within applicable deposit insurance limits and according to their contractual terms.
 
@@ -3949,7 +3949,7 @@ The association should avoid premature liquidation when the resulting penalties 
 
 Once independent banking has been established, the board should evaluate investment alternatives according to its adopted investment policy.
 
-### 3.6.31 United States Treasury Securities
+### 7.6.31 United States Treasury Securities
 
 United States Treasury securities may provide an additional investment option for associations seeking principal preservation and investment income.
 
@@ -3988,7 +3988,7 @@ Treasury investment arrangements should remain under association ownership or ap
 
 Investment accounts should not be established in the personal name of a director or volunteer.
 
-### 3.6.32 Investment Maturity and Reserve Liquidity Planning
+### 7.6.32 Investment Maturity and Reserve Liquidity Planning
 
 The association should coordinate investment maturities with anticipated capital expenditures and reserve requirements.
 
@@ -4016,7 +4016,7 @@ The board should periodically evaluate whether investment maturities remain cons
 
 Financial resources intended for near-term property obligations should not be unnecessarily committed to long-term investments.
 
-### 3.6.33 Investment Income and Financial Reporting
+### 7.6.33 Investment Income and Financial Reporting
 
 Investment income represents an association financial resource and should be accounted for according to applicable requirements.
 
@@ -4042,7 +4042,7 @@ Investment income may reduce the financial burden on homeowners, but it should n
 
 The association should obtain qualified accounting and tax guidance regarding investment income recognition and applicable reporting requirements.
 
-### 3.6.34 Restricted Funds and Community-Funded Initiatives
+### 7.6.34 Restricted Funds and Community-Funded Initiatives
 
 The association may establish separately authorized funds for community projects, homeowner assistance, environmental improvements, or other organizational purposes.
 
@@ -4069,7 +4069,7 @@ The use of restricted contributions for ordinary operating expenses should not o
 
 Financial segregation allows homeowners to evaluate whether voluntarily contributed resources are being used for their intended purposes.
 
-### 3.6.35 Financial Fraud Prevention
+### 7.6.35 Financial Fraud Prevention
 
 The association should establish safeguards against unauthorized financial activity, identity theft, fraudulent invoices, payment diversion, account compromise, and misuse of organizational resources.
 
@@ -4099,7 +4099,7 @@ The association should also establish procedures for immediately contacting fina
 
 Technology-based controls should supplement rather than replace independent financial oversight.
 
-### 3.6.36 Financial Conflicts of Interest
+### 7.6.36 Financial Conflicts of Interest
 
 Financial decisions should be made in the interests of the association rather than the personal financial interests of directors, administrators, homeowners, or service providers.
 
@@ -4122,7 +4122,7 @@ The existence of a disclosed relationship does not necessarily establish that a 
 
 Financial decisions involving actual or potential conflicts should receive sufficient independent oversight to protect the association's interests.
 
-### 3.6.37 Monthly Financial Reporting
+### 7.6.37 Monthly Financial Reporting
 
 The association should prepare financial reports at regular intervals sufficient to support effective board oversight and homeowner transparency.
 
@@ -4155,7 +4155,7 @@ Material discrepancies, adverse variances, unusual expenditures, and unresolved 
 
 Monthly reporting establishes a recurring mechanism through which financial problems can be identified before they become significant organizational risks.
 
-### 3.6.38 Financial Transparency to Homeowners
+### 7.6.38 Financial Transparency to Homeowners
 
 Homeowners should have sufficient financial information to evaluate the association's stewardship of their assessment contributions and other organizational resources.
 
@@ -4182,7 +4182,7 @@ Financial confidentiality should not be used as a general justification for conc
 
 The records administration and controlled disclosure framework established in Section 3.5 should apply to association financial information.
 
-### 3.6.39 Independent Accounting and Financial Review
+### 7.6.39 Independent Accounting and Financial Review
 
 Self-management does not eliminate the need for qualified accounting expertise or independent financial oversight.
 
@@ -4225,7 +4225,7 @@ Where financial concerns are significant, the association should consider whethe
 
 Independent professional oversight can strengthen the credibility of financial reporting while reducing excessive dependence on individual directors and volunteer administrators.
 
-### 3.6.40 Tax Administration
+### 7.6.40 Tax Administration
 
 Independent banking requires the association to maintain accurate information necessary to satisfy applicable federal and state tax obligations.
 
@@ -4254,7 +4254,7 @@ Tax filing deadlines should be incorporated into the association's recurring adm
 
 Tax records should remain under association control and be transferred through successive administrations.
 
-### 3.6.41 Insurance and Financial Risk Protection
+### 7.6.41 Insurance and Financial Risk Protection
 
 The association should evaluate whether its insurance arrangements adequately address financial risks arising from independent administration.
 
@@ -4278,7 +4278,7 @@ Changes to financial administration, banking access, employment arrangements, or
 
 Insurance provides a financial risk protection mechanism but does not replace appropriate internal controls.
 
-### 3.6.42 Financial Exceptions and Corrective Action
+### 7.6.42 Financial Exceptions and Corrective Action
 
 The association should establish a standardized process for identifying and resolving financial exceptions.
 
@@ -4319,7 +4319,7 @@ The existence of an accounting discrepancy does not independently establish negl
 
 Corrective action should focus on establishing accurate records, determining the underlying cause, recovering verified losses where appropriate, and improving organizational controls.
 
-### 3.6.43 Financial Continuity and Leadership Succession
+### 7.6.43 Financial Continuity and Leadership Succession
 
 The association's financial operating capabilities should remain independent of the individuals currently serving in organizational positions.
 
@@ -4355,7 +4355,7 @@ Instead, each authorized representative should receive individual access through
 
 The association should periodically verify that financial administration can continue if its primary financial representative becomes unexpectedly unavailable.
 
-### 3.6.44 Measuring Financial Administration Performance
+### 7.6.44 Measuring Financial Administration Performance
 
 Financial administration should be evaluated as an ongoing organizational function.
 
@@ -4386,7 +4386,7 @@ Performance measures should support corrective action rather than create unneces
 
 The board should periodically evaluate whether independent banking continues to provide appropriate financial security, administrative efficiency, and organizational value.
 
-### 3.6.45 Independent Banking Transition Checklist
+### 7.6.45 Independent Banking Transition Checklist
 
 #### Financial Authority and Account Ownership
 
@@ -4472,7 +4472,7 @@ The checklist should be adapted to the association's legal obligations, financia
 
 Outstanding financial deficiencies should remain documented and assigned until resolved or formally addressed through an authorized organizational decision.
 
-### 3.6.46 Financial Independence as an Organizational Principle
+### 7.6.46 Financial Independence as an Organizational Principle
 
 Independent banking establishes the association's ability to administer its financial resources without unnecessary dependence on a management company, external administrator, or individual director.
 
@@ -4496,7 +4496,7 @@ Financial independence is achieved when the association possesses the authority,
 
 Individuals may administer association funds, but the association must retain institutional control over those funds.
 
-## 3.7 Reviewing and Transferring Vendor Contracts
+## 7.7 Reviewing and Transferring Vendor Contracts
 
 A homeowners association relies on contractual relationships with service providers to maintain common property, administer organizational responsibilities, protect financial assets, and fulfill its legal and operational obligations.
 
@@ -4525,7 +4525,7 @@ The primary objectives of independent vendor administration are to:
 
 Vendor management should function as a documented organizational process rather than an informal collection of relationships maintained by individual directors or administrators.
 
-### 3.7.1 Legal Authority and Contractual Responsibilities
+### 7.7.1 Legal Authority and Contractual Responsibilities
 
 The association's authority to enter contracts originates from applicable law, its governing documents, and properly authorized organizational decisions.
 
@@ -4557,7 +4557,7 @@ The ability to enter a contract does not independently establish the authority t
 
 A vendor contract cannot supersede applicable law or the association's governing documents.
 
-### 3.7.2 Association Ownership of Vendor Relationships
+### 7.7.2 Association Ownership of Vendor Relationships
 
 Vendor relationships should be established and maintained on behalf of the association as a continuing legal entity.
 
@@ -4584,7 +4584,7 @@ A director, officer, administrator, or management company may act as an authoriz
 
 The association should be able to replace its administrative representatives without unnecessarily replacing its service providers.
 
-### 3.7.3 Comprehensive Vendor Inventory
+### 7.7.3 Comprehensive Vendor Inventory
 
 Before the management relationship concludes, the association should identify every vendor, contractor, professional adviser, and service provider currently performing work or receiving payments on behalf of the association.
 
@@ -4622,7 +4622,7 @@ The vendor inventory should be compared against:
 
 This comparison may identify vendors receiving payments without readily available contracts, services omitted from the initial inventory, or financial commitments that have not been adequately documented.
 
-### 3.7.4 Establishing a Centralized Contract Register
+### 7.7.4 Establishing a Centralized Contract Register
 
 The association should establish a centralized contract register identifying all active, pending, expired, and terminated contractual relationships.
 
@@ -4665,7 +4665,7 @@ The contract register should be maintained within an association-controlled admi
 
 Authorized administrators should be able to identify upcoming renewals, insurance expirations, notice deadlines, and financial commitments without relying on the personal recollection of individual directors.
 
-### 3.7.5 Contract Status Classification
+### 7.7.5 Contract Status Classification
 
 The association should establish standardized classifications for contractual relationships.
 
@@ -4691,7 +4691,7 @@ For example, an agreement may have expired while unresolved invoices, warranty o
 
 Expiration should not automatically be interpreted as complete contractual closeout.
 
-### 3.7.6 Transferring Existing Vendor Contracts
+### 7.7.6 Transferring Existing Vendor Contracts
 
 The association should independently determine whether each existing vendor agreement remains effective following the departure of the management company.
 
@@ -4726,7 +4726,7 @@ Each continuing vendor should receive updated information identifying:
 
 The association should obtain written confirmation of significant contractual and administrative changes where appropriate.
 
-### 3.7.7 Distinguishing Required Services from Discretionary Services
+### 7.7.7 Distinguishing Required Services from Discretionary Services
 
 Before renewing, replacing, or expanding a vendor relationship, the association should determine why the underlying service is being purchased.
 
@@ -4754,7 +4754,7 @@ Historical purchasing practices should not automatically establish that a servic
 
 The association should periodically reassess its service requirements rather than renew every existing contract by default.
 
-### 3.7.8 Preventing Unauthorized Expansion of Association Services
+### 7.7.8 Preventing Unauthorized Expansion of Association Services
 
 The association should distinguish between maintaining existing responsibilities and assuming new responsibilities.
 
@@ -4781,7 +4781,7 @@ The association should not permit a service provider to expand its own scope of 
 
 Where a proposed service changes homeowner maintenance responsibilities or materially expands association obligations, the board should obtain the approvals required by applicable law and governing documents.
 
-### 3.7.9 Preventing Duplicate Vendor Services
+### 7.7.9 Preventing Duplicate Vendor Services
 
 An association should periodically evaluate whether multiple vendors are being paid to perform substantially similar services.
 
@@ -4809,7 +4809,7 @@ Multiple providers may be appropriate where services require different qualifica
 
 The objective is not to prohibit all overlapping capabilities. It is to prevent unnecessary duplicate expenditures and ensure that each contracted activity has a defined organizational purpose.
 
-### 3.7.10 Evaluating Vendor Costs and Service Value
+### 7.7.10 Evaluating Vendor Costs and Service Value
 
 The association should evaluate contracted services according to their total financial and operational value.
 
@@ -4840,7 +4840,7 @@ Similarly, a higher-priced agreement may provide insufficient additional value i
 
 Vendor selection should consider the complete relationship between service cost, service quality, and organizational need.
 
-### 3.7.11 Annual Procurement Planning
+### 7.7.11 Annual Procurement Planning
 
 Procurement should be incorporated into the association's annual operating and financial planning processes.
 
@@ -4864,7 +4864,7 @@ Procurement planning should begin before contractual notice deadlines.
 
 The association should avoid circumstances in which it renews an unfavorable contract solely because insufficient time remains to identify alternatives.
 
-### 3.7.12 Procurement Authorization
+### 7.7.12 Procurement Authorization
 
 Before soliciting proposals or committing organizational resources, the association should establish the purpose and authority of the proposed procurement.
 
@@ -4889,7 +4889,7 @@ Similarly, a director may be authorized to discuss service requirements with a v
 
 Clear procurement authorization protects both the association and prospective service providers from misunderstandings concerning contractual authority.
 
-### 3.7.13 Procurement Methods and Purchasing Thresholds
+### 7.7.13 Procurement Methods and Purchasing Thresholds
 
 The association should establish procurement procedures proportionate to the value, complexity, and risk of the proposed expenditure.
 
@@ -4914,7 +4914,7 @@ The association should not intentionally divide purchases or contractual commitm
 
 The total anticipated financial commitment should determine the appropriate procurement procedure.
 
-### 3.7.14 Developing a Written Scope of Work
+### 7.7.14 Developing a Written Scope of Work
 
 A written scope of work establishes the services that a vendor is expected to perform.
 
@@ -4949,7 +4949,7 @@ The vendor should not be required to infer maintenance responsibilities from his
 
 A clearly defined scope of work protects the association from unauthorized service expansion and protects vendors from unreasonable expectations.
 
-### 3.7.15 Property Boundaries and Homeowner Property Rights
+### 7.7.15 Property Boundaries and Homeowner Property Rights
 
 Vendor activities may occur on common elements, limited common elements, individually owned property, or other areas subject to easements and maintenance obligations.
 
@@ -4978,7 +4978,7 @@ Where the association's authority is uncertain, work should be deferred until th
 
 The association should communicate relevant restrictions to the vendor before work begins.
 
-### 3.7.16 Architectural Approvals and Historical Property Decisions
+### 7.7.16 Architectural Approvals and Historical Property Decisions
 
 The association's historical records may contain architectural approvals, landscaping permissions, maintenance determinations, or other decisions affecting individual properties.
 
@@ -5006,7 +5006,7 @@ If a vendor encounters an unexpected property condition or apparent conflict wit
 
 Historical approval records should not be disregarded merely because a new vendor or board has assumed responsibility for the property.
 
-### 3.7.17 Requests for Proposals
+### 7.7.17 Requests for Proposals
 
 For substantial recurring services or capital projects, the association should consider issuing a standardized request for proposal (RFP).
 
@@ -5040,7 +5040,7 @@ The association should avoid providing preferential access to information that c
 
 Issuing an RFP should not independently obligate the association to select a vendor or execute an agreement.
 
-### 3.7.18 Competitive Procurement
+### 7.7.18 Competitive Procurement
 
 Competitive procurement provides a structured method for evaluating service alternatives and determining whether proposed prices are reasonable.
 
@@ -5065,7 +5065,7 @@ Similarly, the association should not solicit proposals from vendors that it has
 
 Where competitive procurement is impractical, the association should document the circumstances supporting an alternative procurement method.
 
-### 3.7.19 Vendor Qualification and Due Diligence
+### 7.7.19 Vendor Qualification and Due Diligence
 
 Before selecting a vendor, the association should evaluate whether the provider possesses the qualifications and resources necessary to perform the proposed services.
 
@@ -5093,7 +5093,7 @@ The level of due diligence should reflect the financial value and operational ri
 
 Routine purchases may require limited verification, while major construction projects or specialized professional services may require more extensive review.
 
-### 3.7.20 Standardized Bid Evaluation
+### 7.7.20 Standardized Bid Evaluation
 
 Vendor proposals should be evaluated using documented criteria that reflect the association's actual requirements.
 
@@ -5120,7 +5120,7 @@ The association should document the rationale for its selection, particularly wh
 
 Vendor selection should reflect organizational value rather than personal preference.
 
-### 3.7.21 Total Cost of Ownership
+### 7.7.21 Total Cost of Ownership
 
 Contract pricing should be evaluated according to the total financial commitment over the anticipated contractual period.
 
@@ -5151,7 +5151,7 @@ The association should avoid selecting a contract solely because its initial-yea
 
 Cost comparisons should use equivalent service requirements and reasonable assumptions.
 
-### 3.7.22 Historical Vendor Performance
+### 7.7.22 Historical Vendor Performance
 
 Existing vendors may possess valuable knowledge concerning the association's property, infrastructure, maintenance requirements, and operational history.
 
@@ -5180,7 +5180,7 @@ Historical performance should be evaluated objectively using documented evidence
 
 Where an existing vendor provides reliable services at a reasonable cost, continuation may offer greater organizational value than an unnecessary transition.
 
-### 3.7.23 Conflicts of Interest in Vendor Selection
+### 7.7.23 Conflicts of Interest in Vendor Selection
 
 Vendor selection must be conducted in the interests of the association rather than the personal interests of individual directors, administrators, committee members, or service providers.
 
@@ -5206,7 +5206,7 @@ Individuals with actual or potential conflicts should not improperly influence t
 
 Relevant disclosures and actions should be documented in the association's governance records.
 
-### 3.7.24 Gifts, Rebates, Referral Fees, and Vendor Incentives
+### 7.7.24 Gifts, Rebates, Referral Fees, and Vendor Incentives
 
 The association should establish a policy addressing financial and nonfinancial benefits offered by existing or prospective service providers.
 
@@ -5234,7 +5234,7 @@ The association should prohibit undisclosed compensation or financial arrangemen
 
 Ordinary professional interactions should be distinguished from material benefits capable of creating actual or perceived conflicts of interest.
 
-### 3.7.25 Vendor Selection and Contract Authorization
+### 7.7.25 Vendor Selection and Contract Authorization
 
 Once proposals have been evaluated, the association should formally authorize the selected vendor through the appropriate governance process.
 
@@ -5258,7 +5258,7 @@ Significant contractual commitments should be approved before the vendor is inst
 
 A vendor should not be permitted to perform substantial discretionary work based solely on informal conversations or verbal expectations unless an authorized emergency procedure or other legally valid arrangement applies.
 
-### 3.7.26 Contract Negotiation and Required Provisions
+### 7.7.26 Contract Negotiation and Required Provisions
 
 Vendor contracts should clearly define the rights, responsibilities, and obligations of the contracting parties.
 
@@ -5296,7 +5296,7 @@ The association should obtain qualified legal review when contractual complexity
 
 Contract terms should be evaluated as a complete agreement rather than as isolated provisions.
 
-### 3.7.27 Contract Duration and Long-Term Commitments
+### 7.7.27 Contract Duration and Long-Term Commitments
 
 The association should evaluate contract duration according to its operational requirements, financial condition, and need for organizational flexibility.
 
@@ -5325,7 +5325,7 @@ A contract should not be extended solely to avoid future administrative responsi
 
 Long-term contractual commitments should provide a documented organizational benefit sufficient to justify the associated restrictions.
 
-### 3.7.28 Automatic Renewal and Contract Expiration
+### 7.7.28 Automatic Renewal and Contract Expiration
 
 Automatic renewal provisions may create substantial financial commitments without requiring a new affirmative decision by the association.
 
@@ -5348,7 +5348,7 @@ The association should calculate renewal review dates from the applicable contra
 
 Automatic renewal should not replace meaningful evaluation of service quality, pricing, organizational need, and financial sustainability.
 
-### 3.7.29 Contract Amendments and Change Orders
+### 7.7.29 Contract Amendments and Change Orders
 
 Changes to an existing contract should be documented through appropriately authorized amendments, change orders, or other written agreements.
 
@@ -5374,7 +5374,7 @@ Change orders should not be used to circumvent competitive procurement, expendit
 
 Where urgent circumstances require immediate modification of authorized work, the association should follow its emergency authorization procedures and document the resulting obligations.
 
-### 3.7.30 Vendor Insurance and Risk Management
+### 7.7.30 Vendor Insurance and Risk Management
 
 The association should establish insurance requirements appropriate to the nature and risk of contracted services.
 
@@ -5411,7 +5411,7 @@ Where contractual protection depends on specific endorsements, the association s
 
 The association should maintain a calendar of vendor insurance expirations and request updated documentation before coverage expires.
 
-### 3.7.31 Subcontractor Administration
+### 7.7.31 Subcontractor Administration
 
 Vendors may engage subcontractors to perform specialized or supplemental activities.
 
@@ -5435,7 +5435,7 @@ Subcontracting should not create uncertainty regarding which party is responsibl
 
 The primary contractor's responsibility for subcontracted work should be clearly established in the agreement.
 
-### 3.7.32 Environmental and Community Standards
+### 7.7.32 Environmental and Community Standards
 
 Vendor contracts should reflect the association's adopted environmental policies, property protection requirements, and authorized community standards.
 
@@ -5463,7 +5463,7 @@ Contractors should not independently apply prohibited products or substitute una
 
 The association should establish procedures for evaluating necessary exceptions, emergency circumstances, or legally required activities where applicable.
 
-### 3.7.33 Establishing Vendor Communication Protocols
+### 7.7.33 Establishing Vendor Communication Protocols
 
 The association should designate an authorized representative for each material vendor relationship.
 
@@ -5489,7 +5489,7 @@ However, communication procedures should not prevent homeowners from reporting s
 
 The association should provide an accessible method for homeowners to communicate concerns to the responsible organizational position.
 
-### 3.7.34 Work Orders and Service Authorization
+### 7.7.34 Work Orders and Service Authorization
 
 A work order documents a specific activity authorized under an existing contract or approved purchasing arrangement.
 
@@ -5517,7 +5517,7 @@ Unauthorized work should not automatically become an approved association expens
 
 Disputed work should be reviewed according to the contract, applicable authority, and relevant legal requirements.
 
-### 3.7.35 Service-Level Agreements and Performance Standards
+### 7.7.35 Service-Level Agreements and Performance Standards
 
 Vendor contracts should establish measurable service expectations wherever reasonably practicable.
 
@@ -5543,7 +5543,7 @@ The association should avoid imposing service expectations that were not include
 
 Where performance requirements change, the association should determine whether an authorized contract amendment is appropriate.
 
-### 3.7.36 Verification of Services Received
+### 7.7.36 Verification of Services Received
 
 The association should establish procedures for verifying that contracted services have been performed before authorizing payment.
 
@@ -5578,7 +5578,7 @@ An invoice establishes that a vendor has requested payment. It does not independ
 
 Financial payment controls are addressed in Section 3.6.
 
-### 3.7.37 Vendor Invoice Review and Contract Compliance
+### 7.7.37 Vendor Invoice Review and Contract Compliance
 
 Vendor invoices should be evaluated against the applicable agreement and supporting service documentation.
 
@@ -5606,7 +5606,7 @@ Legitimate and undisputed obligations should be paid within applicable payment t
 
 Vendor oversight should protect association resources without transferring the financial consequences of inadequate association administration to service providers.
 
-### 3.7.38 Vendor Payment Accountability
+### 7.7.38 Vendor Payment Accountability
 
 Timely payment is an essential component of a responsible vendor relationship.
 
@@ -5631,7 +5631,7 @@ The association should not attribute a service interruption to vendor performanc
 
 Vendor accountability requires reciprocal contractual accountability.
 
-### 3.7.39 Homeowner Feedback and Service Complaints
+### 7.7.39 Homeowner Feedback and Service Complaints
 
 Homeowner feedback can provide valuable information concerning vendor performance and property maintenance.
 
@@ -5663,7 +5663,7 @@ Repeated complaints concerning the same service may indicate deficiencies in the
 
 Complaint information should be used to identify underlying operational issues and opportunities for improvement.
 
-### 3.7.40 Property Damage and Incident Reporting
+### 7.7.40 Property Damage and Incident Reporting
 
 Vendor activities may result in accidental property damage, personal injury, environmental incidents, or other unexpected conditions.
 
@@ -5694,7 +5694,7 @@ Incident reporting should distinguish between documenting observed conditions an
 
 The association should not prematurely assign or deny liability before the relevant facts and contractual obligations have been evaluated.
 
-### 3.7.41 Vendor Performance Deficiencies and Corrective Action
+### 7.7.41 Vendor Performance Deficiencies and Corrective Action
 
 When a vendor fails to satisfy contractual expectations, the association should address the deficiency through a documented corrective action process.
 
@@ -5726,7 +5726,7 @@ Immediate protective action may be appropriate where continued activities presen
 
 The purpose of corrective action is to restore contractual performance where reasonably possible rather than unnecessarily terminate otherwise viable vendor relationships.
 
-### 3.7.42 Vendor Performance Scorecards
+### 7.7.42 Vendor Performance Scorecards
 
 The association should periodically evaluate substantial vendor relationships using standardized performance measures.
 
@@ -5754,7 +5754,7 @@ Scorecards should be used to support renewal decisions, contract negotiations, c
 
 The evaluation process should remain proportionate to the vendor's contractual value and operational significance.
 
-### 3.7.43 Contract Renewal Decisions
+### 7.7.43 Contract Renewal Decisions
 
 Before renewing a vendor agreement, the association should evaluate whether continued service remains appropriate.
 
@@ -5779,7 +5779,7 @@ A satisfactory vendor relationship may provide an opportunity to negotiate impro
 
 Renewal should represent an affirmative organizational decision rather than an administrative default.
 
-### 3.7.44 Vendor Termination
+### 7.7.44 Vendor Termination
 
 The termination of a vendor agreement should be conducted according to the contract, applicable law, and the association's governing authority.
 
@@ -5806,7 +5806,7 @@ Where an alternative provider is necessary, the association should coordinate re
 
 The general contractual separation principles established in Section 3.4 should also apply to substantial vendor relationships.
 
-### 3.7.45 Negotiated Contract Modifications and Early Release
+### 7.7.45 Negotiated Contract Modifications and Early Release
 
 The association and a vendor may determine that modifying or concluding an existing contractual relationship provides mutual benefit.
 
@@ -5831,7 +5831,7 @@ An authorized negotiated release may provide greater financial or operational va
 
 Any settlement or release affecting potential legal claims should receive appropriate review before execution.
 
-### 3.7.46 Service Continuity During Vendor Transitions
+### 7.7.46 Service Continuity During Vendor Transitions
 
 Vendor transitions should be coordinated to prevent interruptions in essential services.
 
@@ -5870,7 +5870,7 @@ Where temporary overlap is required for an orderly transition, the association s
 
 Temporary overlap should not become an indefinite duplicate service arrangement.
 
-### 3.7.47 Seasonal Service Planning
+### 7.7.47 Seasonal Service Planning
 
 Associations located in climates with significant seasonal variation should incorporate environmental conditions into their procurement and contractual planning.
 
@@ -5893,7 +5893,7 @@ Capital projects should be coordinated with weather conditions, contractor avail
 
 Seasonal planning reduces the likelihood that urgent procurement decisions will be made under unnecessary time pressure.
 
-### 3.7.48 Emergency Procurement
+### 7.7.48 Emergency Procurement
 
 Certain circumstances may require immediate services to protect homeowner safety, preserve property, prevent additional damage, or maintain essential operations.
 
@@ -5927,7 +5927,7 @@ Long-term improvements or discretionary modifications should not be classified a
 
 Following the immediate response, the association should document the circumstances, costs, authorizations, and required follow-up activities.
 
-### 3.7.49 Capital Projects and Construction Contracts
+### 7.7.49 Capital Projects and Construction Contracts
 
 Major repair, replacement, and construction projects may involve contractual, financial, technical, and property-related risks exceeding those associated with ordinary recurring maintenance.
 
@@ -5957,7 +5957,7 @@ Independent technical advice may be appropriate when the association lacks the e
 
 Capital project procurement should be coordinated with reserve planning, financial authorization, insurance requirements, and governing-document obligations.
 
-### 3.7.50 Community-Funded Projects and Volunteer Contractors
+### 7.7.50 Community-Funded Projects and Volunteer Contractors
 
 The association may undertake authorized community improvement projects supported through voluntary homeowner contributions, donated materials, volunteer labor, or other permitted resources.
 
@@ -5990,7 +5990,7 @@ The association should establish the ownership, maintenance responsibilities, co
 
 A voluntarily funded project should not automatically create an unrestricted obligation for the entire membership to finance future enhancements or maintenance without the applicable authorization.
 
-### 3.7.51 Direct Purchasing and Cooperative Purchasing
+### 7.7.51 Direct Purchasing and Cooperative Purchasing
 
 Self-managed associations may evaluate opportunities to reduce expenses through direct purchasing, shared procurement, cooperative purchasing, or other authorized arrangements.
 
@@ -6022,7 +6022,7 @@ Cooperative purchasing should not unnecessarily transfer decision-making authori
 
 The association should retain sufficient control over its financial commitments, service requirements, contractual records, and ability to discontinue participation.
 
-### 3.7.52 Vendor Dependence and Organizational Resilience
+### 7.7.52 Vendor Dependence and Organizational Resilience
 
 An association may become excessively dependent on a vendor when that provider controls essential information, specialized equipment, proprietary systems, operational knowledge, or administrative processes.
 
@@ -6056,7 +6056,7 @@ Reliable and mutually beneficial vendor relationships can provide significant or
 
 The objective is to ensure that the association retains the ability to make independent contractual decisions when circumstances change.
 
-### 3.7.53 Vendor Records and Institutional Knowledge
+### 7.7.53 Vendor Records and Institutional Knowledge
 
 Vendor administration generates important organizational records that should remain under association control.
 
@@ -6090,7 +6090,7 @@ The association should be able to reconstruct the history of significant contrac
 
 Historical vendor records may also help future boards understand pricing changes, maintenance requirements, service deficiencies, and previous organizational commitments.
 
-### 3.7.54 Financial Sustainability of Contracted Services
+### 7.7.54 Financial Sustainability of Contracted Services
 
 Vendor procurement should remain consistent with the association's approved financial operating plan.
 
@@ -6118,7 +6118,7 @@ Such a policy should distinguish between discretionary service expansion and leg
 
 Vendor procurement should support financial sustainability rather than create continuing pressure to increase assessments.
 
-### 3.7.55 Vendor Transparency and Homeowner Accountability
+### 7.7.55 Vendor Transparency and Homeowner Accountability
 
 Homeowners should receive sufficient information to understand how substantial contractual decisions affect the association's financial resources, property maintenance, and service obligations.
 
@@ -6145,7 +6145,7 @@ The association should distinguish between appropriate homeowner oversight and d
 
 Transparency strengthens accountability without requiring every homeowner to individually administer contractual relationships.
 
-### 3.7.56 Vendor Administration Responsibilities
+### 7.7.56 Vendor Administration Responsibilities
 
 The association should assign vendor administration responsibilities to established organizational positions.
 
@@ -6168,7 +6168,7 @@ Not every association requires a separate individual for every responsibility.
 
 However, contract authorization, performance verification, payment approval, and financial reconciliation should remain subject to appropriate internal controls.
 
-### 3.7.57 Measuring Vendor Administration Performance
+### 7.7.57 Measuring Vendor Administration Performance
 
 Vendor administration should be evaluated as an ongoing organizational function.
 
@@ -6201,7 +6201,7 @@ Savings should be measured using comparable service requirements and documented 
 
 A reduction in expenditure should not automatically be classified as procurement savings if the reduction results from unpaid invoices, deferred maintenance, reduced service quality, or elimination of required activities.
 
-### 3.7.58 Vendor Contract Transition Checklist
+### 7.7.58 Vendor Contract Transition Checklist
 
 #### Vendor and Contract Inventory
 
@@ -6292,7 +6292,7 @@ The checklist should be adapted to the association's contractual obligations, pr
 
 Outstanding contractual deficiencies should remain documented and assigned until resolved or formally addressed through an authorized organizational decision.
 
-### 3.7.59 Independent Vendor Administration as an Organizational Principle
+### 7.7.59 Independent Vendor Administration as an Organizational Principle
 
 Independent vendor administration establishes the association's ability to purchase, supervise, evaluate, and replace contracted services according to its own organizational requirements.
 
@@ -6322,7 +6322,7 @@ Vendors perform services for the association. They do not determine the associat
 
 Those responsibilities remain with the association through its established governance structure.
 
-## 3.8 Establishing Administrative Systems
+## 7.8 Establishing Administrative Systems
 
 A self-managed association requires an administrative infrastructure capable of supporting its governance, financial administration, property maintenance, contractual relationships, homeowner services, and organizational continuity.
 
@@ -6349,7 +6349,7 @@ An effective administrative infrastructure should accomplish the following objec
 
 Technology should support the association's governance structure rather than independently determine how the association is governed.
 
-### 3.8.1 Administrative Systems as Organizational Infrastructure
+### 7.8.1 Administrative Systems as Organizational Infrastructure
 
 The association should recognize administrative systems as essential organizational infrastructure.
 
@@ -6374,7 +6374,7 @@ Similarly, well-designed policies may provide limited practical value if the ass
 
 Administrative infrastructure should connect organizational authority with practical operational capabilities.
 
-### 3.8.2 Establishing Administrative Requirements
+### 7.8.2 Establishing Administrative Requirements
 
 Before selecting technology or implementing replacement administrative systems, the association should identify its actual operational requirements.
 
@@ -6409,7 +6409,7 @@ The requirements assessment should identify which capabilities must exist immedi
 
 The association should prioritize essential operational capabilities over optional technology features.
 
-### 3.8.3 Administrative Systems Architecture
+### 7.8.3 Administrative Systems Architecture
 
 The association should establish an administrative systems architecture that identifies how its organizational functions, applications, information repositories, and operational processes interact.
 
@@ -6435,7 +6435,7 @@ However, simplicity should not be achieved by eliminating essential controls or 
 
 The administrative architecture should support organizational independence, information portability, and sustainable operations.
 
-### 3.8.4 Centralized and Decentralized Administrative Systems
+### 7.8.4 Centralized and Decentralized Administrative Systems
 
 The association may organize its administrative infrastructure through centralized, decentralized, or hybrid technology arrangements.
 
@@ -6459,7 +6459,7 @@ The association should evaluate each architecture according to its administrativ
 
 No particular technology architecture is universally appropriate for every association.
 
-### 3.8.5 Build, Purchase, or Configure
+### 7.8.5 Build, Purchase, or Configure
 
 Administrative technology may be obtained through several implementation approaches.
 
@@ -6485,7 +6485,7 @@ The association should not assume that software is inexpensive merely because it
 
 Technology selection should consider implementation, administration, training, security, maintenance, integration, recovery, and eventual replacement.
 
-### 3.8.6 Technology Selection and Evaluation
+### 7.8.6 Technology Selection and Evaluation
 
 The association should establish documented evaluation criteria before selecting administrative technology.
 
@@ -6515,7 +6515,7 @@ An application that provides convenient administrative features but prevents ind
 
 Technology should be selected according to documented organizational needs rather than personal preference, promotional claims, or unnecessary feature availability.
 
-### 3.8.7 Association Ownership of Digital Infrastructure
+### 7.8.7 Association Ownership of Digital Infrastructure
 
 Essential digital infrastructure should remain under association ownership or effective association control.
 
@@ -6544,7 +6544,7 @@ Where a technology provider retains ownership of proprietary software, the assoc
 
 The association's ability to operate should not depend on the continuing availability of the individual who originally configured its technology.
 
-### 3.8.8 Technology Asset Inventory
+### 7.8.8 Technology Asset Inventory
 
 The association should maintain an inventory of its administrative technology assets.
 
@@ -6574,7 +6574,7 @@ Unused applications and subscriptions should be evaluated for retirement.
 
 Technology retirement should include appropriate records preservation, access revocation, financial cancellation, and secure disposal.
 
-### 3.8.9 Standard Operating Procedures
+### 7.8.9 Standard Operating Procedures
 
 Every recurring administrative function should be supported by a documented standard operating procedure (SOP).
 
@@ -6610,7 +6610,7 @@ An SOP should not independently establish authority that does not exist under ap
 
 Standard operating procedures translate organizational policy into repeatable administrative activities.
 
-### 3.8.10 Administrative Process Register
+### 7.8.10 Administrative Process Register
 
 The association should maintain a register of its recurring administrative processes.
 
@@ -6640,7 +6640,7 @@ The process register should identify the procedure, responsible position, freque
 
 The association should periodically review whether essential administrative processes remain documented and operational.
 
-### 3.8.11 Business Process Management
+### 7.8.11 Business Process Management
 
 Business process management is the practice of identifying, documenting, evaluating, and improving recurring organizational activities.
 
@@ -6675,7 +6675,7 @@ Administrative processes should be periodically evaluated to identify:
 
 Process improvement should focus on organizational effectiveness rather than merely increasing the speed of administrative activity.
 
-### 3.8.12 Establishing Systems of Record
+### 7.8.12 Establishing Systems of Record
 
 The association should identify the authoritative information source for each major organizational function.
 
@@ -6707,7 +6707,7 @@ For example, a homeowner portal may display an assessment balance, but the under
 
 The portal should not become an independent source of conflicting financial information.
 
-### 3.8.13 Organizational Data Architecture
+### 7.8.13 Organizational Data Architecture
 
 The association should establish consistent relationships between its major categories of administrative information.
 
@@ -6747,7 +6747,7 @@ Personal information belonging to a former homeowner may require different reten
 
 A consistent data architecture allows the association to preserve relevant historical information without unnecessarily duplicating or exposing personal information.
 
-### 3.8.14 Data Quality and Administrative Accuracy
+### 7.8.14 Data Quality and Administrative Accuracy
 
 Administrative systems are only as reliable as the information they contain.
 
@@ -6772,7 +6772,7 @@ Where automated integrations are used, the association should establish procedur
 
 Accurate information is essential to consistent governance and reliable homeowner services.
 
-### 3.8.15 Systems Integration and Information Exchange
+### 7.8.15 Systems Integration and Information Exchange
 
 Administrative applications should exchange information through controlled and documented processes where appropriate.
 
@@ -6801,7 +6801,7 @@ Where an integration fails, the association should be able to identify the affec
 
 Integration should reduce unnecessary manual work without compromising information accuracy or organizational accountability.
 
-### 3.8.16 Official Organizational Email
+### 7.8.16 Official Organizational Email
 
 The association should establish official email accounts under an association-controlled internet domain or other appropriately controlled organizational service.
 
@@ -6832,7 +6832,7 @@ When an officer leaves office, the official communication address and relevant c
 
 Email administration should comply with applicable records preservation, confidentiality, and information security requirements.
 
-### 3.8.17 Internet Domain and Website Administration
+### 7.8.17 Internet Domain and Website Administration
 
 The association's internet domain represents an important component of its organizational identity.
 
@@ -6859,7 +6859,7 @@ The association should establish appropriate controls to protect domain administ
 
 Public website content should remain distinct from information restricted to association members or authorized administrators.
 
-### 3.8.18 Homeowner Portal
+### 7.8.18 Homeowner Portal
 
 A homeowner portal may provide a centralized location through which members access organizational information and request administrative assistance.
 
@@ -6890,7 +6890,7 @@ The association should provide alternative administrative channels for homeowner
 
 Access to essential association services should not depend exclusively on a homeowner's technological proficiency.
 
-### 3.8.19 Homeowner Service Request Management
+### 7.8.19 Homeowner Service Request Management
 
 Homeowner requests should be administered through a consistent process that establishes accountability from initial submission through resolution.
 
@@ -6931,7 +6931,7 @@ A request should not disappear merely because it was submitted to an officer who
 
 Service request records should remain under association control.
 
-### 3.8.20 Administrative Routing and Responsibility Assignment
+### 7.8.20 Administrative Routing and Responsibility Assignment
 
 Homeowner communications should be routed to the organizational position responsible for the underlying matter.
 
@@ -6960,7 +6960,7 @@ A homeowner should not be required to understand the association's complete orga
 
 Administrative routing should support efficient service delivery while maintaining established authority and accountability.
 
-### 3.8.21 Administrative Workflow Management
+### 7.8.21 Administrative Workflow Management
 
 A workflow defines the sequence through which an administrative activity progresses from initiation to completion.
 
@@ -6986,7 +6986,7 @@ However, a request requiring a substantial change in property maintenance respon
 
 Workflow systems should support established authority rather than create new authority through software configuration.
 
-### 3.8.22 Service Request Status and Accountability
+### 7.8.22 Service Request Status and Accountability
 
 Administrative requests should use standardized status classifications.
 
@@ -7013,7 +7013,7 @@ Closing a request should ordinarily require documentation of the resulting actio
 
 The association should periodically review outstanding requests and identify matters that have remained unresolved beyond reasonable or legally applicable timeframes.
 
-### 3.8.23 Service Standards and Response Expectations
+### 7.8.23 Service Standards and Response Expectations
 
 The association should establish reasonable administrative service standards.
 
@@ -7039,7 +7039,7 @@ Volunteer-based administration should not be represented as providing continuous
 
 Emergency services should be supported by separate and appropriate contact procedures.
 
-### 3.8.24 Board Meeting Administration
+### 7.8.24 Board Meeting Administration
 
 The association should establish administrative systems supporting board and membership meetings.
 
@@ -7067,7 +7067,7 @@ Meeting administration technology should not be used to circumvent applicable op
 
 Electronic collaboration should support lawful governance rather than replace required governance procedures.
 
-### 3.8.25 Governance Decision and Action Tracking
+### 7.8.25 Governance Decision and Action Tracking
 
 A board decision may create administrative responsibilities that continue beyond the meeting in which the decision was made.
 
@@ -7095,7 +7095,7 @@ The association should periodically review outstanding action items.
 
 This process strengthens accountability by connecting governance decisions with documented organizational outcomes.
 
-### 3.8.26 Architectural Review Administration
+### 7.8.26 Architectural Review Administration
 
 The association should establish a standardized administrative system for processing architectural review applications.
 
@@ -7129,7 +7129,7 @@ The association should distinguish between applications that are incomplete, pen
 
 Automated workflow systems may assist with application processing but should not independently exercise architectural approval authority.
 
-### 3.8.27 Maintenance Management Systems
+### 7.8.27 Maintenance Management Systems
 
 The association should establish a maintenance management system appropriate to its property responsibilities.
 
@@ -7168,7 +7168,7 @@ Smaller associations may satisfy their requirements through structured registers
 
 Technology complexity should remain proportionate to the association's maintenance responsibilities.
 
-### 3.8.28 Property and Infrastructure Information
+### 7.8.28 Property and Infrastructure Information
 
 Administrative systems should preserve information concerning the physical infrastructure for which the association has responsibilities.
 
@@ -7201,7 +7201,7 @@ Where legal boundaries or property responsibilities are disputed, the associatio
 
 Property information should support maintenance planning, vendor coordination, insurance administration, and long-term reserve planning.
 
-### 3.8.29 Contract and Vendor Administration Systems
+### 7.8.29 Contract and Vendor Administration Systems
 
 The association should integrate vendor administration with its financial, maintenance, and records management systems where appropriate.
 
@@ -7227,7 +7227,7 @@ However, reminders should not independently authorize contract renewal, terminat
 
 The contract administration framework established in Section 3.7 should be implemented through repeatable administrative procedures and association-controlled information systems.
 
-### 3.8.30 Financial Administration Systems
+### 7.8.30 Financial Administration Systems
 
 Financial administration systems should support the accounting and financial controls established in Section 3.6.
 
@@ -7260,7 +7260,7 @@ Accounting adjustments should remain traceable to their authorization and suppor
 
 A financial administration system should support independent verification rather than require the board to rely exclusively on summarized reports generated by an administrator.
 
-### 3.8.31 Insurance and Claims Administration
+### 7.8.31 Insurance and Claims Administration
 
 The association should maintain an administrative system for managing insurance policies, claims, renewal requirements, and related documentation.
 
@@ -7291,7 +7291,7 @@ Insurance renewal reminders should occur sufficiently in advance to permit evalu
 
 The administrative system should support continuity without allowing coverage to lapse because a particular officer becomes unavailable.
 
-### 3.8.32 Legal and Compliance Administration
+### 7.8.32 Legal and Compliance Administration
 
 The association should maintain a structured system for identifying and monitoring significant legal and compliance obligations.
 
@@ -7318,7 +7318,7 @@ Administrative systems should not expose privileged communications through gener
 
 Legal determinations should remain subject to appropriate professional review rather than automated administrative interpretation.
 
-### 3.8.33 Administrative Calendar
+### 7.8.33 Administrative Calendar
 
 A centralized administrative calendar should identify significant recurring organizational activities and deadlines.
 
@@ -7354,7 +7354,7 @@ Reminders should be distributed to appropriate authorized individuals.
 
 Important organizational deadlines should remain visible when administrative responsibilities change.
 
-### 3.8.34 Administrative Automation
+### 7.8.34 Administrative Automation
 
 Automation may reduce repetitive administrative work and improve organizational consistency.
 
@@ -7397,7 +7397,7 @@ Automated systems should not independently create financial obligations, modify 
 
 Automation should reduce administrative effort while preserving human accountability.
 
-### 3.8.35 Exception Management
+### 7.8.35 Exception Management
 
 Administrative systems should accommodate circumstances that do not follow established procedures.
 
@@ -7434,7 +7434,7 @@ Exceptions should not be concealed through unsupported changes to administrative
 
 The purpose of exception management is to identify circumstances requiring additional attention and prevent recurring administrative failures.
 
-### 3.8.36 Artificial Intelligence as an Administrative Resource
+### 7.8.36 Artificial Intelligence as an Administrative Resource
 
 Artificial intelligence may provide significant organizational value when applied to appropriate administrative activities.
 
@@ -7463,7 +7463,7 @@ AI-generated summaries should reference underlying source records when reasonabl
 
 Consequential administrative activities should remain subject to appropriate human review.
 
-### 3.8.37 Artificial Intelligence and Workflow Governance
+### 7.8.37 Artificial Intelligence and Workflow Governance
 
 The association should distinguish between AI-assisted administration and autonomous organizational decision-making.
 
@@ -7500,7 +7500,7 @@ Artificial intelligence should serve as an administrative capability under organ
 
 It should not become an alternative governing authority.
 
-### 3.8.38 Administrative Dashboards and Organizational Visibility
+### 7.8.38 Administrative Dashboards and Organizational Visibility
 
 Administrative dashboards may provide directors and authorized administrators with a consolidated view of organizational performance.
 
@@ -7531,7 +7531,7 @@ Where possible, displayed information should reference the underlying system of 
 
 An administrative dashboard should not become an independent database containing unsupported or manually manipulated organizational information.
 
-### 3.8.39 Lean Administrative Management
+### 7.8.39 Lean Administrative Management
 
 The association may apply principles of lean management to reduce unnecessary administrative effort and improve homeowner value.
 
@@ -7556,7 +7556,7 @@ The objective is to reduce unnecessary administrative effort while preserving ac
 
 The association should periodically evaluate whether its administrative procedures remain proportionate to its organizational requirements.
 
-### 3.8.40 Continuous Administrative Improvement
+### 7.8.40 Continuous Administrative Improvement
 
 Administrative systems should evolve as the association gains experience and identifies opportunities for improvement.
 
@@ -7579,7 +7579,7 @@ Significant administrative changes should be documented in applicable procedures
 
 Continuous improvement should remain an ongoing organizational capability rather than a temporary initiative associated with a particular board.
 
-### 3.8.41 Cybersecurity Governance
+### 7.8.41 Cybersecurity Governance
 
 Cybersecurity is an organizational responsibility rather than exclusively a technical responsibility.
 
@@ -7610,7 +7610,7 @@ The technology administrator should implement authorized security policies witho
 
 The association may use recognized cybersecurity frameworks, such as guidance from the National Institute of Standards and Technology (NIST) and the Cybersecurity and Infrastructure Security Agency (CISA), scaled to its organizational requirements.
 
-### 3.8.42 Identity and Access Management
+### 7.8.42 Identity and Access Management
 
 Identity and access management establishes how individuals receive, use, and surrender access to administrative systems.
 
@@ -7635,7 +7635,7 @@ The association should not maintain unnecessary administrative accounts for form
 
 Account termination should not result in the deletion of association records created or maintained by the departing individual.
 
-### 3.8.43 Role-Based Access Control
+### 7.8.43 Role-Based Access Control
 
 Role-based access control assigns system permissions according to established organizational responsibilities.
 
@@ -7663,7 +7663,7 @@ Role-based access should not be used to improperly restrict information that an 
 
 The association should periodically verify that assigned permissions remain appropriate.
 
-### 3.8.44 Least Privilege and Administrative Separation
+### 7.8.44 Least Privilege and Administrative Separation
 
 The principle of least privilege provides individuals with only the permissions necessary to perform their authorized responsibilities.
 
@@ -7689,7 +7689,7 @@ Administrative privileges should be assigned only when necessary and reviewed re
 
 Where practicable, technology administrators should maintain separate accounts for ordinary administrative work and privileged system administration.
 
-### 3.8.45 Multifactor Authentication
+### 7.8.45 Multifactor Authentication
 
 Multifactor authentication (MFA) requires more than one form of verification when an individual accesses a system.
 
@@ -7721,7 +7721,7 @@ Recovery mechanisms should not depend exclusively on the personal telephone numb
 
 MFA should strengthen organizational security without creating unnecessary succession risks.
 
-### 3.8.46 Password and Credential Management
+### 7.8.46 Password and Credential Management
 
 The association should establish secure procedures for administering passwords, recovery codes, application credentials, and other authentication information.
 
@@ -7743,7 +7743,7 @@ Where a system requires shared organizational credentials, access should be admi
 
 The association should maintain organizational recovery capabilities without sharing individual personal credentials.
 
-### 3.8.47 Email Security and Fraud Prevention
+### 7.8.47 Email Security and Fraud Prevention
 
 Official organizational email may become a target for phishing, impersonation, fraudulent payment instructions, malicious attachments, and unauthorized account access.
 
@@ -7775,7 +7775,7 @@ Administrators should independently verify requests involving financial transfer
 
 An email appearing to originate from an authorized director should not independently establish valid financial authorization.
 
-### 3.8.48 Device Security and Remote Administration
+### 7.8.48 Device Security and Remote Administration
 
 Directors, volunteers, and administrators may perform organizational activities using personal computers, mobile devices, or association-owned equipment.
 
@@ -7802,7 +7802,7 @@ Where individuals handle particularly sensitive financial, legal, or homeowner i
 
 Personal device policies should remain proportionate to organizational risks and administrative resources.
 
-### 3.8.49 Cloud Services and Third-Party Technology Risk
+### 7.8.49 Cloud Services and Third-Party Technology Risk
 
 Cloud-based applications may provide practical administrative capabilities without requiring the association to maintain its own physical technology infrastructure.
 
@@ -7834,7 +7834,7 @@ The level of evaluation should reflect the sensitivity of information and operat
 
 A provider maintaining homeowner financial information requires greater scrutiny than a provider hosting general public website content.
 
-### 3.8.50 Information Classification
+### 7.8.50 Information Classification
 
 The association should classify information according to its sensitivity and applicable disclosure requirements.
 
@@ -7857,7 +7857,7 @@ The association should apply the controlled disclosure and redaction procedures 
 
 Technology systems should enforce information classifications through appropriate access permissions rather than rely exclusively on written labels.
 
-### 3.8.51 Privacy and Data Minimization
+### 7.8.51 Privacy and Data Minimization
 
 The association should collect and retain personal information only to the extent reasonably necessary for its authorized responsibilities and applicable obligations.
 
@@ -7880,7 +7880,7 @@ Homeowner information should not be used for unrelated commercial, personal, or 
 
 Privacy protection should coexist with applicable records-access requirements and organizational transparency.
 
-### 3.8.52 Security Logging and Administrative Audit Trails
+### 7.8.52 Security Logging and Administrative Audit Trails
 
 Administrative systems should maintain appropriate activity records for consequential organizational functions.
 
@@ -7908,7 +7908,7 @@ Where practical, significant financial and administrative activities should rema
 
 Audit trails support accountability but should not be used for unnecessary surveillance of homeowners or administrators.
 
-### 3.8.53 Software Maintenance and Change Management
+### 7.8.53 Software Maintenance and Change Management
 
 Administrative technology requires ongoing maintenance.
 
@@ -7945,7 +7945,7 @@ Technology administrators should avoid making consequential undocumented changes
 
 Change management should remain practical and proportionate to the significance of the affected system.
 
-### 3.8.54 Security Incident Response
+### 7.8.54 Security Incident Response
 
 The association should establish procedures for responding to suspected cybersecurity and information security incidents.
 
@@ -7979,7 +7979,7 @@ The association should maintain emergency security contacts independently of the
 
 Security incidents should be evaluated objectively rather than concealed to avoid embarrassment or administrative criticism.
 
-### 3.8.55 Backup and Recovery Architecture
+### 7.8.55 Backup and Recovery Architecture
 
 The association should maintain independent recovery capabilities for essential administrative information and systems.
 
@@ -8014,7 +8014,7 @@ The association should periodically verify that essential information can be res
 
 A backup that has never been tested should not automatically be considered a reliable recovery mechanism.
 
-### 3.8.56 Business Continuity and Disaster Recovery
+### 7.8.56 Business Continuity and Disaster Recovery
 
 Business continuity addresses the association's ability to continue essential operations during disruptions.
 
@@ -8044,7 +8044,7 @@ For example, the association may determine that emergency contact information mu
 
 Recovery objectives should be based on organizational needs rather than unnecessary technical complexity.
 
-### 3.8.57 Emergency Administrative Access
+### 7.8.57 Emergency Administrative Access
 
 The association should establish controlled emergency access arrangements for circumstances in which ordinary administrators or authentication mechanisms become unavailable.
 
@@ -8068,7 +8068,7 @@ Use of emergency access should be documented and reviewed afterward.
 
 The association should periodically verify that emergency access arrangements remain operational.
 
-### 3.8.58 Administrative Testing and Operational Readiness
+### 7.8.58 Administrative Testing and Operational Readiness
 
 Before implementing replacement administrative systems, the association should verify that those systems can support required organizational functions.
 
@@ -8095,7 +8095,7 @@ The association should document material deficiencies and establish corrective a
 
 Operational readiness should be demonstrated through successful activities rather than assumed from software availability.
 
-### 3.8.59 Administrative System Implementation
+### 7.8.59 Administrative System Implementation
 
 The association should implement replacement administrative infrastructure through a controlled sequence.
 
@@ -8125,7 +8125,7 @@ Optional improvements may be implemented after operational continuity has been e
 
 The objective is to establish reliable administration rather than delay the transition until every desired technology feature has been implemented.
 
-### 3.8.60 Parallel Operation and Administrative Cutover
+### 7.8.60 Parallel Operation and Administrative Cutover
 
 Certain administrative functions may benefit from a limited period of parallel operation during the transition.
 
@@ -8149,7 +8149,7 @@ Duplicate payments, conflicting homeowner communications, inconsistent accountin
 
 The association should identify the authoritative system for each administrative function throughout the transition.
 
-### 3.8.61 Training and Administrative Competency
+### 7.8.61 Training and Administrative Competency
 
 Technology implementation should include appropriate training for authorized administrators.
 
@@ -8179,7 +8179,7 @@ Similarly, a financial administrator does not necessarily require unrestricted t
 
 The association should establish sufficient documentation and instruction to allow qualified successors to assume administrative responsibilities.
 
-### 3.8.62 Homeowner Technology Accessibility
+### 7.8.62 Homeowner Technology Accessibility
 
 Administrative modernization should improve homeowner access rather than create new barriers to association services.
 
@@ -8203,7 +8203,7 @@ The purpose of technology is to simplify participation and service access.
 
 Technology adoption should not unnecessarily diminish the ability of homeowners to exercise their membership rights.
 
-### 3.8.63 Technology Budgeting and Total Cost of Ownership
+### 7.8.63 Technology Budgeting and Total Cost of Ownership
 
 Administrative technology should be incorporated into the association's financial operating plan.
 
@@ -8237,7 +8237,7 @@ The board should periodically review technology subscriptions and discontinue un
 
 Technology expenditures should remain consistent with the financial sustainability principles established in Section 3.6.
 
-### 3.8.64 Administrative Workload and Volunteer Sustainability
+### 7.8.64 Administrative Workload and Volunteer Sustainability
 
 Administrative technology should reduce unnecessary workload rather than create additional responsibilities without organizational benefit.
 
@@ -8262,7 +8262,7 @@ Where administrative requirements exceed sustainable volunteer capacity, the ass
 
 A sustainable administrative system should support the individuals performing the work rather than depend on their willingness to absorb organizational inefficiencies.
 
-### 3.8.65 Administrative Performance Measurement
+### 7.8.65 Administrative Performance Measurement
 
 The association should establish measurable indicators to evaluate the effectiveness of its administrative infrastructure.
 
@@ -8293,7 +8293,7 @@ The association should evaluate both administrative efficiency and the quality o
 
 Reducing response time is not necessarily beneficial if decisions become less accurate, less accountable, or inconsistent with applicable requirements.
 
-### 3.8.66 Administrative Governance and Technology Oversight
+### 7.8.66 Administrative Governance and Technology Oversight
 
 The association should establish appropriate oversight of its administrative infrastructure.
 
@@ -8322,7 +8322,7 @@ The association should distinguish between technical expertise and governing aut
 
 Technical administrators provide organizational capabilities. The board and membership retain their respective governing responsibilities.
 
-### 3.8.67 Administrative Technology Succession
+### 7.8.67 Administrative Technology Succession
 
 Administrative technology should be designed to survive changes in leadership and personnel.
 
@@ -8361,7 +8361,7 @@ The association should periodically evaluate whether another qualified individua
 
 Administrative independence requires technology succession as well as governance succession.
 
-### 3.8.68 Administrative Systems Transition Checklist
+### 7.8.68 Administrative Systems Transition Checklist
 
 #### Organizational Planning
 
@@ -8458,7 +8458,7 @@ The checklist should be adapted to the association's organizational size, admini
 
 Outstanding administrative deficiencies should remain documented and assigned until resolved or formally addressed through an authorized organizational decision.
 
-### 3.8.69 Administrative Independence as an Organizational Principle
+### 7.8.69 Administrative Independence as an Organizational Principle
 
 The establishment of administrative systems represents a fundamental component of organizational independence.
 
@@ -8501,7 +8501,7 @@ True administrative independence exists when the association possesses the infor
 
 Individuals administer the organization. Systems preserve its operational capabilities. Governance establishes its authority. The membership remains the foundation of the association.
 
-## 3.9 Communicating With Homeowners
+## 7.9 Communicating With Homeowners
 
 Effective communication is a fundamental responsibility of a homeowners association. Communication establishes the relationship between the membership, elected directors, officers, administrative personnel, committees, and professional service providers.
 
@@ -8530,7 +8530,7 @@ Homeowners should be able to obtain information, request assistance, express con
 
 Communication is an institutional responsibility of the association.
 
-### 3.9.1 Homeowners as Association Members
+### 7.9.1 Homeowners as Association Members
 
 A homeowners association is fundamentally a membership organization.
 
@@ -8557,7 +8557,7 @@ Directors serve in representative governance positions. Their responsibilities i
 
 Communication procedures should reflect this relationship rather than establish unnecessary barriers between the membership and its elected representatives.
 
-### 3.9.2 Principles of Homeowner Communication
+### 7.9.2 Principles of Homeowner Communication
 
 The association should establish communication principles that guide both formal and informal interactions.
 
@@ -8580,7 +8580,7 @@ These principles should apply regardless of whether a homeowner supports the cur
 
 Communication should be administered according to organizational responsibilities rather than individual preferences.
 
-### 3.9.3 Legal and Governing-Document Requirements
+### 7.9.3 Legal and Governing-Document Requirements
 
 The association should distinguish between legally required communications and voluntarily established communication practices.
 
@@ -8614,7 +8614,7 @@ Similarly, communication policies adopted by the board should not eliminate righ
 
 Where requirements are unclear, the association should obtain appropriate legal guidance.
 
-### 3.9.4 Establishing a Transition Communication Plan
+### 7.9.4 Establishing a Transition Communication Plan
 
 The transition from professional management to self-management should be supported by a formal communication plan.
 
@@ -8640,7 +8640,7 @@ Communication should begin sufficiently in advance of the transition to allow ho
 
 Homeowners should not discover that the management relationship has ended only when a payment fails, a portal becomes inaccessible, or a maintenance request remains unanswered.
 
-### 3.9.5 Transition Communication Schedule
+### 7.9.5 Transition Communication Schedule
 
 The association should establish a communication schedule aligned with the management transition.
 
@@ -8663,7 +8663,7 @@ These intervals are illustrative and should be adapted to contractual deadlines,
 
 The association should provide additional communication when significant changes affect homeowner obligations, financial arrangements, or essential services.
 
-### 3.9.6 Initial Transition Announcement
+### 7.9.6 Initial Transition Announcement
 
 The initial transition announcement should provide homeowners with a clear and factual explanation of the organizational decision.
 
@@ -8686,7 +8686,7 @@ The purpose of the announcement is to inform the membership and establish confid
 
 Historical contractual disputes, financial concerns, and potential legal claims should be addressed through appropriate governance, financial, and legal processes rather than through unnecessarily adversarial community announcements.
 
-### 3.9.7 Illustrative Homeowner Transition Notice
+### 7.9.7 Illustrative Homeowner Transition Notice
 
 The following illustrates the information that may be included in a formal transition announcement.
 
@@ -8716,7 +8716,7 @@ The following illustrates the information that may be included in a formal trans
 
 The notice should be modified to reflect the association's actual circumstances, authorized decisions, implementation schedule, and applicable notice requirements.
 
-### 3.9.8 Communicating Financial Changes
+### 7.9.8 Communicating Financial Changes
 
 Financial communication requires particular care during a management transition.
 
@@ -8748,7 +8748,7 @@ Because fraudulent payment redirection is a significant financial risk, changes 
 
 Homeowners should be encouraged to independently verify unexpected requests involving changes to banking information.
 
-### 3.9.9 Communicating Maintenance and Service Continuity
+### 7.9.9 Communicating Maintenance and Service Continuity
 
 The association should explain how existing maintenance and operational services will continue following the management transition.
 
@@ -8773,7 +8773,7 @@ The association should avoid implying that self-management eliminates existing c
 
 Homeowners should understand that the management model may change while the association's underlying property responsibilities remain in effect.
 
-### 3.9.10 Communicating Governance Continuity
+### 7.9.10 Communicating Governance Continuity
 
 The transition to self-management should not create uncertainty regarding the association's governance structure.
 
@@ -8797,7 +8797,7 @@ Where governance amendments are proposed as part of the transition, those propos
 
 Administrative modernization should preserve the association's lawful governance structure.
 
-### 3.9.11 Official Communication Channels
+### 7.9.11 Official Communication Channels
 
 The association should establish official communication channels that remain available through changes in leadership.
 
@@ -8823,7 +8823,7 @@ Personal social media accounts, neighborhood discussion groups, private messagin
 
 Informal communication may provide useful community interaction, but significant organizational decisions and administrative commitments should be documented through authorized systems.
 
-### 3.9.12 Position-Based Communication
+### 7.9.12 Position-Based Communication
 
 Communication responsibilities should be associated with organizational positions rather than permanently assigned to particular individuals.
 
@@ -8852,7 +8852,7 @@ When an individual leaves office, the relevant communication address and organiz
 
 Homeowners should not be required to learn new personal email addresses every time the board changes.
 
-### 3.9.13 Direct Access to Responsible Organizational Positions
+### 7.9.13 Direct Access to Responsible Organizational Positions
 
 A self-managed association should establish practical methods through which homeowners can communicate with the individuals responsible for particular organizational functions.
 
@@ -8878,7 +8878,7 @@ Direct administrative communication does not independently authorize an officer,
 
 The objective is to connect homeowners with the appropriate organizational responsibility while preserving established governance authority.
 
-### 3.9.14 Centralized Communication Intake
+### 7.9.14 Centralized Communication Intake
 
 Although direct communication with responsible positions may improve efficiency, the association should also maintain a general communication channel for homeowners who are uncertain where to direct a request.
 
@@ -8900,7 +8900,7 @@ The association should internally redirect incorrectly routed requests.
 
 Centralized intake should support administrative coordination without unnecessarily concentrating decision-making authority in one individual.
 
-### 3.9.15 Communication and Responsibility Matrix
+### 7.9.15 Communication and Responsibility Matrix
 
 The association should publish a homeowner communication guide identifying common administrative matters and their appropriate points of contact.
 
@@ -8929,7 +8929,7 @@ The matrix should identify organizational functions rather than rely exclusively
 
 Contact information should remain current and accessible to the membership.
 
-### 3.9.16 Homeowner Service Standards
+### 7.9.16 Homeowner Service Standards
 
 The association should establish reasonable communication and service expectations.
 
@@ -8957,7 +8957,7 @@ Acknowledgment should be distinguished from final resolution.
 
 A homeowner may receive prompt confirmation that a request was received even when resolution requires additional investigation, professional advice, contractor scheduling, or formal board authorization.
 
-### 3.9.17 Emergency Communication
+### 7.9.17 Emergency Communication
 
 Emergency communication should operate separately from ordinary administrative correspondence.
 
@@ -8991,7 +8991,7 @@ Emergency instructions should identify:
 
 The association should not advertise continuous emergency availability unless appropriate arrangements have been established to support that commitment.
 
-### 3.9.18 Administrative Availability and Reasonable Boundaries
+### 7.9.18 Administrative Availability and Reasonable Boundaries
 
 Self-management does not necessarily require directors, officers, or volunteers to maintain continuous personal availability.
 
@@ -9014,7 +9014,7 @@ The association should provide reliable alternatives when an assigned individual
 
 Communication boundaries should protect volunteer sustainability while preserving homeowners' ability to receive assistance and exercise their rights.
 
-### 3.9.19 Administrative Communication Versus Formal Governance
+### 7.9.19 Administrative Communication Versus Formal Governance
 
 The association should distinguish between routine administrative communication and formal governance decisions.
 
@@ -9044,7 +9044,7 @@ Similarly, an informal discussion between directors should not automatically be 
 
 Official organizational positions should be supported by the applicable governance records.
 
-### 3.9.20 Proactive Information Disclosure
+### 7.9.20 Proactive Information Disclosure
 
 An effective communication model should reduce the need for homeowners to repeatedly request routine organizational information.
 
@@ -9077,7 +9077,7 @@ The association should apply the controlled disclosure, confidentiality, and red
 
 Transparency should be a routine organizational practice rather than an exceptional administrative activity.
 
-### 3.9.21 Communicating Board Decisions
+### 7.9.21 Communicating Board Decisions
 
 Homeowners should receive appropriate information concerning significant decisions affecting the association.
 
@@ -9099,7 +9099,7 @@ Communication should distinguish between approved decisions and matters still un
 
 Homeowners should not be led to believe that a proposal has been adopted when required authorization remains outstanding.
 
-### 3.9.22 Explaining the Rationale for Decisions
+### 7.9.22 Explaining the Rationale for Decisions
 
 Transparency involves more than communicating the final outcome of a decision.
 
@@ -9125,7 +9125,7 @@ However, confidentiality should not be used as a general substitute for explaini
 
 Communicating decision rationale supports informed homeowner participation and reduces unnecessary speculation.
 
-### 3.9.23 Financial Communication and Assessment Transparency
+### 7.9.23 Financial Communication and Assessment Transparency
 
 Homeowners should receive sufficient financial information to understand how their assessment contributions are being administered.
 
@@ -9162,7 +9162,7 @@ Where financial savings are projected through self-management, the association s
 
 Financial communication should be supported by approved budgets, financial reports, and other appropriate records rather than unsupported assurances.
 
-### 3.9.24 Communicating Budget Variances and Financial Problems
+### 7.9.24 Communicating Budget Variances and Financial Problems
 
 The association should communicate significant financial problems before they become unnecessarily difficult to resolve.
 
@@ -9187,7 +9187,7 @@ Likewise, material financial problems should not be concealed merely because dis
 
 The objective is to allow the membership to understand the association's financial condition and participate appropriately in consequential organizational decisions.
 
-### 3.9.25 Homeowner Participation in Governance
+### 7.9.25 Homeowner Participation in Governance
 
 Communication should support meaningful homeowner participation.
 
@@ -9214,7 +9214,7 @@ However, constructive participation should be encouraged rather than unnecessari
 
 A sustainable association benefits when members understand how their organization operates and have meaningful opportunities to contribute.
 
-### 3.9.26 Homeowner-Sponsored Proposals
+### 7.9.26 Homeowner-Sponsored Proposals
 
 The association should establish a consistent procedure through which homeowners may submit proposals for organizational consideration.
 
@@ -9251,7 +9251,7 @@ A proposal should not be represented as approved merely because it was received 
 
 Similarly, a communication policy should not be used to prevent members from exercising applicable statutory or governing-document rights to petition, propose amendments, request meetings, or participate in voting.
 
-### 3.9.27 Communicating Proposed Policy Changes
+### 7.9.27 Communicating Proposed Policy Changes
 
 Proposed policy changes should be communicated in a manner that allows homeowners to understand their potential effect.
 
@@ -9280,7 +9280,7 @@ Where applicable law requires advance notice, opportunities for member comment, 
 
 Administrative communication should support lawful policy development rather than create the appearance that proposed changes are already binding.
 
-### 3.9.28 Meeting Notices and Supporting Information
+### 7.9.28 Meeting Notices and Supporting Information
 
 The association should maintain established procedures for communicating board and membership meetings.
 
@@ -9305,7 +9305,7 @@ Supplemental electronic communication may improve accessibility but should not r
 
 The association should maintain records of notices, distribution dates, and supporting meeting materials.
 
-### 3.9.29 Homeowner Comments During Meetings
+### 7.9.29 Homeowner Comments During Meetings
 
 The association should establish reasonable procedures for receiving homeowner comments during meetings where participation is permitted.
 
@@ -9330,7 +9330,7 @@ Applicable legal and governing-document requirements concerning member participa
 
 The purpose of meeting procedures is to support productive governance rather than unnecessarily restrict membership involvement.
 
-### 3.9.30 Written Questions and Organizational Responses
+### 7.9.30 Written Questions and Organizational Responses
 
 Homeowners may submit written questions concerning governance, finances, property maintenance, contracts, administrative procedures, or other association matters.
 
@@ -9354,7 +9354,7 @@ However, previously answered questions may warrant further review when circumsta
 
 Written responses should accurately reflect available information rather than speculate about organizational authority or historical events.
 
-### 3.9.31 Homeowner Complaints and Grievance Administration
+### 7.9.31 Homeowner Complaints and Grievance Administration
 
 The association should establish an organized process for receiving and evaluating homeowner complaints.
 
@@ -9391,7 +9391,7 @@ Complaints should not be dismissed solely because they concern the conduct or de
 
 Where a complaint involves the individual ordinarily responsible for reviewing it, the association should establish an appropriate alternative review arrangement.
 
-### 3.9.32 Escalation of Unresolved Administrative Matters
+### 7.9.32 Escalation of Unresolved Administrative Matters
 
 The association should provide a practical escalation process for matters that remain unresolved through ordinary administrative channels.
 
@@ -9423,7 +9423,7 @@ Internal administrative procedures should not be represented as eliminating a ho
 
 The objective is to resolve organizational matters efficiently at the appropriate level of authority.
 
-### 3.9.33 Respectful Disagreement and Organizational Accountability
+### 7.9.33 Respectful Disagreement and Organizational Accountability
 
 Disagreement is an ordinary component of representative governance.
 
@@ -9464,7 +9464,7 @@ Communication standards should distinguish protected or legitimate participation
 
 Accountability and respectful communication are complementary organizational principles.
 
-### 3.9.34 Nonretaliation and Equal Administrative Treatment
+### 7.9.34 Nonretaliation and Equal Administrative Treatment
 
 The association should administer homeowner communications, services, and information access consistently across the membership.
 
@@ -9489,7 +9489,7 @@ Where individualized restrictions are necessary for legitimate security, confide
 
 The objective is to preserve equal treatment while addressing legitimate organizational risks.
 
-### 3.9.35 Communication Restrictions and Protective Procedures
+### 7.9.35 Communication Restrictions and Protective Procedures
 
 In exceptional circumstances, the association may need to establish additional procedures addressing threatening conduct, excessive administrative disruption, genuine harassment, or other significant communication concerns.
 
@@ -9515,7 +9515,7 @@ A communication restriction should not be treated as a general forfeiture of mem
 
 Restrictions should be periodically reviewed and modified or discontinued when their underlying justification no longer exists.
 
-### 3.9.36 Distinguishing Community Conflict from Organizational Disputes
+### 7.9.36 Distinguishing Community Conflict from Organizational Disputes
 
 Homeowners associations operate within residential communities where organizational relationships and personal relationships frequently overlap.
 
@@ -9539,7 +9539,7 @@ Similarly, a personal disagreement should not prevent the association from appro
 
 Organizational procedures should help prevent personal relationships from determining administrative outcomes.
 
-### 3.9.37 Confidentiality in Homeowner Communications
+### 7.9.37 Confidentiality in Homeowner Communications
 
 The association should protect confidential information when communicating with homeowners.
 
@@ -9565,7 +9565,7 @@ Confidentiality determinations should remain consistent with applicable informat
 
 Confidentiality should protect legitimate interests rather than conceal otherwise disclosable organizational activities.
 
-### 3.9.38 Homeowner Communication Records
+### 7.9.38 Homeowner Communication Records
 
 Significant homeowner communications should be preserved as organizational records.
 
@@ -9592,7 +9592,7 @@ Significant organizational commitments should not exist exclusively within perso
 
 The association should apply appropriate retention, classification, and access controls to communication records.
 
-### 3.9.39 Personal Email, Text Messaging, and Informal Communication
+### 7.9.39 Personal Email, Text Messaging, and Informal Communication
 
 Directors and homeowners may communicate informally through personal email, text messaging, telephone calls, or neighborhood conversations.
 
@@ -9614,7 +9614,7 @@ Informal communication should not become an undocumented alternative to establis
 
 The association should also avoid conducting consequential governance deliberations through private communication channels in a manner inconsistent with applicable meeting and governance requirements.
 
-### 3.9.40 Social Media and Community Discussion Platforms
+### 7.9.40 Social Media and Community Discussion Platforms
 
 Neighborhood social media groups and community discussion platforms may provide opportunities for communication and community engagement.
 
@@ -9637,7 +9637,7 @@ Unofficial neighborhood discussions should not automatically be interpreted as o
 
 The association should avoid using official communication platforms to promote personal disputes, individual election candidates, or factional interests.
 
-### 3.9.41 Neutrality of Official Communication Channels
+### 7.9.41 Neutrality of Official Communication Channels
 
 Official communication resources should be administered for the benefit of the association as a continuing organization.
 
@@ -9659,7 +9659,7 @@ The board may explain its authorized recommendations and decisions.
 
 However, communication should accurately distinguish those recommendations from binding organizational requirements and should remain consistent with applicable election, participation, and governing-document requirements.
 
-### 3.9.42 Correcting Inaccurate Organizational Information
+### 7.9.42 Correcting Inaccurate Organizational Information
 
 The association should establish procedures for correcting materially inaccurate information distributed through official communication channels.
 
@@ -9684,7 +9684,7 @@ Correcting inaccurate information should be treated as a normal component of org
 
 The association should not avoid issuing a correction merely because doing so may reveal an administrative mistake.
 
-### 3.9.43 Communicating Uncertainty and Unresolved Matters
+### 7.9.43 Communicating Uncertainty and Unresolved Matters
 
 Not every homeowner question can be answered immediately or conclusively.
 
@@ -9709,7 +9709,7 @@ Similarly, it should avoid presenting preliminary concerns as established findin
 
 Clear communication of uncertainty supports informed participation and helps preserve institutional credibility.
 
-### 3.9.44 Communicating During Financial or Legal Disputes
+### 7.9.44 Communicating During Financial or Legal Disputes
 
 The association may experience contractual disputes, financial investigations, insurance claims, litigation, or other sensitive organizational matters.
 
@@ -9737,7 +9737,7 @@ The association should consult qualified legal counsel concerning communication 
 
 Historical accountability should be pursued through appropriate organizational processes rather than public speculation.
 
-### 3.9.45 Community Newsletters and Periodic Updates
+### 7.9.45 Community Newsletters and Periodic Updates
 
 The association may establish a periodic newsletter or organizational update.
 
@@ -9766,7 +9766,7 @@ Publication frequency should reflect the association's actual communication requ
 
 The objective is to provide useful information rather than create unnecessary administrative work.
 
-### 3.9.46 Monthly Organizational Communication
+### 7.9.46 Monthly Organizational Communication
 
 A self-managed association may benefit from a standardized monthly organizational update.
 
@@ -9791,7 +9791,7 @@ Supporting records should remain available according to applicable access requir
 
 A standardized reporting structure improves consistency and reduces the administrative effort associated with preparing periodic communications.
 
-### 3.9.47 Frequently Asked Questions and Self-Service Information
+### 7.9.47 Frequently Asked Questions and Self-Service Information
 
 The association should develop a centralized frequently asked questions resource addressing recurring homeowner inquiries.
 
@@ -9822,7 +9822,7 @@ The resource should be reviewed when governing documents, policies, contracts, o
 
 A well-maintained self-service information resource can reduce repetitive administrative inquiries while improving homeowner access.
 
-### 3.9.48 Homeowner Orientation
+### 7.9.48 Homeowner Orientation
 
 New homeowners should receive an orientation package explaining the association's organizational structure, responsibilities, communication procedures, and available information.
 
@@ -9850,7 +9850,7 @@ The association should periodically review orientation materials to ensure that 
 
 New homeowners should not be required to independently reconstruct the association's operating procedures through conversations with existing residents.
 
-### 3.9.49 Homeowner Accessibility and Communication Preferences
+### 7.9.49 Homeowner Accessibility and Communication Preferences
 
 The association should recognize that homeowners may have different communication preferences, technology capabilities, and accessibility requirements.
 
@@ -9874,7 +9874,7 @@ Communication preferences should be documented and maintained within the members
 
 Accessibility should be considered an organizational requirement rather than an optional technology feature.
 
-### 3.9.50 Plain-Language Communication
+### 7.9.50 Plain-Language Communication
 
 Association communications should be understandable to homeowners who do not possess specialized legal, financial, administrative, or technical knowledge.
 
@@ -9899,7 +9899,7 @@ A proposed governing-document amendment may include formal legal language while 
 
 Plain-language explanations should supplement rather than modify the underlying authoritative documents.
 
-### 3.9.51 Community Surveys and Advisory Feedback
+### 7.9.51 Community Surveys and Advisory Feedback
 
 The association may use surveys and other advisory feedback mechanisms to better understand homeowner preferences and concerns.
 
@@ -9927,7 +9927,7 @@ Where appropriate, summarized results should be communicated to homeowners.
 
 The purpose of advisory feedback is to improve organizational understanding rather than manufacture support for predetermined decisions.
 
-### 3.9.52 Community Engagement and Voluntary Participation
+### 7.9.52 Community Engagement and Voluntary Participation
 
 Self-management creates opportunities for homeowners to contribute to community activities beyond traditional board service.
 
@@ -9962,7 +9962,7 @@ Homeowners should not be pressured to contribute labor, professional services, o
 
 Community participation should be encouraged through invitation and shared organizational purpose rather than social pressure.
 
-### 3.9.53 Communicating Community-Funded Initiatives
+### 7.9.53 Communicating Community-Funded Initiatives
 
 The association may establish authorized initiatives supported through voluntary homeowner contributions, donated materials, or volunteer labor.
 
@@ -9989,7 +9989,7 @@ Financial contributions should be administered transparently according to the fi
 
 Community-funded initiatives should support neighborhood improvement without unnecessarily creating divisions between participating and nonparticipating homeowners.
 
-### 3.9.54 Protecting Community Relationships
+### 7.9.54 Protecting Community Relationships
 
 A homeowners association operates within a residential environment where members continue living near one another regardless of changes in board leadership or governance outcomes.
 
@@ -10014,7 +10014,7 @@ Members may disagree about how the association should operate while continuing t
 
 Community relationships should not determine eligibility for association services, information access, or governance participation.
 
-### 3.9.55 Rebuilding Institutional Trust
+### 7.9.55 Rebuilding Institutional Trust
 
 A transition to self-management may occur following financial concerns, governance disagreements, dissatisfaction with professional management, or a decline in homeowner confidence.
 
@@ -10046,7 +10046,7 @@ The association should pursue verified organizational improvements while avoidin
 
 Trust should emerge from dependable systems rather than expectations of personal loyalty.
 
-### 3.9.56 Communication During Leadership Changes
+### 7.9.56 Communication During Leadership Changes
 
 Communication continuity should be maintained whenever directors, officers, administrators, or committee members change responsibilities.
 
@@ -10070,7 +10070,7 @@ Position-based communication channels should continue operating without unnecess
 
 Leadership changes should be communicated as ordinary organizational events rather than circumstances requiring homeowners to rebuild their relationship with the association.
 
-### 3.9.57 Communication Responsibilities and Oversight
+### 7.9.57 Communication Responsibilities and Oversight
 
 The association should assign communication responsibilities to established organizational positions.
 
@@ -10097,7 +10097,7 @@ An individual responsible for preparing or distributing information should not a
 
 Material communications should receive appropriate review before publication.
 
-### 3.9.58 Communication Approval and Publication Controls
+### 7.9.58 Communication Approval and Publication Controls
 
 The association should establish communication approval procedures proportionate to the significance of the information being published.
 
@@ -10122,7 +10122,7 @@ Approval procedures should protect the accuracy and legitimacy of consequential 
 
 The association should maintain appropriate records of significant published communications.
 
-### 3.9.59 Communication Performance Measurement
+### 7.9.59 Communication Performance Measurement
 
 The association should periodically evaluate the effectiveness of its homeowner communication framework.
 
@@ -10153,7 +10153,7 @@ A low complaint volume does not independently establish homeowner satisfaction i
 
 Communication effectiveness should be evaluated according to both administrative performance and the quality of homeowner access.
 
-### 3.9.60 Homeowner Communication Transition Checklist
+### 7.9.60 Homeowner Communication Transition Checklist
 
 #### Transition Communication
 
@@ -10229,7 +10229,7 @@ The checklist should be adapted to the association's legal obligations, administ
 
 Outstanding communication deficiencies should remain documented and assigned until resolved or formally addressed through appropriate organizational procedures.
 
-### 3.9.61 Communication as an Organizational Principle
+### 7.9.61 Communication as an Organizational Principle
 
 Effective communication establishes the connection between the association's governing authority and its membership.
 
@@ -10257,7 +10257,7 @@ Homeowners do not have to be friends to be good neighbors. They must, however, r
 
 An association should be governed through lawful authority, administered through reliable systems, and connected to its membership through accessible and accountable communication.
 
-## 3.10 A 90-Day Transition Framework
+## 7.10 A 90-Day Transition Framework
 
 Transitioning from professional management to self-management should be administered as a structured organizational transformation project.
 
@@ -10281,7 +10281,7 @@ The objective is not simply to complete the transition within 90 days.
 
 The objective is to establish a sustainable association capable of independently performing its essential organizational responsibilities.
 
-### 3.10.1 Transition Objectives
+### 7.10.1 Transition Objectives
 
 Before implementation begins, the association should establish clearly defined transition objectives.
 
@@ -10302,7 +10302,7 @@ The objectives should reflect the organizational principles established througho
 
 These objectives should provide the foundation for evaluating whether the transition has achieved its intended organizational outcomes.
 
-### 3.10.2 Establishing the Transition Project
+### 7.10.2 Establishing the Transition Project
 
 The association should formally establish the transition as an authorized organizational project.
 
@@ -10330,7 +10330,7 @@ The transition should not be administered as a collection of unrelated activitie
 
 Each activity should contribute to an established organizational objective and remain subject to appropriate coordination and oversight.
 
-### 3.10.3 Transition Governance Structure
+### 7.10.3 Transition Governance Structure
 
 The association should establish a governance structure for supervising and implementing the transition.
 
@@ -10353,7 +10353,7 @@ A transition sponsor or coordinator does not independently acquire governing aut
 
 The board remains responsible for exercising its lawful governing authority throughout the transition.
 
-### 3.10.4 Establishing Transition Workstreams
+### 7.10.4 Establishing Transition Workstreams
 
 The transition should be organized into functional workstreams.
 
@@ -10378,7 +10378,7 @@ Workstreams should operate concurrently where appropriate.
 
 The association should not unnecessarily delay one workstream merely because another workstream remains incomplete.
 
-### 3.10.5 Workstream Responsibility Assignment
+### 7.10.5 Workstream Responsibility Assignment
 
 The association should establish a responsibility assignment matrix identifying who performs, authorizes, reviews, and receives information concerning transition activities.
 
@@ -10411,7 +10411,7 @@ The matrix should be adapted to the association's actual organizational structur
 
 Where one individual performs multiple roles, the association should establish compensating controls to preserve appropriate oversight and independent verification.
 
-### 3.10.6 Establishing the Transition Baseline
+### 7.10.6 Establishing the Transition Baseline
 
 Before implementing substantial organizational changes, the association should document its existing operating condition.
 
@@ -10446,7 +10446,7 @@ Incomplete baseline information should not be represented as verified organizati
 
 The baseline should remain available for subsequent financial, operational, and performance comparisons.
 
-### 3.10.7 Defining the Transition Scope
+### 7.10.7 Defining the Transition Scope
 
 The association should establish clear boundaries around the activities included in the transition.
 
@@ -10469,7 +10469,7 @@ Optional improvements should not unnecessarily delay essential operational readi
 
 The association should avoid expanding the transition project into an unrestricted organizational modernization initiative.
 
-### 3.10.8 Establishing the Transition Budget
+### 7.10.8 Establishing the Transition Budget
 
 The association should establish a separate transition budget identifying anticipated nonrecurring implementation expenses.
 
@@ -10496,7 +10496,7 @@ Projected annual management savings should not automatically be treated as immed
 
 The association should account for continuing contractual payments, overlapping administrative services, and other temporary financial obligations.
 
-### 3.10.9 Transition Dependencies and Critical Path
+### 7.10.9 Transition Dependencies and Critical Path
 
 Certain transition activities depend on the successful completion of preceding activities.
 
@@ -10524,7 +10524,7 @@ Delays affecting critical-path activities may require modification of the transi
 
 The association should distinguish between delays that prevent independent operations and delays that affect only optional improvements.
 
-### 3.10.10 Establishing the Transition Project Register
+### 7.10.10 Establishing the Transition Project Register
 
 The association should maintain a centralized project register identifying all significant transition activities.
 
@@ -10555,7 +10555,7 @@ A spreadsheet, project management application, or appropriately configured admin
 
 The objective is effective coordination rather than unnecessary project management complexity.
 
-### 3.10.11 Transition Status Classification
+### 7.10.11 Transition Status Classification
 
 The association should establish consistent classifications for monitoring transition activities.
 
@@ -10579,7 +10579,7 @@ For example, receiving a financial data export represents completion of a transf
 
 Project reporting should reflect verified organizational progress rather than administrative activity alone.
 
-### 3.10.12 The 90-Day Transition Schedule
+### 7.10.12 The 90-Day Transition Schedule
 
 The following schedule illustrates the relationship between the three primary implementation phases.
 
@@ -10597,7 +10597,7 @@ The schedule should be coordinated with the actual effective date of management 
 
 The association should establish a revised schedule when contractual or organizational circumstances make the illustrative timeline impractical.
 
-### 3.10.13 Phase I — Authorization and Preparation
+### 7.10.13 Phase I — Authorization and Preparation
 
 The first phase establishes the legal, financial, organizational, and administrative foundation for implementation.
 
@@ -10623,7 +10623,7 @@ Phase I should establish sufficient organizational direction to proceed with imp
 
 The association should avoid making unnecessary contractual or financial commitments before its underlying authority and operational requirements have been evaluated.
 
-### 3.10.14 Days 1–7: Governance Authorization
+### 7.10.14 Days 1–7: Governance Authorization
 
 During the initial implementation period, the association should establish the authority and organizational direction necessary to proceed.
 
@@ -10656,7 +10656,7 @@ Where membership authorization is required, implementation should account for th
 
 Activities that are independently authorized may continue while additional approvals are being obtained.
 
-### 3.10.15 Days 8–14: Contractual Separation and Project Establishment
+### 7.10.15 Days 8–14: Contractual Separation and Project Establishment
 
 Once the necessary authority has been established, the association should initiate the contractual and administrative separation process.
 
@@ -10689,7 +10689,7 @@ Expected deliverables include:
 
 If termination was initiated by the management company, these activities should be adapted to the circumstances of the existing notice.
 
-### 3.10.16 Days 15–21: Organizational Inventory
+### 7.10.16 Days 15–21: Organizational Inventory
 
 The association should establish comprehensive inventories of the assets, information, obligations, and relationships necessary for independent operations.
 
@@ -10723,7 +10723,7 @@ Expected deliverables include:
 
 Identified information gaps should be documented rather than omitted from the transition project.
 
-### 3.10.17 Days 22–30: Implementation Planning
+### 7.10.17 Days 22–30: Implementation Planning
 
 The final portion of Phase I should establish the detailed operating model and prepare the association for implementation.
 
@@ -10758,7 +10758,7 @@ Expected deliverables include:
 
 The association should prioritize minimum essential operating capabilities over optional technology or organizational improvements.
 
-### 3.10.18 Phase I Readiness Review
+### 7.10.18 Phase I Readiness Review
 
 At the conclusion of Phase I, the board should conduct a formal implementation readiness review.
 
@@ -10782,7 +10782,7 @@ Phase I acceptance does not require completion of the records transfer, banking 
 
 It requires sufficient preparation to conduct those activities responsibly.
 
-### 3.10.19 Phase II — Implementation and Information Transfer
+### 7.10.19 Phase II — Implementation and Information Transfer
 
 The second phase establishes the administrative infrastructure necessary for independent operations.
 
@@ -10804,7 +10804,7 @@ Primary Phase II objectives include:
 
 Phase II should transform the authorized operating model into functioning organizational capabilities.
 
-### 3.10.20 Days 31–37: Establishing Independent Infrastructure
+### 7.10.20 Days 31–37: Establishing Independent Infrastructure
 
 The association should establish the accounts, systems, and administrative environments necessary to support independent operations.
 
@@ -10837,7 +10837,7 @@ Expected deliverables include:
 
 The association should not revoke necessary management company access prematurely if that action would disrupt authorized continuing services.
 
-### 3.10.21 Days 38–44: Records and Data Transfer
+### 7.10.21 Days 38–44: Records and Data Transfer
 
 The association should begin or continue the structured recovery of historical and operational information.
 
@@ -10875,7 +10875,7 @@ Missing or incomplete records should be documented and assigned for follow-up.
 
 Receipt of records should not automatically establish acceptance of their completeness or accuracy.
 
-### 3.10.22 Days 45–51: Financial and Contractual Implementation
+### 7.10.22 Days 45–51: Financial and Contractual Implementation
 
 The association should establish the financial and contractual capabilities necessary for independent administration.
 
@@ -10911,7 +10911,7 @@ Expected deliverables include:
 
 Preliminary financial balances should remain subject to final reconciliation through the management termination date.
 
-### 3.10.23 Days 52–60: Workflow Development and Verification
+### 7.10.23 Days 52–60: Workflow Development and Verification
 
 The association should establish repeatable administrative processes and test their operation.
 
@@ -10949,7 +10949,7 @@ Expected deliverables include:
 
 The association should avoid relying on untested administrative capabilities solely because the software has been configured.
 
-### 3.10.24 Phase II Implementation Review
+### 7.10.24 Phase II Implementation Review
 
 At the conclusion of Phase II, the board should evaluate the implementation status of each workstream.
 
@@ -10968,7 +10968,7 @@ The association should distinguish between essential deficiencies that prevent o
 
 Phase II completion should establish sufficient operational capability to proceed with final readiness activities.
 
-### 3.10.25 Phase III — Operational Cutover and Verification
+### 7.10.25 Phase III — Operational Cutover and Verification
 
 The third phase transfers primary administrative responsibility from the outgoing management company to the association.
 
@@ -10992,7 +10992,7 @@ The association should not declare readiness merely because the contractual term
 
 Operational readiness should be supported by demonstrated administrative capabilities.
 
-### 3.10.26 Days 61–67: Administrative Training and Verification
+### 7.10.26 Days 61–67: Administrative Training and Verification
 
 The association should prepare the individuals who will assume permanent administrative responsibilities.
 
@@ -11026,7 +11026,7 @@ Expected deliverables include:
 
 Training should establish practical competency rather than merely document attendance.
 
-### 3.10.27 Days 68–74: Homeowner and Vendor Readiness
+### 7.10.27 Days 68–74: Homeowner and Vendor Readiness
 
 The association should prepare homeowners and service providers for the effective administrative change.
 
@@ -11059,7 +11059,7 @@ Expected deliverables include:
 
 The association should provide reasonable alternatives for homeowners who cannot access electronic administrative systems.
 
-### 3.10.28 Days 75–81: Final Cutover Preparation
+### 7.10.28 Days 75–81: Final Cutover Preparation
 
 Before operational cutover, the association should conduct a coordinated review of remaining management dependencies.
 
@@ -11094,7 +11094,7 @@ Expected deliverables include:
 
 The board should review the readiness recommendation before authorizing final operational implementation.
 
-### 3.10.29 Days 82–90: Operational Cutover and Acceptance
+### 7.10.29 Days 82–90: Operational Cutover and Acceptance
 
 The final implementation period should establish the association's independent operating environment.
 
@@ -11135,7 +11135,7 @@ The effective management termination date may occur earlier or later than the il
 
 The association should coordinate cutover with actual contractual circumstances.
 
-### 3.10.30 Establishing Phase Acceptance Gates
+### 7.10.30 Establishing Phase Acceptance Gates
 
 The transition should include formal review points between major implementation phases.
 
@@ -11157,7 +11157,7 @@ The association should not advance solely because a scheduled calendar date has 
 
 Where an acceptance gate cannot be satisfied, the board should evaluate corrective actions, temporary arrangements, schedule modifications, or other authorized alternatives.
 
-### 3.10.31 Transition Readiness Classification
+### 7.10.31 Transition Readiness Classification
 
 The association should classify each major readiness requirement according to its operational condition.
 
@@ -11181,7 +11181,7 @@ Conditional readiness should identify:
 
 A critical deficiency should not be reclassified as optional merely to permit the transition project to appear complete.
 
-### 3.10.32 Minimum Viable Self-Management
+### 7.10.32 Minimum Viable Self-Management
 
 The association should distinguish between a fully developed administrative environment and the minimum capabilities necessary for safe independent operations.
 
@@ -11208,7 +11208,7 @@ The association should avoid delaying self-management solely because its long-te
 
 However, minimum viable operations must not compromise legal obligations, financial safeguards, property protection, or homeowner rights.
 
-### 3.10.33 Critical Operational Dependencies
+### 7.10.33 Critical Operational Dependencies
 
 Certain deficiencies may create unacceptable risks if the association assumes independent operations without appropriate replacement arrangements.
 
@@ -11231,7 +11231,7 @@ Where a critical dependency remains unresolved, the association should establish
 
 The association should not interpret the expiration of a management agreement as eliminating the need to address critical operational dependencies.
 
-### 3.10.34 Transition Testing and Acceptance Criteria
+### 7.10.34 Transition Testing and Acceptance Criteria
 
 Each essential organizational capability should have defined acceptance criteria.
 
@@ -11256,7 +11256,7 @@ Acceptance testing should include ordinary operating conditions and reasonably f
 
 Testing should use controlled sample information where practical to avoid unnecessary financial transactions or disclosure of confidential homeowner records.
 
-### 3.10.35 Financial Opening Balance Verification
+### 7.10.35 Financial Opening Balance Verification
 
 The association should establish a verified opening financial position for independent operations.
 
@@ -11291,7 +11291,7 @@ Where final accounting information is not immediately available, the association
 
 Provisional balances should not be represented as fully verified financial information.
 
-### 3.10.36 Transition Progress Reporting
+### 7.10.36 Transition Progress Reporting
 
 The transition coordinator should provide regular progress reports to the board.
 
@@ -11318,7 +11318,7 @@ Progress reports should emphasize exceptions, decisions, and organizational outc
 
 Significant progress information may be communicated to homeowners through the communication framework established in Section 3.9.
 
-### 3.10.37 Transition Dashboard
+### 7.10.37 Transition Dashboard
 
 The association may establish a simple transition dashboard to provide consolidated visibility into implementation progress.
 
@@ -11344,7 +11344,7 @@ A workstream may have a high completion percentage while remaining operationally
 
 Readiness classifications should therefore receive greater weight than completion percentages when making operational cutover decisions.
 
-### 3.10.38 Risk, Assumption, Issue, and Dependency Management
+### 7.10.38 Risk, Assumption, Issue, and Dependency Management
 
 The association may maintain a consolidated RAID register to support transition oversight.
 
@@ -11380,7 +11380,7 @@ Risks should receive appropriate mitigation and contingency arrangements.
 
 Detailed transition risk management is addressed in Section 3.11.
 
-### 3.10.39 Transition Change Management
+### 7.10.39 Transition Change Management
 
 The association may encounter circumstances requiring changes to the authorized transition scope, schedule, budget, or implementation approach.
 
@@ -11418,7 +11418,7 @@ Repeated additions to the project may create unnecessary implementation delays o
 
 Optional improvements should be deferred when they interfere with essential operational readiness.
 
-### 3.10.40 Managing External Dependencies
+### 7.10.40 Managing External Dependencies
 
 The association may depend on external organizations to complete certain transition activities.
 
@@ -11443,7 +11443,7 @@ The association should document delays and identify alternative arrangements whe
 
 A delay by an external organization should not unnecessarily prevent the association from completing unrelated implementation activities.
 
-### 3.10.41 Parallel Administrative Operations
+### 7.10.41 Parallel Administrative Operations
 
 A limited period of parallel administrative operation may help the association verify replacement processes before assuming full responsibility.
 
@@ -11474,7 +11474,7 @@ The association should prevent:
 
 Parallel operation should have a defined commencement date, purpose, responsibility structure, and conclusion date.
 
-### 3.10.42 Operational Cutover Planning
+### 7.10.42 Operational Cutover Planning
 
 Operational cutover represents the transfer of primary administrative responsibility to the association.
 
@@ -11500,7 +11500,7 @@ Where different administrative functions transition on different dates, those di
 
 The objective is to prevent uncertainty regarding who possesses operational responsibility at any particular time.
 
-### 3.10.43 Operational Cutover Authorization
+### 7.10.43 Operational Cutover Authorization
 
 Before assuming independent operations, the board should conduct a formal operational readiness review.
 
@@ -11533,7 +11533,7 @@ Where the existing management agreement must conclude despite outstanding defici
 
 The association cannot assume that declining operational acceptance automatically extends the outgoing management company's contractual responsibilities.
 
-### 3.10.44 Cutover Day Activities
+### 7.10.44 Cutover Day Activities
 
 On the effective operational cutover date, the association should coordinate a defined sequence of activities.
 
@@ -11559,7 +11559,7 @@ The association should maintain appropriate records of cutover activities.
 
 Unexpected deficiencies should be addressed according to established emergency, exception management, and continuity procedures.
 
-### 3.10.45 Contingency and Alternative Operating Arrangements
+### 7.10.45 Contingency and Alternative Operating Arrangements
 
 The association should establish contingency arrangements for circumstances in which planned implementation activities cannot be completed before management termination.
 
@@ -11584,7 +11584,7 @@ The association should avoid creating permanent dependencies through temporary a
 
 Temporary measures should preserve organizational continuity without unnecessarily compromising long-term self-management objectives.
 
-### 3.10.46 Establishing the Post-Transition Stabilization Period
+### 7.10.46 Establishing the Post-Transition Stabilization Period
 
 Operational cutover does not necessarily establish that the association has achieved a stable operating environment.
 
@@ -11609,7 +11609,7 @@ The primary objectives of stabilization include:
 
 The stabilization period should focus on establishing reliable operations rather than immediately introducing substantial new organizational initiatives.
 
-### 3.10.47 First 30 Days of Independent Operations
+### 7.10.47 First 30 Days of Independent Operations
 
 The association should closely monitor its first complete operating cycle following operational cutover.
 
@@ -11643,7 +11643,7 @@ Expected deliverables include:
 
 Successful completion of the first independent operating cycle provides meaningful evidence that the association can perform its recurring administrative responsibilities.
 
-### 3.10.48 First 60 Days of Independent Operations
+### 7.10.48 First 60 Days of Independent Operations
 
 During the second operating cycle, the association should evaluate whether initial administrative processes remain reliable.
 
@@ -11666,7 +11666,7 @@ The association should distinguish between isolated implementation problems and 
 
 Recurring deficiencies should receive appropriate corrective action rather than repeated temporary adjustments.
 
-### 3.10.49 First 90 Days of Independent Operations
+### 7.10.49 First 90 Days of Independent Operations
 
 After approximately 90 days of independent operations, the board should conduct a broader organizational performance review.
 
@@ -11695,7 +11695,7 @@ The association should evaluate whether additional administrative assistance, fi
 
 The first 90 days of independent operations should provide an opportunity to refine the operating model based on observed organizational performance.
 
-### 3.10.50 Evaluating Transition Financial Performance
+### 7.10.50 Evaluating Transition Financial Performance
 
 The association should evaluate the financial results of its management transition using consistent and documented financial information.
 
@@ -11734,7 +11734,7 @@ The association should not extrapolate a single unusually favorable month into g
 
 A complete financial evaluation should also distinguish recurring savings from one-time transition expenses.
 
-### 3.10.51 Transition Cost Recovery
+### 7.10.51 Transition Cost Recovery
 
 The association may evaluate the period required for verified recurring administrative savings to recover the nonrecurring expenses associated with implementation.
 
@@ -11765,7 +11765,7 @@ The calculation should not be interpreted as a guaranteed financial outcome.
 
 The association should evaluate actual service quality, administrative capacity, volunteer workload, and continuing organizational risk alongside direct financial savings.
 
-### 3.10.52 Benefits Realization Management
+### 7.10.52 Benefits Realization Management
 
 The financial benefits of self-management should be evaluated alongside nonfinancial organizational improvements.
 
@@ -11791,7 +11791,7 @@ Where possible, the association should compare post-transition performance with 
 
 Benefits should not be reported as achieved merely because replacement systems have been implemented.
 
-### 3.10.53 Transition Documentation and Institutional Memory
+### 7.10.53 Transition Documentation and Institutional Memory
 
 The transition itself should become part of the association's permanent organizational history.
 
@@ -11824,7 +11824,7 @@ These records should be maintained under the information governance framework es
 
 The association should be able to explain its historical transition without relying on the personal recollections of individuals who participated.
 
-### 3.10.54 Lessons Learned
+### 7.10.54 Lessons Learned
 
 Following implementation and stabilization, the association should conduct a lessons-learned review.
 
@@ -11851,7 +11851,7 @@ The purpose is to preserve organizational knowledge and improve future administr
 
 Where significant errors or governance concerns are identified, those matters should receive appropriate review through established accountability procedures.
 
-### 3.10.55 Transition Project Closeout
+### 7.10.55 Transition Project Closeout
 
 The board should formally review the transition project's completion status.
 
@@ -11882,7 +11882,7 @@ Project closure should not automatically constitute a release of contractual cla
 
 The association may achieve operational independence while continuing to resolve historical matters involving the former management company.
 
-### 3.10.56 Continuing Obligations Register
+### 7.10.56 Continuing Obligations Register
 
 Unresolved transition matters should remain documented after the formal project concludes.
 
@@ -11905,7 +11905,7 @@ Each obligation should have an assigned responsible position, applicable deadlin
 
 Continuing obligations should not disappear from organizational oversight merely because the transition project has been closed.
 
-### 3.10.57 Comprehensive Transition Readiness Checklist
+### 7.10.57 Comprehensive Transition Readiness Checklist
 
 The following checklist consolidates the essential transition requirements established throughout Sections 3.2 through 3.9.
 
@@ -12134,7 +12134,7 @@ The following checklist consolidates the essential transition requirements estab
 
 The checklist should be adapted to the association's governing documents, applicable law, contractual obligations, administrative complexity, financial resources, and organizational requirements.
 
-### 3.10.58 Transition Completion Criteria
+### 7.10.58 Transition Completion Criteria
 
 The transition should not be declared complete solely because the outgoing management agreement has expired.
 
@@ -12172,7 +12172,7 @@ These milestones may occur at different times.
 
 A successful transition requires more than reaching the contractual termination date. It requires establishing independent organizational capabilities that remain sustainable beyond the implementation project.
 
-### 3.10.59 Formal Declaration of Operational Independence
+### 7.10.59 Formal Declaration of Operational Independence
 
 Once the board has verified the essential administrative capabilities, it may formally acknowledge that the association has commenced independent operations.
 
@@ -12196,7 +12196,7 @@ An illustrative resolution may state:
 
 The resolution should be adapted to the association's actual circumstances and reviewed by appropriate professional advisers when necessary.
 
-### 3.10.60 Transitioning from Project Management to Permanent Administration
+### 7.10.60 Transitioning from Project Management to Permanent Administration
 
 The transition project should eventually conclude.
 
@@ -12226,7 +12226,7 @@ Temporary procedures should be replaced with approved permanent operating proced
 
 The association should avoid maintaining unnecessary project administration after the associated implementation responsibilities have been completed.
 
-### 3.10.61 The Transition as an Organizational Transformation
+### 7.10.61 The Transition as an Organizational Transformation
 
 Transitioning to self-management represents more than a change in administrative service providers.
 
@@ -12269,7 +12269,7 @@ The purpose of the transition is not merely to become self-managed within 90 day
 
 The purpose is to establish an organization capable of remaining effectively self-managed for generations.
 
-## 3.11 Managing Transition Risks
+## 7.11 Managing Transition Risks
 
 Transitioning to self-management changes the manner in which a homeowners association identifies, administers, and controls organizational risks.
 
@@ -12297,7 +12297,7 @@ An effective risk management framework should accomplish the following objective
 
 Risk management should be integrated into ordinary association administration rather than treated as an occasional response to organizational failures.
 
-### 3.11.1 Enterprise Risk Management
+### 7.11.1 Enterprise Risk Management
 
 Enterprise risk management (ERM) is an organizational approach to identifying, evaluating, monitoring, and responding to risks across an organization's activities.
 
@@ -12327,7 +12327,7 @@ A small association does not necessarily require a dedicated risk management dep
 
 It does require a consistent method for identifying significant risks and assigning responsibility for their management.
 
-### 3.11.2 Distinguishing Risk from Organizational Failure
+### 7.11.2 Distinguishing Risk from Organizational Failure
 
 The association should distinguish between a risk, an existing issue, a control deficiency, an incident, and a realized loss.
 
@@ -12353,7 +12353,7 @@ A realized loss may require financial recovery and improvements to organizationa
 
 The association should not continue treating a known and existing organizational failure solely as a hypothetical risk.
 
-### 3.11.3 Risk Management Responsibilities
+### 7.11.3 Risk Management Responsibilities
 
 Risk management is a shared organizational responsibility.
 
@@ -12381,7 +12381,7 @@ A risk owner is responsible for monitoring an assigned risk, evaluating existing
 
 Risk ownership does not independently grant authority to approve expenditures, modify policies, or exercise powers reserved to the board or membership.
 
-### 3.11.4 Risk Management Lifecycle
+### 7.11.4 Risk Management Lifecycle
 
 Risk management should operate as a continuous organizational process.
 
@@ -12406,7 +12406,7 @@ These changes may include management transitions, vendor replacements, technolog
 
 Risk management should remain an ongoing organizational capability rather than a document prepared exclusively for the initial management transition.
 
-### 3.11.5 Organizational Risk Categories
+### 7.11.5 Organizational Risk Categories
 
 The association should classify risks according to their underlying organizational source.
 
@@ -12435,7 +12435,7 @@ For example, a cybersecurity incident involving online banking may create financ
 
 Risk classifications should support organizational understanding rather than unnecessarily restrict how risks are evaluated.
 
-### 3.11.6 Establishing a Risk Register
+### 7.11.6 Establishing a Risk Register
 
 The association should maintain a centralized risk register identifying material organizational risks and the measures established to manage them.
 
@@ -12469,7 +12469,7 @@ The association may maintain the register through a spreadsheet, administrative 
 
 The register should remain sufficiently simple to administer while providing meaningful organizational oversight.
 
-### 3.11.7 Risk Identification During the Transition
+### 7.11.7 Risk Identification During the Transition
 
 The transition committee should identify risks associated with the departure of the management company and the implementation of independent administration.
 
@@ -12498,7 +12498,7 @@ The association should update this assessment as additional information becomes 
 
 A preliminary risk assessment should not be considered complete merely because an initial risk register has been prepared.
 
-### 3.11.8 Inherent and Residual Risk
+### 7.11.8 Inherent and Residual Risk
 
 Risk management should distinguish between inherent risk and residual risk.
 
@@ -12526,7 +12526,7 @@ The association should evaluate whether the remaining exposure is acceptable and
 
 A risk should not be classified as eliminated merely because a control has been implemented.
 
-### 3.11.9 Assessing Risk Likelihood
+### 7.11.9 Assessing Risk Likelihood
 
 The association should evaluate the likelihood that an identified adverse event may occur.
 
@@ -12558,7 +12558,7 @@ Where reliable historical information is unavailable, the association should doc
 
 Qualitative ratings should not be represented as statistically established probabilities without supporting evidence.
 
-### 3.11.10 Assessing Risk Impact
+### 7.11.10 Assessing Risk Impact
 
 The association should evaluate the potential severity of each identified risk.
 
@@ -12595,7 +12595,7 @@ A financial loss that is relatively insignificant to a large association may be 
 
 Similarly, an event involving homeowner safety or significant legal rights may warrant a severe impact classification regardless of its immediate financial cost.
 
-### 3.11.11 Risk Scoring Methodology
+### 7.11.11 Risk Scoring Methodology
 
 The association may establish a simplified risk scoring methodology based on likelihood and impact.
 
@@ -12622,7 +12622,7 @@ A numerical score should support organizational judgment rather than replace it.
 
 Certain risks involving personal safety, unauthorized financial access, insurance interruption, statutory deadlines, or fundamental homeowner rights may require immediate attention regardless of their calculated score.
 
-### 3.11.12 Risk Assessment Matrix
+### 7.11.12 Risk Assessment Matrix
 
 A risk assessment matrix provides a standardized method for comparing identified risks.
 
@@ -12642,7 +12642,7 @@ The matrix should not create a false impression of precision.
 
 Risk assessment remains dependent on the quality of available information, the effectiveness of existing controls, and the judgment of authorized reviewers.
 
-### 3.11.13 Illustrative HOA Risk Assessment
+### 7.11.13 Illustrative HOA Risk Assessment
 
 The following illustrates how an association may evaluate several organizational risks.
 
@@ -12665,7 +12665,7 @@ Residual scores should be supported by documented reassessments of likelihood an
 
 Controls should not be assumed effective merely because they have been adopted.
 
-### 3.11.14 Risk Appetite and Risk Tolerance
+### 7.11.14 Risk Appetite and Risk Tolerance
 
 The association should establish its general willingness to accept organizational risks.
 
@@ -12696,7 +12696,7 @@ It should not accept substantial avoidable exposure to unauthorized financial tr
 
 Risk acceptance should be an informed organizational decision rather than the unintended consequence of inadequate oversight.
 
-### 3.11.15 Risk Response Strategies
+### 7.11.15 Risk Response Strategies
 
 The association may respond to identified risks through several established management strategies.
 
@@ -12717,7 +12717,7 @@ Similarly, outsourcing bookkeeping does not eliminate the board's obligation to 
 
 Each material risk response should have documented organizational authority and assigned responsibility.
 
-### 3.11.16 Preventive, Detective, Corrective, and Recovery Controls
+### 7.11.16 Preventive, Detective, Corrective, and Recovery Controls
 
 The association should establish controls that address risks before, during, and after adverse events.
 
@@ -12740,7 +12740,7 @@ Corrective and recovery controls allow the organization to respond and restore n
 
 Control design should reflect both the likelihood and potential consequences of the underlying risk.
 
-### 3.11.17 Administrative and Technical Controls
+### 7.11.17 Administrative and Technical Controls
 
 The association should distinguish between administrative, technical, physical, and professional controls.
 
@@ -12761,7 +12761,7 @@ Where technical enforcement is unavailable, the association should establish app
 
 The objective is to establish safeguards that operate in practice rather than exist exclusively as written organizational expectations.
 
-### 3.11.18 The Three Lines Model of Organizational Oversight
+### 7.11.18 The Three Lines Model of Organizational Oversight
 
 The association may adapt the principles of the Three Lines Model to its governance and administrative structure.
 
@@ -12787,7 +12787,7 @@ A bookkeeping service that maintains the financial records does not necessarily 
 
 Independent assurance should be obtained when required by applicable law, organizational risk, or appropriate governance decisions.
 
-### 3.11.19 Governance and Authority Risks
+### 7.11.19 Governance and Authority Risks
 
 Governance risks arise when organizational decisions are made without sufficient authority, documentation, oversight, or compliance with governing requirements.
 
@@ -12823,7 +12823,7 @@ The association should maintain a clear distinction between administrative conve
 
 Administrative efficiency should not be achieved by bypassing established governance requirements.
 
-### 3.11.20 Risks Associated with Excessive Concentration of Authority
+### 7.11.20 Risks Associated with Excessive Concentration of Authority
 
 Small associations may assign substantial administrative responsibilities to a limited number of individuals.
 
@@ -12860,7 +12860,7 @@ The objective is not to prevent capable individuals from contributing substantia
 
 The objective is to prevent organizational capabilities from becoming inseparable from those individuals.
 
-### 3.11.21 Financial Mismanagement Risks
+### 7.11.21 Financial Mismanagement Risks
 
 Financial mismanagement may result from administrative errors, inadequate expertise, ineffective controls, excessive discretion, conflicts of interest, or deliberate misconduct.
 
@@ -12899,7 +12899,7 @@ An accounting discrepancy does not independently establish fraud or misconduct.
 
 However, repeated unexplained discrepancies, missing documentation, and unresolved control deficiencies should receive increased organizational attention.
 
-### 3.11.22 Budget Deficit and Assessment Escalation Risks
+### 7.11.22 Budget Deficit and Assessment Escalation Risks
 
 An association may experience financial instability when recurring operating expenses exceed sustainable recurring revenue.
 
@@ -12938,7 +12938,7 @@ A recurring structural deficit requires evaluation of revenue, operating expense
 
 The association should not rely exclusively on increasing assessments without evaluating the underlying causes of financial instability.
 
-### 3.11.23 Discretionary Service Expansion Risks
+### 7.11.23 Discretionary Service Expansion Risks
 
 New discretionary services may create continuing financial obligations that exceed their initial perceived cost.
 
@@ -12965,7 +12965,7 @@ Such policies should preserve the ability to satisfy legal obligations, protect 
 
 Financial discipline should focus on maintaining existing organizational responsibilities before establishing unnecessary additional obligations.
 
-### 3.11.24 Assessment Collection Risks
+### 7.11.24 Assessment Collection Risks
 
 Assessment revenue supports the association's recurring operational and financial responsibilities.
 
@@ -13002,7 +13002,7 @@ Collection activities should comply with applicable law and governing documents.
 
 Financial risk management should not result in disproportionate or unauthorized enforcement actions against homeowners.
 
-### 3.11.25 Reserve Fund and Investment Risks
+### 7.11.25 Reserve Fund and Investment Risks
 
 Replacement reserves are intended to support future property repair and replacement obligations.
 
@@ -13032,7 +13032,7 @@ An investment producing additional interest may create unacceptable organization
 
 Reserve resources should remain subject to the financial controls and reporting requirements established in Section 3.6.
 
-### 3.11.26 Financial Fraud and Misappropriation Risks
+### 7.11.26 Financial Fraud and Misappropriation Risks
 
 Financial fraud may involve internal personnel, external service providers, compromised technology accounts, fraudulent documents, or unauthorized transactions.
 
@@ -13068,7 +13068,7 @@ No individual should possess unrestricted authority to authorize, execute, recor
 
 The association should promptly investigate suspected unauthorized transactions and consult financial institutions, insurers, accountants, or legal counsel as appropriate.
 
-### 3.11.27 Conflicts of Interest and Financial Incentive Risks
+### 7.11.27 Conflicts of Interest and Financial Incentive Risks
 
 Conflicts of interest may arise when an individual's personal, financial, professional, or family relationships influence organizational decisions.
 
@@ -13096,7 +13096,7 @@ However, the association should evaluate whether the proposed transaction is aut
 
 Individuals should not independently approve their own compensation, reimbursements, or material financial benefits.
 
-### 3.11.28 Contractual and Procurement Risks
+### 7.11.28 Contractual and Procurement Risks
 
 Contractual risks arise when the association enters, modifies, administers, renews, or terminates agreements without sufficient preparation and oversight.
 
@@ -13130,7 +13130,7 @@ Preventive measures should include:
 
 The association should evaluate contracts according to their total financial and operational consequences rather than their immediate purchase price alone.
 
-### 3.11.29 Vendor Service Interruption Risks
+### 7.11.29 Vendor Service Interruption Risks
 
 The association may experience operational disruption when a vendor becomes unavailable, discontinues services, terminates an agreement, or fails to satisfy contractual obligations.
 
@@ -13165,7 +13165,7 @@ Delayed payments, conflicting work instructions, inadequate communication, or un
 
 Vendor risk management requires reciprocal contractual accountability.
 
-### 3.11.30 Property Damage and Maintenance Risks
+### 7.11.30 Property Damage and Maintenance Risks
 
 The association should identify risks arising from maintenance activities, deferred repairs, contractor operations, environmental conditions, and inadequate property documentation.
 
@@ -13202,7 +13202,7 @@ Maintenance responsibilities should not be interpreted as unrestricted authority
 
 Where the association's authority is uncertain, the proposed activity should receive appropriate review before irreversible work occurs.
 
-### 3.11.31 Deferred Maintenance Risks
+### 7.11.31 Deferred Maintenance Risks
 
 Reducing current maintenance expenditures may temporarily improve reported financial performance while increasing future financial exposure.
 
@@ -13230,7 +13230,7 @@ Financial savings should not be reported as organizational improvements when the
 
 The association should coordinate maintenance planning with reserve studies, inspections, professional recommendations, and its approved financial operating plan.
 
-### 3.11.32 Capital Project Risks
+### 7.11.32 Capital Project Risks
 
 Major repair and replacement projects may create substantial financial, contractual, technical, and operational exposure.
 
@@ -13268,7 +13268,7 @@ Capital projects should not be administered solely according to the recommendati
 
 Independent technical expertise may be appropriate where the association lacks sufficient internal capability.
 
-### 3.11.33 Insurance Coverage Risks
+### 7.11.33 Insurance Coverage Risks
 
 Insurance provides an important mechanism for managing certain financial consequences of organizational and property-related risks.
 
@@ -13306,7 +13306,7 @@ The association should obtain direct confirmation from qualified insurance profe
 
 Insurance coverage should not be assumed solely because a management company previously administered the association's policies.
 
-### 3.11.34 Insurance and Compensated Participation
+### 7.11.34 Insurance and Compensated Participation
 
 Transitioning to self-management may change the organizational roles performed by directors, officers, volunteers, employees, and independent contractors.
 
@@ -13333,7 +13333,7 @@ Directors and officers insurance should not automatically be interpreted as prov
 
 Insurance arrangements should reflect the actual responsibilities performed under the replacement operating model.
 
-### 3.11.35 Legal and Regulatory Compliance Risks
+### 7.11.35 Legal and Regulatory Compliance Risks
 
 The association should establish procedures for identifying and monitoring applicable legal obligations.
 
@@ -13371,7 +13371,7 @@ Directors and administrators should recognize the limitations of their legal exp
 
 Material or disputed legal interpretations should receive appropriate professional review.
 
-### 3.11.36 Homeowner Property Rights Risks
+### 7.11.36 Homeowner Property Rights Risks
 
 The association should evaluate risks associated with activities affecting individually owned property and other property interests.
 
@@ -13394,7 +13394,7 @@ Where uncertainty exists, the association should consider suspending the affecte
 
 The cost of obtaining clarification may be substantially lower than the potential consequences of an unauthorized or irreversible property alteration.
 
-### 3.11.37 Records and Institutional Knowledge Risks
+### 7.11.37 Records and Institutional Knowledge Risks
 
 Association records support governance, financial administration, contractual obligations, property maintenance, and organizational accountability.
 
@@ -13420,7 +13420,7 @@ Institutional knowledge should remain under association control.
 
 A change in directors, administrators, management arrangements, or technology providers should not result in unnecessary information loss.
 
-### 3.11.38 Information Disclosure and Privacy Risks
+### 7.11.38 Information Disclosure and Privacy Risks
 
 The association may maintain confidential financial, personal, legal, contractual, and administrative information.
 
@@ -13447,7 +13447,7 @@ The association should avoid addressing privacy risks through unnecessarily rest
 
 The objective is to provide maximum lawful information access while protecting legitimate confidentiality interests.
 
-### 3.11.39 Cybersecurity Risks
+### 7.11.39 Cybersecurity Risks
 
 Self-management may require the association to assume direct responsibility for protecting its administrative technology, financial systems, information repositories, and communication channels.
 
@@ -13487,7 +13487,7 @@ The administrative technology framework established in Section 3.8 should provid
 
 Cybersecurity should remain an organizational responsibility rather than the exclusive responsibility of a technically knowledgeable volunteer.
 
-### 3.11.40 Technology Provider Dependency Risks
+### 7.11.40 Technology Provider Dependency Risks
 
 Administrative software may create organizational dependency when a provider controls essential information, workflows, credentials, or system functionality.
 
@@ -13520,7 +13520,7 @@ Risk controls may include:
 
 A management transition should not merely replace dependence on a management company with dependence on a proprietary technology provider.
 
-### 3.11.41 Artificial Intelligence Risks
+### 7.11.41 Artificial Intelligence Risks
 
 Artificial intelligence may support administrative efficiency and institutional knowledge retrieval.
 
@@ -13555,7 +13555,7 @@ AI-generated information should not independently establish legal authority, hom
 
 Artificial intelligence should strengthen human administrative capabilities without replacing human accountability.
 
-### 3.11.42 Volunteer Capacity and Burnout Risks
+### 7.11.42 Volunteer Capacity and Burnout Risks
 
 A self-managed association may rely substantially on volunteer participation.
 
@@ -13594,7 +13594,7 @@ An association should not treat excessive unpaid workload as evidence that its o
 
 Long-term sustainability requires an appropriate balance between administrative requirements and available organizational capacity.
 
-### 3.11.43 Key Person Dependency Risks
+### 7.11.43 Key Person Dependency Risks
 
 Key person risk arises when an organization's essential capabilities depend excessively on one individual.
 
@@ -13625,7 +13625,7 @@ A practical key person test is to determine whether the association could contin
 
 An organization that cannot pass this test remains operationally dependent on that individual.
 
-### 3.11.44 Leadership Succession Risks
+### 7.11.44 Leadership Succession Risks
 
 Leadership changes are ordinary organizational events.
 
@@ -13649,7 +13649,7 @@ Incoming directors should inherit an established administrative infrastructure r
 
 Long-term succession planning is addressed in Section 3.13.
 
-### 3.11.45 Professional Expertise and Competency Risks
+### 7.11.45 Professional Expertise and Competency Risks
 
 Self-management may require directors and administrators to perform responsibilities previously administered by experienced management personnel.
 
@@ -13676,7 +13676,7 @@ Volunteer participation should not replace legally required licensing, professio
 
 Appropriate professional assistance may reduce organizational exposure while preserving the financial and operational advantages of self-management.
 
-### 3.11.46 Communication and Homeowner Service Risks
+### 7.11.46 Communication and Homeowner Service Risks
 
 Inadequate communication may contribute to administrative delays, financial misunderstandings, unresolved maintenance requests, governance disputes, and reduced confidence in association leadership.
 
@@ -13697,7 +13697,7 @@ The association should implement the homeowner communication framework establish
 
 Communication risks should be managed through reliable organizational systems rather than excessive restrictions on ordinary membership participation.
 
-### 3.11.47 Governance Conflict and Community Division
+### 7.11.47 Governance Conflict and Community Division
 
 Homeowners associations operate within communities where individuals maintain ongoing residential and organizational relationships.
 
@@ -13734,7 +13734,7 @@ Organizational conflict should be managed through established procedures rather 
 
 The association should preserve accountability without unnecessarily escalating disagreements into continuing community divisions.
 
-### 3.11.48 Retaliation and Selective Administration Risks
+### 7.11.48 Retaliation and Selective Administration Risks
 
 Selective administration occurs when organizational procedures are applied differently based on personal relationships, governance positions, or unrelated disagreements rather than legitimate organizational criteria.
 
@@ -13756,7 +13756,7 @@ An individual's criticism of association management should not independently det
 
 Consistent administration protects both homeowners and the association from unnecessary disputes and allegations of improper treatment.
 
-### 3.11.49 Fair Housing and Accessibility Risks
+### 7.11.49 Fair Housing and Accessibility Risks
 
 Association decisions and administrative practices may affect homeowners with different personal circumstances, accessibility requirements, and legally protected characteristics.
 
@@ -13783,7 +13783,7 @@ Material or disputed matters should receive appropriate professional legal revie
 
 Community improvement initiatives should preserve lawful and equitable access to association services and benefits.
 
-### 3.11.50 Environmental and Seasonal Risks
+### 7.11.50 Environmental and Seasonal Risks
 
 Environmental conditions may create substantial operational and financial exposure for homeowners associations.
 
@@ -13819,7 +13819,7 @@ Environmental policies should balance property protection, legal obligations, ho
 
 Environmental risk management should support long-term stewardship rather than focus exclusively on immediate maintenance expenses.
 
-### 3.11.51 Emergency and Business Continuity Risks
+### 7.11.51 Emergency and Business Continuity Risks
 
 The association should establish the ability to continue essential operations during unexpected disruptions.
 
@@ -13855,7 +13855,7 @@ Each critical function should have an identified continuity arrangement.
 
 The association should periodically test whether these arrangements remain operational.
 
-### 3.11.52 Single Points of Failure
+### 7.11.52 Single Points of Failure
 
 A single point of failure exists when the loss of one individual, system, account, organization, or resource prevents an essential organizational function from continuing.
 
@@ -13876,7 +13876,7 @@ The association should periodically identify single points of failure across its
 
 Eliminating unnecessary single points of failure should remain a continuing organizational improvement objective.
 
-### 3.11.53 Business Impact Analysis
+### 7.11.53 Business Impact Analysis
 
 A business impact analysis evaluates the consequences of interruptions to essential organizational functions.
 
@@ -13897,7 +13897,7 @@ These recovery targets are illustrative and should not override applicable legal
 
 The association should establish recovery priorities according to the consequences of disruption rather than the technical complexity of individual systems.
 
-### 3.11.54 Contingency Planning
+### 7.11.54 Contingency Planning
 
 The association should establish alternative operating arrangements for significant risks that cannot be completely prevented.
 
@@ -13932,7 +13932,7 @@ Contingency arrangements should be authorized, documented, and periodically revi
 
 Temporary operating arrangements should not become permanent sources of uncontrolled organizational dependency.
 
-### 3.11.55 Key Risk Indicators
+### 7.11.55 Key Risk Indicators
 
 Key risk indicators (KRIs) provide early warning of conditions that may increase organizational exposure.
 
@@ -13960,7 +13960,7 @@ Risk indicators should be supported by reliable organizational information.
 
 The association should establish appropriate thresholds requiring additional review, corrective action, or escalation.
 
-### 3.11.56 Risk Indicators Versus Performance Indicators
+### 7.11.56 Risk Indicators Versus Performance Indicators
 
 The association should distinguish between key performance indicators and key risk indicators.
 
@@ -13987,7 +13987,7 @@ Strong performance should not automatically be interpreted as evidence that unde
 
 An association may maintain acceptable current operations while accumulating risks that threaten future sustainability.
 
-### 3.11.57 Establishing Risk Thresholds
+### 7.11.57 Establishing Risk Thresholds
 
 The association should establish thresholds identifying when emerging conditions require additional oversight.
 
@@ -14009,7 +14009,7 @@ Thresholds should be based on the association's actual financial resources, admi
 
 The association should not establish thresholds that permit unlawful or unauthorized activities merely because the resulting financial amount is relatively small.
 
-### 3.11.58 Early Warning and Risk Escalation
+### 7.11.58 Early Warning and Risk Escalation
 
 The association should establish a consistent process for escalating material risks.
 
@@ -14041,7 +14041,7 @@ The individual identifying a material risk should not be required to independent
 
 The association should establish reliable reporting channels through which concerns reach the appropriate organizational authority.
 
-### 3.11.59 Reporting Concerns and Protected Participation
+### 7.11.59 Reporting Concerns and Protected Participation
 
 Directors, administrators, volunteers, homeowners, and service providers may identify organizational risks that are not immediately apparent to the board.
 
@@ -14070,7 +14070,7 @@ The association should also establish reasonable procedures for addressing knowi
 
 The objective is to encourage early identification of material organizational risks while preserving fair and responsible administrative review.
 
-### 3.11.60 Documenting Risk Notifications
+### 7.11.60 Documenting Risk Notifications
 
 The association should preserve significant communications notifying directors or administrators of potential organizational risks.
 
@@ -14097,7 +14097,7 @@ However, it provides an opportunity for the association to evaluate the conditio
 
 Where a potentially serious risk is identified before an adverse event occurs, the association should document its consideration of the available information.
 
-### 3.11.61 Incident Management
+### 7.11.61 Incident Management
 
 When an adverse event occurs, the association should establish a coordinated incident management response.
 
@@ -14123,7 +14123,7 @@ Incident management should prioritize safety, loss prevention, evidence preserva
 
 The association should avoid premature conclusions concerning legal responsibility before sufficient information has been obtained.
 
-### 3.11.62 Incident Register
+### 7.11.62 Incident Register
 
 The association should maintain an incident register identifying material adverse events and their resulting organizational responses.
 
@@ -14150,7 +14150,7 @@ Incident records should receive appropriate information security and confidentia
 
 The association should distinguish between documented facts, estimates, allegations, professional findings, and final determinations.
 
-### 3.11.63 Root Cause Analysis
+### 7.11.63 Root Cause Analysis
 
 Correcting an individual administrative failure does not necessarily eliminate the underlying organizational condition that allowed the failure to occur.
 
@@ -14183,7 +14183,7 @@ The association should evaluate whether similar deficiencies could affect other 
 
 Root cause analysis should remain evidence-based and should not force complex organizational failures into a single explanatory cause.
 
-### 3.11.64 Corrective and Preventive Action
+### 7.11.64 Corrective and Preventive Action
 
 The association should distinguish between corrective actions and preventive actions.
 
@@ -14205,7 +14205,7 @@ Corrective actions should address more than the immediate symptoms of organizati
 
 The association should verify whether implemented changes actually reduce the likelihood of recurrence.
 
-### 3.11.65 Corrective Action Register
+### 7.11.65 Corrective Action Register
 
 The association should maintain a corrective action register for material organizational deficiencies.
 
@@ -14231,7 +14231,7 @@ The register should remain active until corrective actions have been implemented
 
 An issue should not be considered resolved solely because a corrective action has been proposed.
 
-### 3.11.66 Evaluating Control Design and Effectiveness
+### 7.11.66 Evaluating Control Design and Effectiveness
 
 The association should periodically evaluate whether its established controls are appropriately designed and consistently performed.
 
@@ -14251,7 +14251,7 @@ The association should not assume that a control is effective merely because it 
 
 Material controls should be periodically tested.
 
-### 3.11.67 Internal Control Testing
+### 7.11.67 Internal Control Testing
 
 The association may establish periodic testing of significant organizational controls.
 
@@ -14275,7 +14275,7 @@ Where possible, consequential controls should be reviewed by individuals who do 
 
 Testing results should be documented and significant deficiencies assigned for corrective action.
 
-### 3.11.68 Independent Risk Review
+### 7.11.68 Independent Risk Review
 
 The association should periodically evaluate whether its risk management and internal control arrangements provide sufficient organizational protection.
 
@@ -14297,7 +14297,7 @@ The association should establish a defined scope for each engagement.
 
 Professional review should support organizational accountability without transferring governing authority to the reviewer.
 
-### 3.11.69 Risk Transfer Through Insurance and Contracts
+### 7.11.69 Risk Transfer Through Insurance and Contracts
 
 Insurance and contractual arrangements may help allocate certain financial consequences of organizational risks.
 
@@ -14323,7 +14323,7 @@ Similarly, insurance may provide protection only for covered events and subject 
 
 Risk transfer should supplement preventive controls rather than replace them.
 
-### 3.11.70 Evaluating Potential Financial Exposure
+### 7.11.70 Evaluating Potential Financial Exposure
 
 The association should consider the potential financial consequences associated with material organizational risks.
 
@@ -14357,7 +14357,7 @@ The association should avoid presenting hypothetical maximum exposure as an esta
 
 Financial risk estimates should support informed organizational decisions rather than unnecessarily create fear or conflict among homeowners.
 
-### 3.11.71 Organizational Risk Aggregation
+### 7.11.71 Organizational Risk Aggregation
 
 Individual risks should not always be evaluated in isolation.
 
@@ -14382,7 +14382,7 @@ Risk aggregation should consider shared causes, dependent organizational functio
 
 The objective is to identify systemic organizational weaknesses before they produce substantial financial or operational losses.
 
-### 3.11.72 Scenario Analysis and Stress Testing
+### 7.11.72 Scenario Analysis and Stress Testing
 
 The association may evaluate its organizational resilience through hypothetical scenarios.
 
@@ -14409,7 +14409,7 @@ The association may conduct these exercises through tabletop discussions rather 
 
 Critical administrative and recovery capabilities should also be verified through appropriate practical testing.
 
-### 3.11.73 Risk Management During the 90-Day Transition
+### 7.11.73 Risk Management During the 90-Day Transition
 
 Risk management should be integrated into each phase of the transition framework established in Section 3.10.
 
@@ -14429,7 +14429,7 @@ The association should not proceed with an inadequately controlled operating arr
 
 Where contractual termination cannot be delayed, the association should establish authorized alternative arrangements addressing essential operational risks.
 
-### 3.11.74 Risk-Based Operational Readiness
+### 7.11.74 Risk-Based Operational Readiness
 
 Operational readiness should be evaluated according to the remaining organizational risks rather than the percentage of implementation tasks completed.
 
@@ -14455,7 +14455,7 @@ The board should determine whether each significant unresolved condition:
 
 Readiness decisions should identify the associated risks, existing safeguards, responsible organizational positions, and required follow-up activities.
 
-### 3.11.75 Transition Risk Acceptance
+### 7.11.75 Transition Risk Acceptance
 
 Not every identified transition risk can be eliminated before self-management commences.
 
@@ -14480,7 +14480,7 @@ An organization should not knowingly accept unacceptable exposure merely to meet
 
 Where material legal, financial, or insurance implications exist, appropriate professional advice should be obtained.
 
-### 3.11.76 Periodic Risk Review
+### 7.11.76 Periodic Risk Review
 
 The association should establish a recurring risk review schedule.
 
@@ -14503,7 +14503,7 @@ Stable and relatively minor risks may be reviewed less frequently.
 
 Risk registers should remain current and should not become static documents maintained solely for administrative purposes.
 
-### 3.11.77 Risk Management Reporting
+### 7.11.77 Risk Management Reporting
 
 The board should receive sufficient risk information to exercise meaningful organizational oversight.
 
@@ -14528,7 +14528,7 @@ The association should communicate material organizational risks to homeowners w
 
 Risk reporting should focus on significant organizational conditions rather than unnecessarily disclose sensitive technical, personal, financial, or legally privileged information.
 
-### 3.11.78 Evaluating the Continuing Suitability of Self-Management
+### 7.11.78 Evaluating the Continuing Suitability of Self-Management
 
 Self-management is not inherently superior to professional management in every association.
 
@@ -14571,7 +14571,7 @@ The association may retain institutional control while obtaining specialized ext
 
 The operating model should remain responsive to actual organizational requirements.
 
-### 3.11.79 Evaluating the Risks of Professional Management
+### 7.11.79 Evaluating the Risks of Professional Management
 
 Risk assessment should not assume that comprehensive professional management eliminates organizational exposure.
 
@@ -14609,7 +14609,7 @@ Neither operating model independently guarantees effective governance.
 
 The appropriate comparison should consider residual risk after controls rather than assume that either organizational model is inherently safe or unsafe.
 
-### 3.11.80 Risk Management and Fiduciary Responsibility
+### 7.11.80 Risk Management and Fiduciary Responsibility
 
 Risk management supports the board's responsibility to exercise informed judgment and appropriate organizational oversight.
 
@@ -14636,7 +14636,7 @@ However, documentation alone does not guarantee legal compliance or eliminate po
 
 Applicable legal standards and individual liability considerations should be evaluated with appropriate professional assistance.
 
-### 3.11.81 Accountability Without a Culture of Blame
+### 7.11.81 Accountability Without a Culture of Blame
 
 An effective risk management framework should encourage early identification of problems.
 
@@ -14667,7 +14667,7 @@ It is to establish accountability based on documented facts, appropriate authori
 
 The association should focus on correcting underlying deficiencies while protecting homeowners and organizational resources.
 
-### 3.11.82 Continuous Risk Management Improvement
+### 7.11.82 Continuous Risk Management Improvement
 
 Risk management should evolve as organizational circumstances change.
 
@@ -14692,7 +14692,7 @@ Repeated occurrences of substantially similar administrative failures may indica
 
 Risk management should produce organizational learning rather than merely accumulate reports.
 
-### 3.11.83 Comprehensive Transition Risk Management Checklist
+### 7.11.83 Comprehensive Transition Risk Management Checklist
 
 #### Risk Governance
 
@@ -14826,7 +14826,7 @@ The checklist should be adapted to the association's organizational size, financ
 
 Outstanding material risks should remain documented and assigned until reduced, appropriately accepted, transferred, avoided, or otherwise addressed through an authorized organizational decision.
 
-### 3.11.84 Risk Management as an Organizational Principle
+### 7.11.84 Risk Management as an Organizational Principle
 
 Risk management establishes the association's ability to identify potential organizational failures before they create substantial financial, operational, legal, or community consequences.
 
@@ -14872,7 +14872,7 @@ Organizational safeguards must remain.
 
 A resilient association is not one that never experiences problems. It is one that possesses the institutional capability to identify, manage, correct, and recover from those problems while continuing to fulfill its obligations to the membership.
 
-## 3.12 Measuring Self-Management Performance
+## 7.12 Measuring Self-Management Performance
 
 The effectiveness of a self-managed association should be evaluated through measurable organizational outcomes rather than subjective impressions, personal relationships, or assumptions concerning the advantages of self-management.
 
@@ -14901,7 +14901,7 @@ Performance measurement should support informed decision-making rather than crea
 
 The association should measure organizational outcomes that matter to its membership and contribute to its continuing responsibilities.
 
-### 3.12.1 Organizational Performance Management
+### 7.12.1 Organizational Performance Management
 
 Performance management is the continuing process through which an organization establishes objectives, measures results, identifies deficiencies, implements improvements, and evaluates whether those improvements produce the intended outcomes.
 
@@ -14928,7 +14928,7 @@ The association should evaluate performance through a recurring organizational c
 
 Performance management should remain an institutional capability rather than a temporary initiative associated with a particular board.
 
-### 3.12.2 Principles of Evidence-Based Management
+### 7.12.2 Principles of Evidence-Based Management
 
 The association should make significant financial, administrative, contractual, and operational decisions using reliable information.
 
@@ -14953,7 +14953,7 @@ Evidence-based management does not eliminate the need for professional judgment.
 
 It establishes a reliable informational foundation upon which professional and organizational judgment may be exercised.
 
-### 3.12.3 Establishing a Balanced Performance Framework
+### 7.12.3 Establishing a Balanced Performance Framework
 
 The association may adapt principles of the Balanced Scorecard to evaluate organizational effectiveness across multiple dimensions.
 
@@ -14980,7 +14980,7 @@ Improvement in one dimension should not unnecessarily create deterioration in an
 
 For example, reducing administrative expenses should not compromise financial reconciliation, cybersecurity, insurance administration, or legally required records access.
 
-### 3.12.4 Performance Indicators, Risk Indicators, and Control Indicators
+### 7.12.4 Performance Indicators, Risk Indicators, and Control Indicators
 
 The association should distinguish between three complementary categories of organizational measurement.
 
@@ -15010,7 +15010,7 @@ Likewise, the presence of organizational controls does not establish that the as
 
 The risk management framework established in Section 3.11 should complement the performance management framework established in this section.
 
-### 3.12.5 Establishing Performance Objectives
+### 7.12.5 Establishing Performance Objectives
 
 Performance indicators should originate from clearly defined organizational objectives.
 
@@ -15035,7 +15035,7 @@ Objectives should be consistent with applicable law, governing documents, approv
 
 Performance targets should not create incentives to disregard legal obligations or fundamental homeowner rights.
 
-### 3.12.6 SMART Performance Objectives
+### 7.12.6 SMART Performance Objectives
 
 The association may establish performance objectives using the SMART methodology.
 
@@ -15055,7 +15055,7 @@ Similarly, an objective to improve homeowner communication may establish measura
 
 Performance objectives should be sufficiently specific to allow the association to determine whether they have been achieved.
 
-### 3.12.7 Establishing the Performance Baseline
+### 7.12.7 Establishing the Performance Baseline
 
 Before evaluating improvements associated with self-management, the association should establish a documented baseline of its previous management arrangement.
 
@@ -15092,7 +15092,7 @@ The association should identify baseline information that is incomplete, estimat
 
 Missing historical measurements should not be replaced with unsupported assumptions.
 
-### 3.12.8 Establishing Performance Targets
+### 7.12.8 Establishing Performance Targets
 
 Performance targets identify the expected level of organizational performance.
 
@@ -15121,7 +15121,7 @@ Targets should not be modified solely to make unfavorable results appear accepta
 
 Changes to established targets should be documented and supported by a legitimate organizational rationale.
 
-### 3.12.9 Establishing a Performance Indicator Register
+### 7.12.9 Establishing a Performance Indicator Register
 
 The association should maintain a centralized performance indicator register.
 
@@ -15154,7 +15154,7 @@ The association should maintain consistent definitions across reporting periods.
 
 Changing a calculation method without documenting the change may make historical comparisons misleading.
 
-### 3.12.10 Leading and Lagging Indicators
+### 7.12.10 Leading and Lagging Indicators
 
 Performance management should distinguish between leading and lagging indicators.
 
@@ -15179,7 +15179,7 @@ A financial problem may become substantially more difficult to resolve by the ti
 
 Leading indicators allow the board to identify emerging conditions and implement corrective actions before significant organizational consequences occur.
 
-### 3.12.11 Performance Measurement Frequency
+### 7.12.11 Performance Measurement Frequency
 
 Performance indicators should be reviewed at intervals appropriate to their organizational significance.
 
@@ -15196,7 +15196,7 @@ The association should avoid unnecessarily collecting information more frequentl
 
 Measurement frequency should reflect the rate at which organizational conditions change and the consequences of delayed intervention.
 
-### 3.12.12 Financial Stewardship Performance
+### 7.12.12 Financial Stewardship Performance
 
 Financial stewardship represents a primary organizational responsibility of the association.
 
@@ -15224,7 +15224,7 @@ For example, a favorable operating cash balance may conceal substantial unpaid v
 
 Financial measures should be interpreted in conjunction with supporting accounting records and the association's actual contractual obligations.
 
-### 3.12.13 Monthly Operating Budget Variance
+### 7.12.13 Monthly Operating Budget Variance
 
 Budget variance measures the difference between actual financial performance and the approved financial operating plan.
 
@@ -15260,7 +15260,7 @@ Variance conventions should remain consistent throughout financial reporting.
 
 The association should clearly distinguish favorable and unfavorable variances rather than rely exclusively on positive or negative numerical signs.
 
-### 3.12.14 Operating Expense to Assessment Revenue Ratio
+### 7.12.14 Operating Expense to Assessment Revenue Ratio
 
 The association should evaluate whether recurring operating expenses remain sustainable relative to recurring assessment revenue.
 
@@ -15289,7 +15289,7 @@ An association experiencing recurring operating expenses above available recurri
 
 One-time investment income, restricted contributions, or reserve withdrawals should not automatically be treated as sustainable recurring operating revenue.
 
-### 3.12.15 Budget Sustainability and Structural Deficits
+### 7.12.15 Budget Sustainability and Structural Deficits
 
 The association should distinguish between temporary budget variances and structural operating deficits.
 
@@ -15319,7 +15319,7 @@ Corrective actions may include expenditure reduction, contract renegotiation, ad
 
 The association should not rely exclusively on assessment increases without evaluating the underlying causes of financial instability.
 
-### 3.12.16 Assessment Collection Performance
+### 7.12.16 Assessment Collection Performance
 
 Assessment collection performance measures the association's ability to collect authorized homeowner obligations.
 
@@ -15345,7 +15345,7 @@ Assessment collection performance should be evaluated alongside delinquency bala
 
 Financial performance targets should not encourage collection practices inconsistent with governing documents or applicable law.
 
-### 3.12.17 Assessment Delinquency Performance
+### 7.12.17 Assessment Delinquency Performance
 
 Assessment delinquency measures homeowner obligations that remain unpaid beyond their applicable due dates.
 
@@ -15372,7 +15372,7 @@ Individual homeowner account information should receive appropriate confidential
 
 Aggregated delinquency information may support financial transparency without unnecessarily identifying individual homeowners.
 
-### 3.12.18 Operating Liquidity Performance
+### 7.12.18 Operating Liquidity Performance
 
 Operating liquidity measures the association's ability to satisfy near-term financial obligations using available and appropriately unrestricted resources.
 
@@ -15396,7 +15396,7 @@ Replacement reserve funds and restricted contributions should not be included as
 
 Cash coverage should be interpreted alongside outstanding liabilities and anticipated near-term expenditures.
 
-### 3.12.19 Accounts Payable Performance
+### 7.12.19 Accounts Payable Performance
 
 The association should evaluate whether legitimate vendor obligations are being processed accurately and paid within applicable contractual terms.
 
@@ -15425,7 +15425,7 @@ The association should distinguish between legitimately disputed invoices and ov
 
 Timely vendor payment supports reliable services and mutually beneficial contractual relationships.
 
-### 3.12.20 Financial Reporting Timeliness
+### 7.12.20 Financial Reporting Timeliness
 
 The association should establish a recurring schedule for preparing, reconciling, reviewing, and appropriately publishing financial reports.
 
@@ -15452,7 +15452,7 @@ Completion should reflect the applicable reconciliation, verification, and revie
 
 Financial reporting speed should not be achieved at the expense of financial accuracy.
 
-### 3.12.21 Financial Accuracy and Exception Rates
+### 7.12.21 Financial Accuracy and Exception Rates
 
 The association should monitor recurring financial discrepancies and administrative errors.
 
@@ -15483,7 +15483,7 @@ Financial exceptions should receive appropriate classification according to thei
 
 A minor accounting classification error should not necessarily receive the same organizational priority as an unauthorized transfer of reserve funds.
 
-### 3.12.22 Reserve Funding Performance
+### 7.12.22 Reserve Funding Performance
 
 The association should evaluate whether reserve contributions remain consistent with its established replacement reserve requirements and funding plan.
 
@@ -15508,7 +15508,7 @@ It does not independently establish whether the underlying funding plan is suffi
 
 The association should periodically evaluate the adequacy of reserve funding using current property conditions, anticipated replacement expenditures, inflation assumptions, component service lives, and appropriate professional guidance.
 
-### 3.12.23 Reserve Adequacy and Long-Term Obligations
+### 7.12.23 Reserve Adequacy and Long-Term Obligations
 
 The association should evaluate reserve resources in relation to anticipated capital expenditures.
 
@@ -15538,7 +15538,7 @@ Reserve adequacy depends on the association's property obligations, funding meth
 
 The board should avoid evaluating reserve performance solely through the absolute amount of money held in reserve accounts.
 
-### 3.12.24 Investment Performance and Principal Preservation
+### 7.12.24 Investment Performance and Principal Preservation
 
 Investment performance should be evaluated according to the association's adopted investment policy.
 
@@ -15570,7 +15570,7 @@ Investment performance reporting should distinguish between:
 
 The association should compare investment results against its authorized financial objectives rather than speculative market benchmarks unrelated to reserve stewardship.
 
-### 3.12.25 Deposit Insurance Coverage Performance
+### 7.12.25 Deposit Insurance Coverage Performance
 
 The association should monitor the protection applicable to funds maintained at insured financial institutions.
 
@@ -15588,7 +15588,7 @@ The association should periodically verify insurance coverage rather than rely e
 
 The objective should be appropriate financial protection rather than maximizing account concentration or convenience.
 
-### 3.12.26 Administrative Cost per Home
+### 7.12.26 Administrative Cost per Home
 
 Administrative cost per home provides a standardized financial measure that may support historical comparison and organizational planning.
 
@@ -15620,7 +15620,7 @@ Administrative savings per home should not automatically be represented as an au
 
 Savings may be used for reserve contributions, operating contingencies, correction of existing financial deficiencies, or other properly authorized organizational purposes.
 
-### 3.12.27 Total Cost of Professional Management
+### 7.12.27 Total Cost of Professional Management
 
 The association should evaluate the complete historical cost of its professional management arrangement.
 
@@ -15652,7 +15652,7 @@ For example, property insurance and specialized legal services may remain necess
 
 Only comparable and properly classified expenses should be included when evaluating the financial effect of changing management arrangements.
 
-### 3.12.28 Total Cost of Self-Management
+### 7.12.28 Total Cost of Self-Management
 
 The association should establish a comprehensive calculation of the actual cost of self-management.
 
@@ -15683,7 +15683,7 @@ Nonrecurring expenses may include initial technology implementation, records mig
 
 The association should avoid understating self-management costs merely because particular activities are initially performed without compensation.
 
-### 3.12.29 Direct Financial Savings
+### 7.12.29 Direct Financial Savings
 
 Direct financial savings represent the reduction in comparable recurring cash expenditures associated with the replacement management model.
 
@@ -15712,7 +15712,7 @@ A reduction in administrative expenditures does not independently establish impr
 
 The association should also evaluate service quality, financial controls, administrative capacity, risk exposure, and long-term sustainability.
 
-### 3.12.30 Economic Cost of Volunteer Participation
+### 7.12.30 Economic Cost of Volunteer Participation
 
 Volunteer participation may provide substantial organizational value without creating direct cash expenditures.
 
@@ -15750,7 +15750,7 @@ The association should distinguish between:
 
 Only incremental volunteer effort should be attributed to the financial comparison between management models.
 
-### 3.12.31 Financial Cost Versus Economic Cost
+### 7.12.31 Financial Cost Versus Economic Cost
 
 The association should distinguish between direct financial savings and broader economic benefits.
 
@@ -15774,7 +15774,7 @@ Direct cash savings indicate the potential reduction in association expenditures
 
 Economic savings provide additional insight into the resources required to sustain the replacement operating model.
 
-### 3.12.32 Transition Cost Recovery
+### 7.12.32 Transition Cost Recovery
 
 The association should evaluate whether recurring administrative savings recover the nonrecurring expenses associated with the transition.
 
@@ -15801,7 +15801,7 @@ The association should periodically update the calculation using actual financia
 
 Projected cost recovery should not be represented as an achieved financial benefit until the corresponding savings have been realized.
 
-### 3.12.33 Long-Term Financial Benefits
+### 7.12.33 Long-Term Financial Benefits
 
 The association may evaluate the cumulative financial effect of self-management over multiple operating years.
 
@@ -15829,7 +15829,7 @@ For more significant long-term financial decisions, the association may consider
 
 Long-term forecasts should identify their assumptions and distinguish projected financial benefits from realized savings.
 
-### 3.12.34 Cost Reduction Versus Cost Avoidance
+### 7.12.34 Cost Reduction Versus Cost Avoidance
 
 The association should distinguish between actual expenditure reductions and avoided future expenditures.
 
@@ -15853,7 +15853,7 @@ These benefits should be reported separately to avoid double counting.
 
 Avoided hypothetical expenditures should not automatically be represented as realized cash savings.
 
-### 3.12.35 Validating Reported Financial Savings
+### 7.12.35 Validating Reported Financial Savings
 
 The association should establish procedures for verifying claimed financial savings.
 
@@ -15876,7 +15876,7 @@ The association should identify whether the claimed savings are recurring, nonre
 
 The objective is to establish genuine organizational value rather than produce favorable financial reports through incomplete or misleading classifications.
 
-### 3.12.36 Operational Effectiveness Performance
+### 7.12.36 Operational Effectiveness Performance
 
 Operational effectiveness measures the association's ability to fulfill its property maintenance, contractual, administrative, and service responsibilities.
 
@@ -15899,7 +15899,7 @@ Operational performance should be evaluated according to the association's actua
 
 The association should not establish performance expectations for services that it is not authorized or obligated to provide.
 
-### 3.12.37 Preventive Maintenance Compliance
+### 7.12.37 Preventive Maintenance Compliance
 
 Preventive maintenance supports long-term property stewardship by identifying and addressing conditions before substantial deterioration or failure occurs.
 
@@ -15917,7 +15917,7 @@ Activities should not be classified as completed merely because they were schedu
 
 The association should monitor overdue preventive maintenance activities and evaluate their potential financial and operational consequences.
 
-### 3.12.38 Maintenance Response and Resolution Time
+### 7.12.38 Maintenance Response and Resolution Time
 
 The association should distinguish between response time and resolution time.
 
@@ -15941,7 +15941,7 @@ Average resolution time alone may conceal significant delays affecting a small n
 
 The association should evaluate outstanding requests alongside completed requests.
 
-### 3.12.39 Maintenance Request Backlog
+### 7.12.39 Maintenance Request Backlog
 
 A maintenance request backlog consists of unresolved maintenance activities awaiting administrative review, authorization, scheduling, completion, or verification.
 
@@ -15969,7 +15969,7 @@ A request should not be prematurely closed merely to improve reported performanc
 
 Backlog reduction should reflect legitimate resolution rather than administrative removal of outstanding matters.
 
-### 3.12.40 Recurring Maintenance Problems
+### 7.12.40 Recurring Maintenance Problems
 
 Repeated maintenance requests involving similar property conditions may indicate that underlying causes remain unresolved.
 
@@ -15995,7 +15995,7 @@ Repeated problems should receive appropriate root cause analysis rather than rep
 
 The risk management and corrective action framework established in Section 3.11 should support evaluation of recurring maintenance deficiencies.
 
-### 3.12.41 Vendor Performance Measurement
+### 7.12.41 Vendor Performance Measurement
 
 Vendor performance should be evaluated against the requirements established in executed agreements.
 
@@ -16033,7 +16033,7 @@ Material safety, licensing, or insurance failures should not be disregarded mere
 
 Vendor evaluations should support corrective action, contract renewal, and competitive procurement decisions.
 
-### 3.12.42 Contract Renewal Compliance
+### 7.12.42 Contract Renewal Compliance
 
 The association should monitor whether material contracts receive appropriate review before applicable renewal or termination notice deadlines.
 
@@ -16058,7 +16058,7 @@ A contract should not be classified as successfully reviewed merely because the 
 
 The appropriate decision should be documented before the relevant contractual deadline.
 
-### 3.12.43 Procurement Performance
+### 7.12.43 Procurement Performance
 
 Procurement performance should evaluate whether the association purchases necessary services at reasonable costs through appropriate organizational procedures.
 
@@ -16079,7 +16079,7 @@ Procurement savings should account for changes in service scope, quality, insura
 
 The lowest initial bid should not automatically establish the greatest long-term organizational value.
 
-### 3.12.44 Capital Project Performance
+### 7.12.44 Capital Project Performance
 
 Major repair, replacement, and improvement projects should receive appropriate financial and operational performance evaluation.
 
@@ -16109,7 +16109,7 @@ A project completed above its original budget may remain appropriately administe
 
 Conversely, a project completed below budget may be deficient if required work was omitted.
 
-### 3.12.45 Governance Performance
+### 7.12.45 Governance Performance
 
 Governance performance measures the association's ability to exercise its authority through appropriate, documented, and accountable organizational procedures.
 
@@ -16132,7 +16132,7 @@ Governance performance should not be evaluated according to whether homeowners a
 
 The association should evaluate whether decisions are properly authorized, informed, documented, and consistent with applicable obligations.
 
-### 3.12.46 Governance Decision Traceability
+### 7.12.46 Governance Decision Traceability
 
 The association should maintain the ability to connect significant organizational actions to their underlying authorization.
 
@@ -16159,7 +16159,7 @@ A high traceability rate supports institutional accountability but does not inde
 
 Material governance questions may require appropriate professional review.
 
-### 3.12.47 Governance Action Completion
+### 7.12.47 Governance Action Completion
 
 Board and membership decisions frequently create continuing implementation responsibilities.
 
@@ -16184,7 +16184,7 @@ An authorized decision should not disappear from organizational oversight merely
 
 The governance action register established in Section 3.8 should support this performance measure.
 
-### 3.12.48 Records Management Performance
+### 7.12.48 Records Management Performance
 
 The association should evaluate whether its records remain complete, accessible, secure, and appropriately maintained.
 
@@ -16207,7 +16207,7 @@ Records management performance should emphasize the usefulness and reliability o
 
 A large archive may provide limited organizational value if significant records cannot be located, interpreted, or independently verified.
 
-### 3.12.49 Records Completeness and Acceptance
+### 7.12.49 Records Completeness and Acceptance
 
 During and following the management transition, the association should evaluate the completeness of identified records categories.
 
@@ -16234,7 +16234,7 @@ The absence of essential governing documents or financial records may create gre
 
 Records completeness should therefore be evaluated alongside the operational significance of outstanding deficiencies.
 
-### 3.12.50 Records Retrieval Performance
+### 7.12.50 Records Retrieval Performance
 
 Records retrieval performance evaluates whether authorized users can locate and obtain necessary organizational information.
 
@@ -16264,7 +16264,7 @@ The association should report failed retrieval attempts separately.
 
 A reduction in retrieval time should not be achieved through inappropriate disclosure of restricted information.
 
-### 3.12.51 Homeowner Service Performance
+### 7.12.51 Homeowner Service Performance
 
 Homeowner service performance evaluates whether members can obtain reliable administrative assistance.
 
@@ -16291,7 +16291,7 @@ They are members of the association possessing applicable governance, informatio
 
 Homeowner service measurement should therefore evaluate both administrative assistance and the ability of members to interact meaningfully with their organization.
 
-### 3.12.52 Service-Level Compliance
+### 7.12.52 Service-Level Compliance
 
 The association may establish service-level objectives for recurring administrative activities.
 
@@ -16313,7 +16313,7 @@ Failure to achieve an internal service target may require administrative improve
 
 Failure to satisfy an applicable legal obligation may require additional governance or professional review.
 
-### 3.12.53 First-Contact Resolution
+### 7.12.53 First-Contact Resolution
 
 First-contact resolution measures the proportion of eligible homeowner inquiries appropriately resolved without unnecessary repeated administrative interactions.
 
@@ -16336,7 +16336,7 @@ The measure may be inappropriate for complex matters requiring formal authorizat
 
 The association should not encourage administrators to provide premature or inaccurate answers merely to improve first-contact resolution performance.
 
-### 3.12.54 Reopened Request Rate
+### 7.12.54 Reopened Request Rate
 
 A reopened request is an administrative matter previously classified as resolved or closed that subsequently requires further action.
 
@@ -16363,7 +16363,7 @@ New information or changed circumstances may legitimately require additional rev
 
 Repeated reopenings involving similar conditions should receive appropriate evaluation.
 
-### 3.12.55 Homeowner Satisfaction
+### 7.12.55 Homeowner Satisfaction
 
 The association may periodically evaluate homeowner satisfaction with administrative services, communication, maintenance, and governance transparency.
 
@@ -16402,7 +16402,7 @@ The association should not assume that survey participants necessarily represent
 
 Homeowner satisfaction is an important organizational measure but should not independently determine legal authority, financial obligations, or property maintenance requirements.
 
-### 3.12.56 Homeowner Participation Performance
+### 7.12.56 Homeowner Participation Performance
 
 Homeowner participation may provide insight into the accessibility and effectiveness of association governance.
 
@@ -16427,7 +16427,7 @@ The association should not interpret participation levels without considering th
 
 Homeowners should not be pressured to participate beyond their applicable obligations.
 
-### 3.12.57 Institutional Trust Measurement
+### 7.12.57 Institutional Trust Measurement
 
 Institutional trust represents confidence that the association will administer its responsibilities consistently, transparently, and fairly regardless of the individuals currently serving in leadership positions.
 
@@ -16451,7 +16451,7 @@ An association may maintain effective governance even when individual directors 
 
 The objective is confidence in organizational systems rather than personal loyalty to elected representatives.
 
-### 3.12.58 Administrative Efficiency Performance
+### 7.12.58 Administrative Efficiency Performance
 
 Administrative efficiency evaluates the relationship between organizational resources and the activities necessary to fulfill association responsibilities.
 
@@ -16476,7 +16476,7 @@ The fastest administrative process is not necessarily the most effective process
 
 The association should evaluate whether administrative effort provides meaningful organizational value.
 
-### 3.12.59 Administrative Workload Measurement
+### 7.12.59 Administrative Workload Measurement
 
 Volunteer and compensated administrative workloads should be evaluated to determine whether the operating model remains sustainable.
 
@@ -16514,7 +16514,7 @@ Increasing administrative hours may indicate:
 
 The association should periodically evaluate whether responsibilities remain reasonably distributed.
 
-### 3.12.60 Administrative Productivity
+### 7.12.60 Administrative Productivity
 
 Administrative productivity measures the relationship between completed organizational activities and the resources required to perform them.
 
@@ -16535,7 +16535,7 @@ A complex insurance claim cannot reasonably be treated as equivalent to a routin
 
 The association should avoid using productivity measures to encourage rushed decisions, inadequate documentation, or inappropriate reductions in service quality.
 
-### 3.12.61 Administrative Automation Performance
+### 7.12.61 Administrative Automation Performance
 
 Automation should be evaluated according to the organizational benefits it produces.
 
@@ -16563,7 +16563,7 @@ An automated process may reduce direct transaction processing time while introdu
 
 The association should evaluate the complete organizational effect rather than the number of activities automated.
 
-### 3.12.62 Technology Cost and Value
+### 7.12.62 Technology Cost and Value
 
 Administrative technology should be evaluated according to its continuing organizational value.
 
@@ -16587,7 +16587,7 @@ Technology should remain only when it supports a legitimate organizational requi
 
 A low-cost application may remain unnecessary if its function is already provided through another administrative system.
 
-### 3.12.63 Information Security Performance
+### 7.12.63 Information Security Performance
 
 Information security performance should evaluate whether the association's administrative systems remain appropriately protected.
 
@@ -16618,7 +16618,7 @@ A low number of reported security incidents does not independently establish str
 
 The association should evaluate the effectiveness of preventive controls, detection mechanisms, and recovery capabilities.
 
-### 3.12.64 Administrative System Availability
+### 7.12.64 Administrative System Availability
 
 System availability measures the proportion of required operating time during which an administrative system remains usable.
 
@@ -16636,7 +16636,7 @@ Planned maintenance and service interruptions should be classified consistently.
 
 The association should not establish unnecessarily demanding availability targets for systems that are not critical to essential operations.
 
-### 3.12.65 Organizational Independence Performance
+### 7.12.65 Organizational Independence Performance
 
 One of the principal objectives of self-management is reducing unnecessary external and individual dependencies.
 
@@ -16657,7 +16657,7 @@ Organizational independence does not require eliminating external professional s
 
 It requires maintaining sufficient authority, information, administrative access, and operational knowledge to replace those services when necessary.
 
-### 3.12.66 Measuring Key Person Dependency
+### 7.12.66 Measuring Key Person Dependency
 
 The association should periodically evaluate whether essential administrative functions depend on particular individuals.
 
@@ -16684,7 +16684,7 @@ Backup personnel should possess sufficient authorization, access, documentation,
 
 Merely identifying another individual as a potential successor does not establish operational continuity.
 
-### 3.12.67 Succession Readiness Performance
+### 7.12.67 Succession Readiness Performance
 
 Succession readiness evaluates whether organizational responsibilities can be transferred without significant interruption.
 
@@ -16713,7 +16713,7 @@ For example, a backup financial administrator may be asked to demonstrate access
 
 Long-term leadership development and succession planning are addressed in Section 3.13.
 
-### 3.12.68 Establishing an Organizational Performance Scorecard
+### 7.12.68 Establishing an Organizational Performance Scorecard
 
 The association may maintain a consolidated organizational performance scorecard.
 
@@ -16746,7 +16746,7 @@ Mandatory legal, contractual, financial, and safety obligations should remain co
 
 The association should adapt its performance framework according to its actual organizational requirements.
 
-### 3.12.69 Performance Status Classification
+### 7.12.69 Performance Status Classification
 
 The association should establish consistent classifications for interpreting performance results.
 
@@ -16767,7 +16767,7 @@ A financial report that has not been reconciled should not automatically receive
 
 Similarly, the absence of documented complaints should not independently establish satisfactory homeowner service performance.
 
-### 3.12.70 Weighted Organizational Performance
+### 7.12.70 Weighted Organizational Performance
 
 The association may establish a weighted performance model to summarize performance across major organizational dimensions.
 
@@ -16809,7 +16809,7 @@ An overall performance score must not conceal critical failures.
 
 For example, uninsured property exposure, unauthorized financial transactions, or material legal noncompliance should receive appropriate intervention regardless of the aggregate performance score.
 
-### 3.12.71 Organizational Performance Dashboard
+### 7.12.71 Organizational Performance Dashboard
 
 The association may establish a performance dashboard summarizing significant organizational results.
 
@@ -16840,7 +16840,7 @@ Each indicator should reference the applicable measurement definition and suppor
 
 A dashboard should support decision-making rather than replace detailed financial, contractual, or governance records.
 
-### 3.12.72 Historical Trend Analysis
+### 7.12.72 Historical Trend Analysis
 
 Individual performance measurements may provide limited insight without historical context.
 
@@ -16872,7 +16872,7 @@ The association should preserve historical performance results through successiv
 
 A new board should be able to evaluate organizational trends extending beyond its own term of service.
 
-### 3.12.73 Seasonal Performance Adjustments
+### 7.12.73 Seasonal Performance Adjustments
 
 Homeowners associations may experience substantial seasonal variation in financial and operational activity.
 
@@ -16904,7 +16904,7 @@ More appropriate comparisons may include:
 
 Seasonal financial reporting should support accurate interpretation of organizational performance rather than create misleading monthly conclusions.
 
-### 3.12.74 Rolling Twelve-Month Performance
+### 7.12.74 Rolling Twelve-Month Performance
 
 A rolling twelve-month measurement evaluates performance across the most recent twelve consecutive months.
 
@@ -16933,7 +16933,7 @@ During the initial transition period, the association may not possess twelve mon
 
 In such circumstances, the association should clearly identify the measurement period and limitations.
 
-### 3.12.75 Benchmarking Association Performance
+### 7.12.75 Benchmarking Association Performance
 
 Benchmarking involves comparing organizational performance against relevant historical results, comparable organizations, contractual standards, or established professional guidance.
 
@@ -16968,7 +16968,7 @@ Assessment amounts alone do not provide a reliable measure of organizational eff
 
 Benchmarking should support informed organizational evaluation rather than create misleading comparisons.
 
-### 3.12.76 Standardizing Financial Comparisons
+### 7.12.76 Standardizing Financial Comparisons
 
 The association should normalize financial comparisons where appropriate.
 
@@ -16990,7 +16990,7 @@ A cost-per-home comparison may provide limited value when associations have mate
 
 The association should document the basis and limitations of standardized comparisons.
 
-### 3.12.77 Data Quality and Performance Reliability
+### 7.12.77 Data Quality and Performance Reliability
 
 Performance measurements should be supported by reliable organizational information.
 
@@ -17022,7 +17022,7 @@ For example, a reduction in reported administrative expenses may be preliminary 
 
 Reliable performance management requires accurate representation of both results and their limitations.
 
-### 3.12.78 Preventing Performance Measurement Manipulation
+### 7.12.78 Preventing Performance Measurement Manipulation
 
 Performance indicators may create unintended incentives when individuals are evaluated exclusively through numerical targets.
 
@@ -17047,7 +17047,7 @@ Performance reporting should reflect actual organizational conditions rather tha
 
 The purpose of measurement is to identify opportunities for improvement, not to manufacture favorable results.
 
-### 3.12.79 Distinguishing Outputs from Outcomes
+### 7.12.79 Distinguishing Outputs from Outcomes
 
 The association should distinguish between administrative outputs and meaningful organizational outcomes.
 
@@ -17070,7 +17070,7 @@ Outcomes establish whether those activities achieved their intended organization
 
 The association should evaluate both where appropriate.
 
-### 3.12.80 Independent Performance Verification
+### 7.12.80 Independent Performance Verification
 
 The association should periodically obtain appropriate independent verification of significant organizational performance information.
 
@@ -17093,7 +17093,7 @@ An individual responsible for preparing a consequential performance report shoul
 
 Independent verification strengthens confidence in reported organizational outcomes.
 
-### 3.12.81 Monthly Organizational Performance Review
+### 7.12.81 Monthly Organizational Performance Review
 
 The board should incorporate organizational performance review into its recurring administrative responsibilities.
 
@@ -17118,7 +17118,7 @@ The board should avoid unnecessarily reviewing every routine administrative tran
 
 However, material discrepancies should receive sufficient attention to establish their underlying causes and required corrective actions.
 
-### 3.12.82 Quarterly Performance Review
+### 7.12.82 Quarterly Performance Review
 
 A quarterly review may provide an opportunity to evaluate broader organizational trends.
 
@@ -17141,7 +17141,7 @@ The association should evaluate whether temporary deficiencies are becoming recu
 
 Quarterly reviews may support adjustments to administrative procedures, contracted services, financial forecasts, and organizational responsibilities.
 
-### 3.12.83 Annual Organizational Performance Review
+### 7.12.83 Annual Organizational Performance Review
 
 The association should conduct a comprehensive annual evaluation of its operating model.
 
@@ -17172,7 +17172,7 @@ The association should identify whether the operating model remains financially 
 
 Annual performance findings should support the next budget, strategic priorities, procurement decisions, and continuing organizational improvements.
 
-### 3.12.84 Performance Reporting to Homeowners
+### 7.12.84 Performance Reporting to Homeowners
 
 Homeowners should receive appropriate information concerning the performance of their association.
 
@@ -17200,7 +17200,7 @@ Restricted personal, financial, legal, and security information should receive a
 
 Performance reporting should supplement rather than replace applicable access to underlying organizational records.
 
-### 3.12.85 Communicating Unfavorable Performance
+### 7.12.85 Communicating Unfavorable Performance
 
 The association should communicate significant unfavorable performance accurately and constructively.
 
@@ -17222,7 +17222,7 @@ Similarly, unfavorable performance should not automatically be attributed to mis
 
 The objective is to establish organizational accountability and improvement.
 
-### 3.12.86 Performance Exception Management
+### 7.12.86 Performance Exception Management
 
 A performance exception occurs when an organizational activity or measured result materially differs from its established expectation.
 
@@ -17248,7 +17248,7 @@ Performance exceptions should be evaluated according to their significance.
 
 Repeated exceptions may indicate that the underlying administrative process requires redesign rather than additional isolated corrective actions.
 
-### 3.12.87 Corrective Action and Root Cause Analysis
+### 7.12.87 Corrective Action and Root Cause Analysis
 
 Performance measurement provides limited organizational value unless deficiencies result in appropriate evaluation and corrective action.
 
@@ -17271,7 +17271,7 @@ Corrective action should address the organizational condition producing the unfa
 
 The risk management and root cause analysis framework established in Section 3.11 should support performance improvement.
 
-### 3.12.88 Continuous Improvement Through Plan-Do-Check-Act
+### 7.12.88 Continuous Improvement Through Plan-Do-Check-Act
 
 The association may apply the Plan-Do-Check-Act methodology to improve recurring organizational activities.
 
@@ -17292,7 +17292,7 @@ If the intervention produces the intended result, the revised process should be 
 
 Continuous improvement should be based on verified organizational outcomes.
 
-### 3.12.89 Lean Management and Administrative Waste
+### 7.12.89 Lean Management and Administrative Waste
 
 The association may apply Lean management principles to identify activities consuming organizational resources without providing sufficient organizational value.
 
@@ -17316,7 +17316,7 @@ Necessary legal reviews, financial controls, information security measures, and 
 
 Lean management should improve organizational effectiveness without diminishing accountability.
 
-### 3.12.90 Benefits Realization Management
+### 7.12.90 Benefits Realization Management
 
 Benefits realization management evaluates whether anticipated organizational improvements have actually been achieved.
 
@@ -17342,7 +17342,7 @@ Benefits should be classified as projected, partially realized, realized, or not
 
 The association should avoid reporting the implementation of a new administrative system as a realized benefit without evaluating its actual organizational effect.
 
-### 3.12.91 Evaluating Management Model Alternatives
+### 7.12.91 Evaluating Management Model Alternatives
 
 The association should periodically compare its existing operating model against reasonable alternatives.
 
@@ -17381,7 +17381,7 @@ Likewise, the association should not retain self-management solely because subst
 
 The appropriate operating model is the one that provides sustainable organizational value while preserving lawful governance and institutional accountability.
 
-### 3.12.92 Management Service-Level Comparison
+### 7.12.92 Management Service-Level Comparison
 
 The association may evaluate whether self-management provides administrative service levels comparable to or better than its previous management arrangement.
 
@@ -17410,7 +17410,7 @@ Similarly, self-management may promise improved homeowner service without establ
 
 Actual results should provide the foundation for comparison.
 
-### 3.12.93 Identifying When Additional Professional Assistance Is Necessary
+### 7.12.93 Identifying When Additional Professional Assistance Is Necessary
 
 Performance measurements may identify circumstances in which existing administrative resources are insufficient.
 
@@ -17442,7 +17442,7 @@ Obtaining professional assistance should not automatically be interpreted as a f
 
 Selective outsourcing may strengthen organizational sustainability while preserving institutional control.
 
-### 3.12.94 Performance Accountability and Organizational Fairness
+### 7.12.94 Performance Accountability and Organizational Fairness
 
 Performance measurement should support organizational accountability without encouraging an unnecessary culture of blame.
 
@@ -17468,7 +17468,7 @@ However, systemic explanations should not be used to avoid accountability for ve
 
 Performance management should remain evidence-based, proportionate, and consistent.
 
-### 3.12.95 Individual Performance and Organizational Performance
+### 7.12.95 Individual Performance and Organizational Performance
 
 The association should distinguish between evaluating organizational effectiveness and evaluating the performance of individual directors, employees, contractors, or volunteers.
 
@@ -17493,7 +17493,7 @@ Similarly, contractor performance should be evaluated according to applicable co
 
 The association should not use organizational performance scores as an unauthorized mechanism for removing elected directors or restricting membership rights.
 
-### 3.12.96 Performance-Based Budget Development
+### 7.12.96 Performance-Based Budget Development
 
 Performance measurements should contribute to preparation of the association's annual financial operating plan.
 
@@ -17519,7 +17519,7 @@ Historical expenditures may include inefficient processes, unnecessary administr
 
 Performance-based budgeting should distinguish between necessary organizational expenses and discretionary activities requiring additional evaluation.
 
-### 3.12.97 Multi-Year Organizational Improvement Planning
+### 7.12.97 Multi-Year Organizational Improvement Planning
 
 The association may establish a multi-year organizational improvement plan based on measured performance.
 
@@ -17554,7 +17554,7 @@ The association should prioritize initiatives according to their organizational 
 
 Long-term planning should not become an unrestricted expansion of administrative activities or discretionary community expenses.
 
-### 3.12.98 Performance Documentation and Institutional Memory
+### 7.12.98 Performance Documentation and Institutional Memory
 
 Performance information should be preserved as part of the association's institutional records.
 
@@ -17581,7 +17581,7 @@ Future directors should be able to evaluate whether organizational performance h
 
 Leadership changes should not reset organizational performance history.
 
-### 3.12.99 Minimum Performance Framework for Smaller Associations
+### 7.12.99 Minimum Performance Framework for Smaller Associations
 
 Although a comprehensive performance management framework may provide substantial organizational value, smaller associations should avoid unnecessary administrative complexity.
 
@@ -17613,7 +17613,7 @@ A small number of reliable, consistently reviewed indicators may provide greater
 
 Performance management should remain proportionate to the association's size, financial resources, administrative capabilities, and organizational risks.
 
-### 3.12.100 Organizational Performance Management Checklist
+### 7.12.100 Organizational Performance Management Checklist
 
 #### Performance Framework
 
@@ -17725,7 +17725,7 @@ The performance management checklist should be adapted to the association's size
 
 The association should prioritize reliable measurement and meaningful organizational improvement over the volume of performance information collected.
 
-### 3.12.101 Performance Management as an Organizational Principle
+### 7.12.101 Performance Management as an Organizational Principle
 
 The effectiveness of self-management should be demonstrated through organizational outcomes.
 
@@ -17767,7 +17767,7 @@ A sustainable association should know how well it is operating, understand why p
 
 The association should measure what matters, verify what it reports, correct what is deficient, and preserve what works.
 
-## 3.13 Long-Term Sustainability and Succession
+## 7.13 Long-Term Sustainability and Succession
 
 The long-term effectiveness of a self-managed homeowners association depends on its ability to preserve organizational capabilities through changes in leadership, administrative personnel, technology, professional service providers, and community conditions.
 
@@ -17798,7 +17798,7 @@ It requires preserving governance authority, administrative competency, financia
 
 The association should be designed as a continuing institution rather than an organization dependent on the abilities of its current leadership.
 
-### 3.13.1 Institutional Sustainability
+### 7.13.1 Institutional Sustainability
 
 Institutional sustainability represents the association's ability to fulfill its organizational responsibilities over an extended period despite changes in its personnel, resources, operating environment, and administrative arrangements.
 
@@ -17825,7 +17825,7 @@ Similarly, sophisticated administrative technology may provide limited instituti
 
 Sustainability requires an appropriate balance between organizational capabilities, available resources, administrative workload, and continuing responsibilities.
 
-### 3.13.2 The Association as a Continuing Institution
+### 7.13.2 The Association as a Continuing Institution
 
 A homeowners association exists independently of the individuals currently serving in its leadership positions.
 
@@ -17852,7 +17852,7 @@ A volunteer's contribution should strengthen the association rather than establi
 
 The organization should retain the benefits of individual contributions after the contributing individuals have discontinued their participation.
 
-### 3.13.3 Institutional Independence Versus Individual Dependence
+### 7.13.3 Institutional Independence Versus Individual Dependence
 
 Self-management should not become synonymous with management by a particular homeowner.
 
@@ -17877,7 +17877,7 @@ The objective is not to prevent individuals from exercising expertise.
 
 The objective is to ensure that their expertise contributes to capabilities that the association can retain, transfer, and sustain.
 
-### 3.13.4 Organizational Continuity Principles
+### 7.13.4 Organizational Continuity Principles
 
 The association should establish institutional continuity principles applicable to every essential organizational function.
 
@@ -17898,7 +17898,7 @@ These principles should apply regardless of whether administrative activities ar
 
 Organizational continuity should be incorporated into the design of administrative systems rather than addressed only when an individual announces their departure.
 
-### 3.13.5 Establishing a Succession Policy
+### 7.13.5 Establishing a Succession Policy
 
 The association should adopt a written succession policy addressing the transfer of essential organizational responsibilities.
 
@@ -17927,7 +17927,7 @@ Emergency transitions may occur because of resignation, incapacity, death, reloc
 
 The association should maintain appropriate arrangements for both conditions.
 
-### 3.13.6 Leadership Succession and Administrative Succession
+### 7.13.6 Leadership Succession and Administrative Succession
 
 The association should distinguish between leadership succession and administrative succession.
 
@@ -17950,7 +17950,7 @@ Similarly, appointing a new treasurer does not establish that the individual pos
 
 Succession should be evaluated according to demonstrated organizational readiness rather than formal appointment alone.
 
-### 3.13.7 Position-Based Organizational Responsibilities
+### 7.13.7 Position-Based Organizational Responsibilities
 
 Administrative responsibilities should be assigned to established organizational positions rather than permanently associated with particular individuals.
 
@@ -17968,7 +17968,7 @@ Position descriptions should remain available independently of the current offic
 
 When an individual leaves a position, the association should be able to identify the responsibilities requiring reassignment without relying exclusively on the departing individual's recollection.
 
-### 3.13.8 Organizational Position Descriptions
+### 7.13.8 Organizational Position Descriptions
 
 The association should maintain written position descriptions for essential governance and administrative roles.
 
@@ -17996,7 +17996,7 @@ An administrative position description should not independently modify the autho
 
 Position descriptions provide continuity by defining organizational responsibilities independently of the individuals currently performing them.
 
-### 3.13.9 Organizational Responsibility Register
+### 7.13.9 Organizational Responsibility Register
 
 The association should maintain a responsibility register identifying essential organizational functions and their assigned positions.
 
@@ -18019,7 +18019,7 @@ The responsibility register should identify functions for which no qualified bac
 
 These conditions should receive appropriate attention through the risk management framework established in Section 3.11.
 
-### 3.13.10 Establishing a Competency Framework
+### 7.13.10 Establishing a Competency Framework
 
 The association should identify the knowledge and competencies necessary to perform essential organizational responsibilities.
 
@@ -18046,7 +18046,7 @@ Not every director or administrator needs advanced expertise in every competency
 
 The association should establish competency requirements appropriate to each assigned position.
 
-### 3.13.11 Organizational Skills Matrix
+### 7.13.11 Organizational Skills Matrix
 
 A skills matrix may help the association identify available expertise, training requirements, and succession risks.
 
@@ -18079,7 +18079,7 @@ The association should use a skills matrix to identify organizational training n
 
 Competency assessments should remain respectful, proportionate, and relevant to assigned responsibilities.
 
-### 3.13.12 Identifying Organizational Knowledge Gaps
+### 7.13.12 Identifying Organizational Knowledge Gaps
 
 A knowledge gap exists when the association lacks sufficient information or expertise to perform an organizational responsibility reliably.
 
@@ -18105,7 +18105,7 @@ A director should not be expected to become an attorney, accountant, engineer, i
 
 Institutional sustainability requires knowing both how to perform assigned responsibilities and when specialized assistance is necessary.
 
-### 3.13.13 Leadership Recruitment
+### 7.13.13 Leadership Recruitment
 
 The association should establish a continuing approach to identifying homeowners interested in governance and administrative participation.
 
@@ -18132,7 +18132,7 @@ The association should avoid creating an informal leadership selection system th
 
 Leadership development should expand the pool of qualified participants rather than establish permanent control by a particular group.
 
-### 3.13.14 Leadership Development Pipeline
+### 7.13.14 Leadership Development Pipeline
 
 The association may establish a voluntary leadership development pipeline through which interested homeowners gradually develop organizational experience.
 
@@ -18153,7 +18153,7 @@ The membership retains its applicable authority to elect directors.
 
 The purpose of a leadership development pipeline is to increase organizational readiness and reduce the likelihood that essential responsibilities become vacant without qualified successors.
 
-### 3.13.15 Mentoring and Knowledge Transfer
+### 7.13.15 Mentoring and Knowledge Transfer
 
 Experienced directors, officers, administrators, and professional advisers may provide mentoring to individuals developing organizational competencies.
 
@@ -18178,7 +18178,7 @@ The successor should also understand the governing authority supporting the proc
 
 Institutional continuity should preserve organizational knowledge without preventing legitimate organizational development.
 
-### 3.13.16 Cross-Training
+### 7.13.16 Cross-Training
 
 Cross-training establishes the ability of authorized individuals to perform essential responsibilities outside their primary organizational assignments.
 
@@ -18201,7 +18201,7 @@ Cross-training should not compromise separation of financial duties or informati
 
 Individuals may understand how a responsibility is performed without receiving unrestricted authority to perform every associated activity.
 
-### 3.13.17 Backup Personnel and Administrative Redundancy
+### 7.13.17 Backup Personnel and Administrative Redundancy
 
 Administrative redundancy exists when more than one appropriately authorized individual or service arrangement can support an essential organizational function.
 
@@ -18224,7 +18224,7 @@ For specialized functions, qualified external professionals may provide appropri
 
 The association should periodically verify that backup arrangements remain operational.
 
-### 3.13.18 The Two-Person Knowledge Principle
+### 7.13.18 The Two-Person Knowledge Principle
 
 The association may adopt a two-person knowledge principle for essential administrative functions.
 
@@ -18249,7 +18249,7 @@ Knowledge redundancy should remain distinct from transaction authorization.
 
 For example, two individuals may understand the association's banking procedures while remaining subject to separate initiation, approval, and reconciliation controls.
 
-### 3.13.19 Knowledge Management
+### 7.13.19 Knowledge Management
 
 Knowledge management is the organizational practice of identifying, preserving, organizing, transferring, and applying institutional knowledge.
 
@@ -18276,7 +18276,7 @@ Effective knowledge management connects organizational records with their practi
 
 The association should be able to explain not only what decisions were made, but also the circumstances, authority, and supporting information associated with those decisions.
 
-### 3.13.20 Explicit and Tacit Knowledge
+### 7.13.20 Explicit and Tacit Knowledge
 
 The association should distinguish between explicit knowledge and tacit knowledge.
 
@@ -18307,7 +18307,7 @@ Historical recollections should be distinguished from independently verified org
 
 An individual's memory may provide useful context without independently establishing legal authority or historical fact.
 
-### 3.13.21 Institutional Knowledge Repository
+### 7.13.21 Institutional Knowledge Repository
 
 The association should establish a centralized institutional knowledge repository under association control.
 
@@ -18338,7 +18338,7 @@ For example, a procedure explaining architectural approval requirements should r
 
 The explanatory procedure should not independently become a substitute for the authoritative governing provisions.
 
-### 3.13.22 Organizational Knowledge Maps
+### 7.13.22 Organizational Knowledge Maps
 
 The association may establish a knowledge map identifying where essential organizational information is maintained.
 
@@ -18359,7 +18359,7 @@ A knowledge map should identify information sources without unnecessarily exposi
 
 The map should remain understandable to incoming directors and administrators.
 
-### 3.13.23 Standard Operating Procedure Sustainability
+### 7.13.23 Standard Operating Procedure Sustainability
 
 Standard operating procedures established during the management transition should remain active organizational documents.
 
@@ -18392,7 +18392,7 @@ The association should avoid maintaining outdated procedures solely because they
 
 Institutional continuity requires current documentation, not merely historical documentation.
 
-### 3.13.24 Procedure Verification
+### 7.13.24 Procedure Verification
 
 Written procedures should be periodically tested to determine whether they remain accurate and usable.
 
@@ -18414,7 +18414,7 @@ Procedures requiring extensive undocumented explanations from their original aut
 
 A sustainable procedure should remain usable after the individual who developed it has left the organization.
 
-### 3.13.25 Organizational Decision History
+### 7.13.25 Organizational Decision History
 
 The association should preserve the historical context supporting significant organizational decisions.
 
@@ -18438,7 +18438,7 @@ Historical context should not be interpreted as preventing successor boards from
 
 The purpose is to preserve informed decision-making rather than permanently bind future directors to historical preferences.
 
-### 3.13.26 Preserving Historical Governance Knowledge
+### 7.13.26 Preserving Historical Governance Knowledge
 
 Leadership changes should not result in the repeated reinterpretation of established organizational history without reference to available records.
 
@@ -18463,7 +18463,7 @@ Similarly, the existence of a new board does not independently invalidate proper
 
 Successor boards should review relevant historical information before modifying established organizational practices.
 
-### 3.13.27 Artificial Intelligence and Institutional Knowledge Transfer
+### 7.13.27 Artificial Intelligence and Institutional Knowledge Transfer
 
 Artificial intelligence may support institutional knowledge transfer by improving authorized access to historical organizational information.
 
@@ -18497,7 +18497,7 @@ The value of AI-assisted knowledge management should be evaluated according to r
 
 Artificial intelligence should reduce dependence on personal institutional memory without creating a new dependence on unverified generated information.
 
-### 3.13.28 Director Orientation
+### 7.13.28 Director Orientation
 
 New directors should receive structured orientation sufficient to understand their organizational responsibilities.
 
@@ -18525,7 +18525,7 @@ An orientation program may address:
 
 Orientation should emphasize organizational authority, responsibilities, and accountability rather than personal allegiance to current leadership.
 
-### 3.13.29 Director Orientation Package
+### 7.13.29 Director Orientation Package
 
 The association should maintain a standardized director orientation package.
 
@@ -18560,7 +18560,7 @@ Authentication credentials should be established separately through controlled a
 
 The orientation package should remain current and available independently of any particular director.
 
-### 3.13.30 Continuing Director Education
+### 7.13.30 Continuing Director Education
 
 Director education should continue after initial orientation.
 
@@ -18598,7 +18598,7 @@ Educational participation should strengthen informed judgment without creating u
 
 Any legally imposed or formally authorized training requirements should be administered according to applicable law and governing documents.
 
-### 3.13.31 Role-Specific Training
+### 7.13.31 Role-Specific Training
 
 Administrative training should be proportionate to assigned responsibilities.
 
@@ -18619,7 +18619,7 @@ Role-specific training should establish practical competency.
 
 The association should avoid assuming that professional experience in one field automatically establishes competency in an unrelated organizational responsibility.
 
-### 3.13.32 Annual Leadership Development Plan
+### 7.13.32 Annual Leadership Development Plan
 
 The association may establish an annual leadership development plan.
 
@@ -18641,7 +18641,7 @@ Leadership development should be incorporated into annual budget planning where 
 
 The cost of reasonable training may be substantially lower than the financial and operational consequences of inadequate administrative competency.
 
-### 3.13.33 Ordinary Leadership Transition
+### 7.13.33 Ordinary Leadership Transition
 
 Ordinary leadership transitions should be administered through a standardized handover process.
 
@@ -18669,7 +18669,7 @@ Transition activities should begin before the effective departure date where rea
 
 A leadership transition should not interrupt ordinary association operations.
 
-### 3.13.34 Establishing a Leadership Transition Calendar
+### 7.13.34 Establishing a Leadership Transition Calendar
 
 The association should coordinate leadership succession with its recurring governance calendar.
 
@@ -18690,7 +18690,7 @@ These intervals are illustrative and should be adapted to applicable election re
 
 Leadership development should remain separate from any attempt to predetermine election outcomes.
 
-### 3.13.35 Position Succession Packages
+### 7.13.35 Position Succession Packages
 
 Each essential organizational position should have a maintained succession package.
 
@@ -18717,7 +18717,7 @@ Succession packages should reference secure credential-management arrangements r
 
 Packages should be maintained continuously rather than assembled exclusively after a departure has been announced.
 
-### 3.13.36 Presidential Succession
+### 7.13.36 Presidential Succession
 
 Presidential succession should preserve governance coordination and authorized organizational oversight.
 
@@ -18743,7 +18743,7 @@ Presidential succession should not transfer personal control over the associatio
 
 It should transfer the responsibilities associated with the authorized organizational position.
 
-### 3.13.37 Treasurer Succession
+### 7.13.37 Treasurer Succession
 
 Treasurer succession requires particular attention because of the association's continuing financial responsibilities.
 
@@ -18777,7 +18777,7 @@ Individual banking credentials should not be transferred between officeholders.
 
 The successor should receive independently authorized access through the financial institution's established procedures.
 
-### 3.13.38 Secretary Succession
+### 7.13.38 Secretary Succession
 
 Secretary succession should preserve the association's governance documentation and recurring organizational processes.
 
@@ -18802,7 +18802,7 @@ The successor should understand the distinction between draft documents, approve
 
 Governance documentation should remain available independently of the departing secretary's personal files.
 
-### 3.13.39 Maintenance and Contract Administration Succession
+### 7.13.39 Maintenance and Contract Administration Succession
 
 Maintenance and contract administration succession should preserve property knowledge and continuing service relationships.
 
@@ -18829,7 +18829,7 @@ The successor should understand existing contractual obligations and property re
 
 A change in maintenance leadership should not independently authorize changes in maintenance scope or homeowner property responsibilities.
 
-### 3.13.40 Records Custodian Succession
+### 7.13.40 Records Custodian Succession
 
 Records custodian succession should preserve institutional information and appropriate information access.
 
@@ -18855,7 +18855,7 @@ A new records custodian should not independently eliminate previously establishe
 
 Records administration should remain governed by applicable law, organizational policies, and documented responsibilities.
 
-### 3.13.41 Technology Administrator Succession
+### 7.13.41 Technology Administrator Succession
 
 Technology succession should ensure that essential digital infrastructure remains under association control.
 
@@ -18886,7 +18886,7 @@ Custom software should have sufficient documentation and appropriate licensing o
 
 Technical knowledge should become an association capability rather than remain the exclusive possession of the original developer.
 
-### 3.13.42 Insurance and Legal Administration Succession
+### 7.13.42 Insurance and Legal Administration Succession
 
 The association should preserve continuity in its insurance and legal relationships.
 
@@ -18913,7 +18913,7 @@ Leadership changes should not result in missed insurance reporting requirements 
 
 Professional advisers should be informed of material changes in authorized association representatives when appropriate.
 
-### 3.13.43 Administrative Credential Succession
+### 7.13.43 Administrative Credential Succession
 
 The association should establish controlled procedures for transferring administrative access.
 
@@ -18936,7 +18936,7 @@ Individual passwords and authentication factors should not be shared between suc
 
 Where organizational recovery accounts are required, they should remain subject to appropriate security, access, and oversight controls.
 
-### 3.13.44 Physical Asset and Property Handover
+### 7.13.44 Physical Asset and Property Handover
 
 Leadership changes may also require the transfer of physical association assets.
 
@@ -18959,7 +18959,7 @@ A handover record should identify the transferred asset, previous custodian, suc
 
 Association property should remain under organizational ownership regardless of which individual possesses it for authorized purposes.
 
-### 3.13.45 Succession of Professional Service Relationships
+### 7.13.45 Succession of Professional Service Relationships
 
 The association should maintain professional service relationships independently of particular directors.
 
@@ -18981,7 +18981,7 @@ Successor boards should be able to communicate with existing professional advise
 
 The association should also retain the ability to replace professional providers according to applicable contractual and organizational requirements.
 
-### 3.13.46 Emergency Leadership Succession
+### 7.13.46 Emergency Leadership Succession
 
 Unexpected vacancies may create immediate governance or administrative concerns.
 
@@ -19006,7 +19006,7 @@ Emergency administrative arrangements should remain consistent with applicable l
 
 An individual performing temporary administrative responsibilities does not independently acquire an elected office or authority reserved to the board or membership.
 
-### 3.13.47 Multiple Leadership Vacancies
+### 7.13.47 Multiple Leadership Vacancies
 
 The association should evaluate its ability to continue operating when multiple directors or officers become unavailable simultaneously.
 
@@ -19035,7 +19035,7 @@ Where existing authority is insufficient to resolve a governance vacancy, the as
 
 Administrative continuity arrangements should preserve essential operations without improperly transferring governing powers.
 
-### 3.13.48 Staggered Leadership Terms
+### 7.13.48 Staggered Leadership Terms
 
 Where permitted by applicable law and governing documents, staggered director terms may help preserve organizational continuity.
 
@@ -19054,7 +19054,7 @@ Any modification of director terms, election procedures, or board composition sh
 
 Leadership continuity should complement representative accountability rather than diminish it.
 
-### 3.13.49 Rotation of Administrative Responsibilities
+### 7.13.49 Rotation of Administrative Responsibilities
 
 The association may periodically rotate selected administrative responsibilities to reduce individual dependence and develop broader organizational competency.
 
@@ -19075,7 +19075,7 @@ The association should not rotate responsibilities merely for administrative var
 
 Appropriate cross-training may provide the benefits of rotation without unnecessarily changing permanent responsibilities.
 
-### 3.13.50 Volunteer Sustainability
+### 7.13.50 Volunteer Sustainability
 
 Volunteer participation represents a valuable but limited organizational resource.
 
@@ -19100,7 +19100,7 @@ Volunteer participation should remain sustainable alongside employment, family r
 
 A successful operating model should reduce unnecessary administrative effort rather than require continuing personal sacrifice to compensate for inadequate organizational systems.
 
-### 3.13.51 Administrative Capacity Planning
+### 7.13.51 Administrative Capacity Planning
 
 The association should periodically compare its administrative workload against available organizational capacity.
 
@@ -19122,7 +19122,7 @@ Where administrative demand exceeds sustainable capacity, the association should
 
 Capacity limitations should be addressed before they produce recurring administrative failures.
 
-### 3.13.52 Compensated Administrative Assistance
+### 7.13.52 Compensated Administrative Assistance
 
 Long-term self-management may require compensated administrative assistance.
 
@@ -19155,7 +19155,7 @@ The association should obtain appropriate professional advice concerning compens
 
 Self-management should not require the association to perform every administrative function without compensation.
 
-### 3.13.53 Professional Support as a Sustainability Mechanism
+### 7.13.53 Professional Support as a Sustainability Mechanism
 
 Professional assistance may strengthen long-term self-management.
 
@@ -19178,7 +19178,7 @@ Obtaining qualified assistance should not be interpreted as abandoning organizat
 
 The association may delegate specialized activities while retaining its governing authority, information ownership, contractual control, and institutional accountability.
 
-### 3.13.54 Avoiding Dependency on a Founding Administrator
+### 7.13.54 Avoiding Dependency on a Founding Administrator
 
 The individual who originally establishes a self-management system may possess substantial knowledge that is difficult to replace.
 
@@ -19215,7 +19215,7 @@ The effectiveness of an organizational system should not be measured by how indi
 
 It should be measured partly by how successfully the organization can operate without that developer.
 
-### 3.13.55 Technology Lifecycle Sustainability
+### 7.13.55 Technology Lifecycle Sustainability
 
 Administrative technology should be evaluated across its complete organizational lifecycle.
 
@@ -19242,7 +19242,7 @@ The association should avoid implementing systems that are inexpensive to establ
 
 Long-term technology value should include administrative simplicity, security, recoverability, and transferability.
 
-### 3.13.56 Data Portability and Provider Replacement
+### 7.13.56 Data Portability and Provider Replacement
 
 The association should periodically verify its ability to retrieve and transfer essential information from external technology providers.
 
@@ -19266,7 +19266,7 @@ The association should preserve sufficient documentation concerning data structu
 
 Information portability reduces the risk of future administrative dependence.
 
-### 3.13.57 Financial Sustainability Across Successive Boards
+### 7.13.57 Financial Sustainability Across Successive Boards
 
 Financial policies should support continuing organizational stewardship regardless of changes in board membership.
 
@@ -19290,7 +19290,7 @@ However, financial controls should not be discontinued merely because incoming d
 
 The association should evaluate proposed financial policy changes according to organizational risk, governing authority, historical experience, and long-term financial sustainability.
 
-### 3.13.58 Multi-Year Financial Planning
+### 7.13.58 Multi-Year Financial Planning
 
 The association should maintain financial forecasts extending beyond its annual operating budget.
 
@@ -19323,7 +19323,7 @@ The association should not represent long-term projections as guaranteed financi
 
 Multi-year planning should support informed assessment decisions and reduce the likelihood of transferring avoidable financial deficiencies to future homeowners.
 
-### 3.13.59 Intergenerational Financial Stewardship
+### 7.13.59 Intergenerational Financial Stewardship
 
 Association financial decisions may affect homeowners who do not currently participate in governance or who may acquire property in the future.
 
@@ -19347,7 +19347,7 @@ The association should avoid establishing short-term financial benefits that cre
 
 Financial stewardship should balance current homeowner affordability with the preservation of property and organizational resources for future members.
 
-### 3.13.60 Long-Term Contractual Sustainability
+### 7.13.60 Long-Term Contractual Sustainability
 
 Vendor contracts should be evaluated according to their effect on future organizational flexibility.
 
@@ -19373,7 +19373,7 @@ The association should preserve sufficient contractual flexibility to respond to
 
 Long-term contractual commitments should support enduring organizational value rather than unnecessarily restrict successor governance.
 
-### 3.13.61 Strategic Planning
+### 7.13.61 Strategic Planning
 
 Strategic planning establishes the association's longer-term organizational objectives and priorities.
 
@@ -19398,7 +19398,7 @@ Strategic planning should distinguish between continuing organizational responsi
 
 The association's fundamental obligations should remain adequately supported before undertaking significant additional commitments.
 
-### 3.13.62 Organizational Mission and Strategic Objectives
+### 7.13.62 Organizational Mission and Strategic Objectives
 
 The association may establish a concise organizational mission describing its continuing purpose.
 
@@ -19414,7 +19414,7 @@ Strategic objectives should translate the mission into measurable organizational
 
 These objectives should remain connected to the performance management framework established in Section 3.12.
 
-### 3.13.63 Establishing a Multi-Year Strategic Plan
+### 7.13.63 Establishing a Multi-Year Strategic Plan
 
 An illustrative strategic planning framework may include:
 
@@ -19434,7 +19434,7 @@ Strategic planning should not create an unrestricted obligation to pursue discre
 
 Each significant initiative should remain subject to appropriate financial and governance authorization.
 
-### 3.13.64 Organizational Maturity
+### 7.13.64 Organizational Maturity
 
 Organizational maturity describes the degree to which the association's administrative capabilities are established, documented, controlled, measured, and continuously improved.
 
@@ -19454,7 +19454,7 @@ The objective is not to achieve a particular maturity rating for its own sake.
 
 The objective is to develop organizational capabilities sufficient to support reliable and sustainable operations.
 
-### 3.13.65 Institutional Maturity Assessment
+### 7.13.65 Institutional Maturity Assessment
 
 The association may evaluate maturity across its principal organizational functions.
 
@@ -19479,7 +19479,7 @@ An association should not classify a function as mature merely because a written
 
 Higher maturity should reflect demonstrated process reliability, effective controls, accessible information, administrative competency, and succession readiness.
 
-### 3.13.66 Institutional Resilience
+### 7.13.66 Institutional Resilience
 
 Institutional resilience represents the association's ability to adapt, continue operating, and recover when adverse circumstances occur.
 
@@ -19504,7 +19504,7 @@ An association may operate successfully for many years while retaining significa
 
 The association should periodically verify its ability to continue operating under reasonably foreseeable adverse conditions.
 
-### 3.13.67 Succession Readiness Testing
+### 7.13.67 Succession Readiness Testing
 
 Succession readiness should be verified through practical exercises.
 
@@ -19527,7 +19527,7 @@ Testing should avoid unnecessary disruption of ordinary operations.
 
 Representative scenarios or controlled sample information may be appropriate where actual transactions would introduce financial, legal, or privacy risks.
 
-### 3.13.68 The Thirty-Day Absence Test
+### 7.13.68 The Thirty-Day Absence Test
 
 The association may periodically conduct a hypothetical thirty-day absence test.
 
@@ -19554,7 +19554,7 @@ Identified deficiencies should be documented through the risk management framewo
 
 The objective is to identify individual dependencies before they create actual operational interruptions.
 
-### 3.13.69 The Complete Board Replacement Test
+### 7.13.69 The Complete Board Replacement Test
 
 The association may conduct a broader institutional continuity exercise based on the hypothetical replacement of its entire board.
 
@@ -19579,7 +19579,7 @@ The exercise should not assume the actual removal or replacement of directors.
 
 It represents a continuity assessment designed to evaluate institutional independence from current leadership.
 
-### 3.13.70 Management Provider Replacement Testing
+### 7.13.70 Management Provider Replacement Testing
 
 Even a self-managed association may depend on external accountants, technology providers, administrative contractors, and specialized professional services.
 
@@ -19602,7 +19602,7 @@ The management transition principles established throughout this chapter should 
 
 Institutional independence should be maintained continuously rather than established only during the initial management transition.
 
-### 3.13.71 Succession Acceptance Criteria
+### 7.13.71 Succession Acceptance Criteria
 
 The association should establish documented acceptance criteria for significant leadership and administrative transitions.
 
@@ -19627,7 +19627,7 @@ A successor's assumption of responsibility should not automatically establish th
 
 Outstanding matters should remain documented until appropriately resolved.
 
-### 3.13.72 Succession and Continuity Performance Indicators
+### 7.13.72 Succession and Continuity Performance Indicators
 
 The association should measure institutional continuity using indicators appropriate to its organizational responsibilities.
 
@@ -19650,7 +19650,7 @@ Performance indicators should support appropriate training, process improvement,
 
 They should not be used as unauthorized eligibility requirements for elected positions.
 
-### 3.13.73 Measuring Succession Coverage
+### 7.13.73 Measuring Succession Coverage
 
 The association may evaluate the proportion of essential organizational functions supported by qualified backup arrangements.
 
@@ -19673,7 +19673,7 @@ The association should separately identify critical functions lacking backup arr
 
 A high overall succession coverage percentage should not conceal an uncovered responsibility involving banking, insurance, emergency response, or essential information recovery.
 
-### 3.13.74 Measuring Procedure Coverage
+### 7.13.74 Measuring Procedure Coverage
 
 The association may evaluate the completeness of its administrative procedure documentation.
 
@@ -19695,7 +19695,7 @@ A procedure should be considered current and verified only when it:
 
 The association should distinguish between procedures that have merely been written and procedures that have been verified through practical use.
 
-### 3.13.75 Measuring Leadership Transition Effectiveness
+### 7.13.75 Measuring Leadership Transition Effectiveness
 
 Leadership transitions should be evaluated according to their effect on organizational continuity.
 
@@ -19717,7 +19717,7 @@ The association should preserve these results to improve future leadership trans
 
 Repeated succession deficiencies may indicate inadequate documentation, excessive individual dependence, or insufficient leadership development.
 
-### 3.13.76 Institutional Learning
+### 7.13.76 Institutional Learning
 
 Institutional learning occurs when organizational experiences produce lasting improvements in policies, procedures, controls, competencies, and decision-making.
 
@@ -19748,7 +19748,7 @@ Lessons learned should identify:
 
 Institutional learning should transform individual experience into continuing organizational capability.
 
-### 3.13.77 Organizational Improvement History
+### 7.13.77 Organizational Improvement History
 
 The association should preserve a record of significant organizational improvements.
 
@@ -19771,7 +19771,7 @@ Improvement histories may help successor boards understand the reasons existing 
 
 The association should avoid repeatedly reversing effective organizational improvements because their original purpose has been forgotten.
 
-### 3.13.78 Preventing Organizational Regression
+### 7.13.78 Preventing Organizational Regression
 
 Organizational regression occurs when previously established capabilities, controls, or procedures deteriorate over time.
 
@@ -19796,7 +19796,7 @@ However, the association should verify that the replacement continues to satisfy
 
 Institutional continuity should preserve effective capabilities without requiring every historical administrative method to remain unchanged.
 
-### 3.13.79 Policy Lifecycle Management
+### 7.13.79 Policy Lifecycle Management
 
 Association policies should remain subject to an established lifecycle.
 
@@ -19822,7 +19822,7 @@ Policies should not become ineffective merely because they were adopted by a pre
 
 Similarly, historical policies should not continue when they conflict with superior governing authority or applicable law.
 
-### 3.13.80 Adapting to Legislative and Regulatory Changes
+### 7.13.80 Adapting to Legislative and Regulatory Changes
 
 Long-term sustainability requires the association to remain informed concerning changes in applicable legal requirements.
 
@@ -19860,7 +19860,7 @@ The association should obtain qualified legal guidance where applicability or in
 
 Changes in law should be incorporated into existing organizational procedures rather than remain isolated within professional correspondence.
 
-### 3.13.81 Community Sustainability and Participation
+### 7.13.81 Community Sustainability and Participation
 
 Institutional sustainability depends partly on the continuing willingness of homeowners to participate in association affairs.
 
@@ -19885,7 +19885,7 @@ The association should avoid creating conditions in which only individuals posse
 
 A sustainable organization should remain accessible to ordinary homeowners.
 
-### 3.13.82 Maintaining Institutional Trust Through Leadership Changes
+### 7.13.82 Maintaining Institutional Trust Through Leadership Changes
 
 Homeowners should not experience significant changes in their access to information, administrative assistance, or ordinary association services merely because leadership changes.
 
@@ -19907,7 +19907,7 @@ A change in leadership should provide opportunities for improvement without requ
 
 Institutional trust should remain attached to the association rather than to individual directors.
 
-### 3.13.83 Preserving Organizational Neutrality
+### 7.13.83 Preserving Organizational Neutrality
 
 Association systems, records, financial resources, administrative procedures, and communication channels should remain institutionally neutral.
 
@@ -19930,7 +19930,7 @@ Incoming directors should preserve association records and evaluate historical d
 
 Institutional continuity requires the transfer of organizational capabilities without requiring political or personal agreement.
 
-### 3.13.84 Leadership Transition and Historical Accountability
+### 7.13.84 Leadership Transition and Historical Accountability
 
 Leadership changes should not automatically terminate review of unresolved financial, contractual, administrative, or governance matters.
 
@@ -19956,7 +19956,7 @@ The election of new directors should not independently constitute a waiver, sett
 
 Material legal matters should receive appropriate professional review.
 
-### 3.13.85 Community Reconciliation and Organizational Renewal
+### 7.13.85 Community Reconciliation and Organizational Renewal
 
 A management or leadership transition may follow a period of significant organizational disagreement.
 
@@ -19982,7 +19982,7 @@ The association should establish organizational safeguards that reduce the likel
 
 Long-term sustainability depends on reliable governance systems and the continuing ability of neighbors to cooperate in matters affecting their shared community.
 
-### 3.13.86 Annual Institutional Sustainability Review
+### 7.13.86 Annual Institutional Sustainability Review
 
 The board should conduct an annual review of the association's long-term sustainability.
 
@@ -20010,7 +20010,7 @@ The review should identify significant deficiencies and establish appropriate co
 
 Annual sustainability findings should contribute to budget development, leadership planning, professional service arrangements, and organizational improvement priorities.
 
-### 3.13.87 Institutional Sustainability Scorecard
+### 7.13.87 Institutional Sustainability Scorecard
 
 The association may maintain a consolidated sustainability scorecard.
 
@@ -20033,7 +20033,7 @@ Aggregate sustainability scores should not conceal critical individual dependenc
 
 The scorecard should support organizational improvement rather than create unnecessary administrative complexity.
 
-### 3.13.88 Minimum Sustainability Framework for Smaller Associations
+### 7.13.88 Minimum Sustainability Framework for Smaller Associations
 
 Smaller associations should establish a sustainability framework proportionate to their organizational requirements.
 
@@ -20063,7 +20063,7 @@ The association does not necessarily require complex software, extensive staffin
 
 A limited number of reliable and transferable organizational processes may provide greater sustainability than numerous sophisticated systems that future administrators cannot maintain.
 
-### 3.13.89 Leadership Transition Checklist
+### 7.13.89 Leadership Transition Checklist
 
 #### Governance and Organizational Authority
 
@@ -20161,7 +20161,7 @@ The checklist should be adapted to the responsibilities of the affected organiza
 
 Leadership succession should be considered complete when the necessary authority, information, access, documentation, and administrative capabilities have been appropriately transferred or otherwise established.
 
-### 3.13.90 Annual Institutional Sustainability Checklist
+### 7.13.90 Annual Institutional Sustainability Checklist
 
 #### Organizational Governance
 
@@ -20237,7 +20237,7 @@ The sustainability checklist should remain proportionate to the association's or
 
 The objective is to verify continuing institutional capabilities rather than create unnecessary administrative obligations.
 
-### 3.13.91 Leadership as Temporary Stewardship
+### 7.13.91 Leadership as Temporary Stewardship
 
 Directors and officers should recognize that their organizational authority is temporary.
 
@@ -20261,7 +20261,7 @@ A director's contribution should strengthen the institution beyond the duration 
 
 The association should recognize leadership as stewardship of a continuing organization rather than permanent possession of organizational authority.
 
-### 3.13.92 Institutional Independence as the Final Objective
+### 7.13.92 Institutional Independence as the Final Objective
 
 The ultimate objective of self-management is not the permanent elimination of professional management services.
 
@@ -20291,7 +20291,7 @@ However, none of these resources should become inseparable from the organization
 
 The association should retain the institutional capacity to make independent decisions concerning the resources and services it requires.
 
-### 3.13.93 Long-Term Sustainability as an Organizational Principle
+### 7.13.93 Long-Term Sustainability as an Organizational Principle
 
 A self-managed association should be designed to survive the departure of every individual who participated in its establishment.
 
@@ -20329,7 +20329,7 @@ Self-management becomes institutionally sustainable when the organization can co
 
 Leadership is temporary. Institutional stewardship is continuous.
 
-## 3.14 Chapter Summary
+## 7.14 Chapter Summary
 
 Transitioning to self-management represents more than the termination of a professional management agreement. It is an exercise in organizational redesign through which a homeowners association establishes direct control over its financial resources, institutional records, contractual relationships, administrative infrastructure, and operational responsibilities.
 
@@ -20339,7 +20339,7 @@ Self-management does not require directors to personally perform every administr
 
 The association should remain the controlling institution regardless of whether its administrative activities are performed by directors, volunteers, compensated personnel, independent contractors, or professional service providers.
 
-### 3.14.1 Summary of Chapter Principles
+### 7.14.1 Summary of Chapter Principles
 
 The organizational framework presented throughout this chapter establishes the following principles.
 
@@ -20370,7 +20370,7 @@ Governance accountability requires accessible information, transparent decisions
 
 Long-term sustainability requires that these capabilities remain available independently of the individuals who originally established them.
 
-### 3.14.2 The Foundations of Successful Self-Management
+### 7.14.2 The Foundations of Successful Self-Management
 
 A successful self-managed association should establish several fundamental organizational capabilities.
 
@@ -20430,7 +20430,7 @@ Essential knowledge, records, procedures, credentials, and operational capabilit
 
 Leadership succession should represent the transfer of responsibilities within an established institution rather than the reconstruction of the institution itself.
 
-### 3.14.3 Minimum Viable Self-Management
+### 7.14.3 Minimum Viable Self-Management
 
 An association does not need sophisticated enterprise software, advanced automation, artificial intelligence, extensive staffing, or comprehensive historical analysis before commencing self-management.
 
@@ -20459,7 +20459,7 @@ Additional organizational improvements may be implemented progressively after es
 
 The complexity of the operating model should remain proportionate to the association's size, financial resources, property responsibilities, administrative capacity, and organizational risks.
 
-### 3.14.4 Transition Completion Versus Organizational Sustainability
+### 7.14.4 Transition Completion Versus Organizational Sustainability
 
 The conclusion of a management agreement does not independently establish that an association has successfully transitioned to self-management.
 
@@ -20483,7 +20483,7 @@ The association should evaluate transition completion through demonstrated capab
 
 Long-term sustainability should be evaluated through recurring performance measurement, risk assessment, financial planning, leadership development, and succession verification.
 
-### 3.14.5 Financial Value and Organizational Effectiveness
+### 7.14.5 Financial Value and Organizational Effectiveness
 
 Reducing management expenses may represent an important financial benefit of self-management.
 
@@ -20506,7 +20506,7 @@ The association should evaluate the complete financial and organizational effect
 
 Self-management should produce sustainable organizational value rather than simply eliminate a particular category of expenditure.
 
-### 3.14.6 Professional Services Within an Independent Operating Model
+### 7.14.6 Professional Services Within an Independent Operating Model
 
 Institutional independence does not require organizational isolation.
 
@@ -20524,7 +20524,7 @@ A hybrid operating model may provide greater organizational sustainability than 
 
 The appropriate management model should be determined through documented organizational requirements, financial feasibility, administrative capacity, professional expertise, and residual risk.
 
-### 3.14.7 Risk Management and Organizational Accountability
+### 7.14.7 Risk Management and Organizational Accountability
 
 Every management arrangement creates organizational risks.
 
@@ -20553,7 +20553,7 @@ Organizational accountability requires more than identifying mistakes after they
 
 It requires establishing systems capable of preventing foreseeable failures, detecting emerging deficiencies, limiting adverse consequences, and supporting effective organizational recovery.
 
-### 3.14.8 Continuous Organizational Improvement
+### 7.14.8 Continuous Organizational Improvement
 
 Self-management should not be treated as a completed organizational condition.
 
@@ -20579,7 +20579,7 @@ The association should preserve effective practices while modifying procedures t
 
 Successive boards should inherit both the existing organizational infrastructure and the ability to improve it.
 
-### 3.14.9 The Institutional Independence Test
+### 7.14.9 The Institutional Independence Test
 
 The association may evaluate the effectiveness of self-management through a practical institutional independence test.
 
@@ -20606,7 +20606,7 @@ Institutional independence does not mean that replacing an administrator or serv
 
 It means that the association possesses sufficient authority, information, documentation, resources, and organizational capability to accomplish the replacement without unacceptable disruption.
 
-### 3.14.10 From Individual Expertise to Institutional Capability
+### 7.14.10 From Individual Expertise to Institutional Capability
 
 The development of self-management frequently depends on individuals willing to contribute substantial professional knowledge, administrative effort, and organizational leadership.
 
@@ -20631,7 +20631,7 @@ Instead, it should establish an organizational environment in which ordinary hom
 
 The purpose of institutional development is to make effective governance accessible and sustainable rather than dependent on exceptional individuals.
 
-### 3.14.11 Self-Management and Intergenerational Stewardship
+### 7.14.11 Self-Management and Intergenerational Stewardship
 
 A homeowners association exists beyond the terms of its current directors and the ownership periods of its current members.
 
@@ -20656,7 +20656,7 @@ Each successive board should inherit an association capable of fulfilling its ex
 
 Leadership should be evaluated partly according to the organizational condition transferred to its successors.
 
-### 3.14.12 The Continuing Suitability of Self-Management
+### 7.14.12 The Continuing Suitability of Self-Management
 
 Self-management should remain an organizational decision subject to periodic evaluation.
 
@@ -20670,7 +20670,7 @@ The ultimate objective is not permanent adherence to a particular management mod
 
 It is the preservation of the association's ability to make informed, authorized, and independent decisions concerning its own affairs.
 
-### 3.14.13 Chapter Conclusion
+### 7.14.13 Chapter Conclusion
 
 A successful transition to self-management establishes more than an alternative method of administering a homeowners association.
 
