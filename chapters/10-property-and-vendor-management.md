@@ -1,8 +1,8 @@
-# Chapter 6: Property and Vendor Management
+# Chapter 10: Property and Vendor Management
 
 Property Maintenance \| Contract Administration \| Vendor Accountability \| Preventive Maintenance \| Resident Services
 
-## 6.1 Purpose and Scope
+## 10.1 Purpose and Scope
 
 Property and vendor management is one of the most visible operational responsibilities of a homeowners association (HOA). Homeowners evaluate the effectiveness of their association through the condition of shared property, the quality and reliability of maintenance services, the responsiveness of association leadership, and the responsible expenditure of their assessments. Effective property management protects property values, promotes community safety, extends the useful life of association assets, and contributes to long-term financial stability.
 
@@ -27,7 +27,7 @@ The objective of self-management is not to eliminate professional contractors or
 
 **The association should control its operations, direct its contractors, protect its assets, and remain accountable to its homeowners—not become dependent upon any individual director, vendor, or management company.**
 
-## 6.2 Property Management Responsibilities
+## 10.2 Property Management Responsibilities
 
 Effective property management begins with a clear understanding of property ownership, maintenance obligations, and decision-making authority. These responsibilities are not necessarily assigned to the same party. An association may be responsible for maintaining property it does not own, while homeowners may retain ownership rights over property maintained through association assessments.
 
@@ -35,7 +35,7 @@ The board should establish and maintain a written Property Responsibility Matrix
 
 Clearly defined responsibilities reduce disputes, prevent unauthorized expenditures, support accurate budgeting, and promote consistent treatment of homeowners.
 
-### 6.2.1 Property Responsibility Matrix
+### 10.2.1 Property Responsibility Matrix
 
 The following matrix illustrates common property categories and their potential maintenance assignments. Actual responsibilities must be determined from each association's governing documents and applicable law.
 
@@ -58,7 +58,7 @@ The following matrix illustrates common property categories and their potential 
 
 The Property Responsibility Matrix should be reviewed periodically and updated when governing documents, maintenance obligations, property configurations, or contractual agreements change.
 
-### 6.2.2 Ownership, Maintenance, and Decision-Making Authority
+### 10.2.2 Ownership, Maintenance, and Decision-Making Authority
 
 Property ownership and maintenance responsibility are separate concepts. The association's obligation to maintain a particular property component does not necessarily transfer ownership or provide unrestricted authority to modify that property.
 
@@ -74,7 +74,7 @@ For example, an association may be responsible for trimming shrubs located on in
 
 The distinction between maintaining an asset and materially altering an asset is essential to protecting homeowner property rights and preventing unnecessary association liability.
 
-### 6.2.3 Protection of Homeowner Property Rights
+### 10.2.3 Protection of Homeowner Property Rights
 
 Association maintenance activities must respect individual property rights, recorded property boundaries, previously approved architectural improvements, and applicable governing documents.
 
@@ -94,7 +94,7 @@ Immediate hazards may require expedited action. However, emergency authority sho
 
 Contractors should not independently determine property ownership, interpret governing documents, revoke architectural approvals, or authorize permanent alterations to homeowner property.
 
-### 6.2.4 Changes to Maintenance Responsibilities
+### 10.2.4 Changes to Maintenance Responsibilities
 
 Maintenance responsibilities should not be expanded, reduced, transferred, or otherwise modified solely through administrative decisions, contractor recommendations, or changes in vendor contracts.
 
@@ -113,7 +113,7 @@ Where homeowner approval or an amendment to the governing documents is required,
 
 A vendor contract cannot independently expand the association's legal authority or override its governing documents.
 
-### 6.2.5 Resolving Responsibility Disputes
+### 10.2.5 Resolving Responsibility Disputes
 
 When uncertainty exists regarding maintenance responsibility, the association should review the applicable governing documents, recorded property information, historical approvals, and relevant maintenance records before assigning responsibility or authorizing expenditures.
 
@@ -126,7 +126,7 @@ Where governing documents are ambiguous or competing interpretations create sign
 **The responsibility to maintain property is not an unrestricted right to alter it. Every property management decision should be supported by established authority, defined responsibility, appropriate authorization, and respect for homeowner property rights.**
 
 
-## 6.3 Property Inventory and Asset Register
+## 10.3 Property Inventory and Asset Register
 
 Effective property management requires a comprehensive understanding of the assets an association owns, maintains, operates, or is otherwise responsible for preserving. Without an accurate property inventory, maintenance decisions become reactive, replacement costs become unpredictable, and institutional knowledge becomes dependent upon individual board members or contractors.
 
@@ -134,7 +134,7 @@ The association should establish and maintain a centralized Property Inventory a
 
 The Asset Register serves as the operational foundation for preventive maintenance, vendor coordination, reserve planning, insurance coverage, and long-term capital improvements. It should be maintained as a permanent association record and remain accessible to authorized successor boards.
 
-### 6.3.1 Asset Classification
+### 10.3.1 Asset Classification
 
 Association assets should be organized into logical categories to support consistent identification, maintenance planning, financial reporting, and operational oversight.
 
@@ -155,7 +155,7 @@ Association assets should be organized into logical categories to support consis
 
 The inclusion of an asset in the register does not independently establish association ownership or maintenance responsibility. These responsibilities must be determined in accordance with Section 6.2 and the applicable governing documents.
 
-### 6.3.2 Asset Register Requirements
+### 10.3.2 Asset Register Requirements
 
 Each significant asset should receive a unique identifier and a permanent record containing sufficient information to support its maintenance, inspection, repair, and eventual replacement.
 
@@ -186,7 +186,7 @@ Each significant asset should receive a unique identifier and a permanent record
 
 Unknown information should be identified as unknown or estimated rather than presented as verified fact. Missing information should be collected through inspections, historical records, contractor documentation, and professional assessments where appropriate.
 
-### 6.3.3 Asset Identification and Mapping
+### 10.3.3 Asset Identification and Mapping
 
 Each significant asset should be assigned a consistent identification number that remains associated with the asset throughout its operational life.
 
@@ -213,7 +213,7 @@ Where appropriate, photographs and geographic coordinates may be associated with
 
 Accurate asset mapping helps contractors understand where services are authorized and reduces the likelihood of missed maintenance, duplicated services, unauthorized removals, or damage to adjacent property.
 
-### 6.3.4 Asset Condition Assessment
+### 10.3.4 Asset Condition Assessment
 
 The association should establish a standardized condition assessment system to evaluate assets consistently over time. Condition assessments should support maintenance prioritization, budget preparation, reserve planning, and capital replacement decisions.
 
@@ -232,7 +232,7 @@ Specialized assets or conditions involving structural integrity, electrical syst
 
 Condition ratings should inform maintenance decisions but should not independently determine whether property must be removed or replaced. Ownership, legal authority, safety, cost, and reasonable alternatives must also be considered.
 
-### 6.3.5 Asset Lifecycle Management
+### 10.3.5 Asset Lifecycle Management
 
 Every physical asset progresses through a lifecycle that begins with planning and acquisition and ends with replacement, removal, or retirement.
 
@@ -255,7 +255,7 @@ Asset records should be updated whenever significant maintenance, damage, modifi
 
 Retired assets should not be permanently deleted from the register. Their records should be retained to preserve historical expenditures, maintenance decisions, ownership information, and supporting documentation.
 
-### 6.3.6 Landscaping and Natural Asset Inventory
+### 10.3.6 Landscaping and Natural Asset Inventory
 
 Trees, shrubs, and established landscaping should be recognized as property assets rather than treated solely as recurring maintenance expenses.
 
@@ -280,7 +280,7 @@ The landscaping inventory should distinguish association-owned vegetation from h
 
 Contractors should receive clear maintenance instructions identifying applicable service boundaries, authorized activities, and restrictions. An asset's inclusion in the landscaping inventory does not authorize its removal, relocation, or permanent alteration.
 
-### 6.3.7 Integration with Financial Administration and Reserve Planning
+### 10.3.7 Integration with Financial Administration and Reserve Planning
 
 The Asset Register should support the financial administration practices established in Chapter 4 and the reserve planning requirements discussed in Chapter 5.
 
@@ -301,7 +301,7 @@ Replacement cost estimates should be reviewed periodically to account for inflat
 
 The operational Asset Register should also be distinguished from the association's accounting fixed-asset records. Not every property component maintained by the association is necessarily an accounting asset, and inclusion in the register does not establish its accounting treatment.
 
-### 6.3.8 Digital Asset Management and Institutional Knowledge
+### 10.3.8 Digital Asset Management and Institutional Knowledge
 
 The Asset Register should be maintained within a centralized, association-controlled digital system. The system may consist of a structured spreadsheet, database, property management application, geographic information system, or integrated asset management platform.
 
@@ -325,7 +325,7 @@ Artificial intelligence may assist with retrieving historical maintenance record
 
 The association must retain control of its asset information regardless of changes in board membership, contractors, software providers, or administrative personnel.
 
-### 6.3.9 Annual Asset Register Review
+### 10.3.9 Annual Asset Register Review
 
 The association should conduct an annual review of its Property Inventory and Asset Register as part of its maintenance planning, budgeting, and reserve oversight responsibilities.
 
@@ -364,7 +364,7 @@ The annual review should identify emerging maintenance risks before they become 
 **An association cannot effectively maintain what it has not identified, cannot accurately budget for what it has not evaluated, and cannot preserve institutional knowledge that it has not documented. The Property Inventory and Asset Register establishes the foundation for responsible, measurable, and sustainable property stewardship.**
 
 
-## 6.4 Preventive Maintenance Program
+## 10.4 Preventive Maintenance Program
 
 A preventive maintenance program establishes a proactive approach to preserving association property, extending asset service life, reducing unexpected expenditures, and maintaining safe and reliable community infrastructure. Rather than waiting for assets to deteriorate or fail, the association should implement a structured maintenance program based on scheduled inspections, documented conditions, manufacturer recommendations, historical maintenance records, and anticipated replacement requirements.
 
@@ -372,7 +372,7 @@ Preventive maintenance supports the financial administration practices establish
 
 The board should ensure that maintenance activities are planned, financially supported, assigned to qualified individuals or contractors, and verified upon completion. Deferred maintenance should be documented and evaluated for its potential financial, operational, and safety consequences.
 
-### 6.4.1 Maintenance Classifications
+### 10.4.1 Maintenance Classifications
 
 Association maintenance activities should be classified according to their purpose and operational requirements. These classifications help distinguish recurring operating expenses from unexpected repairs and long-term capital obligations.
 
@@ -389,7 +389,7 @@ Association maintenance activities should be classified according to their purpo
 
 Maintenance classifications should support budgeting, work order prioritization, contractor assignments, and appropriate accounting treatment.
 
-### 6.4.2 Annual Preventive Maintenance Plan
+### 10.4.2 Annual Preventive Maintenance Plan
 
 The association should prepare an annual preventive maintenance plan before finalizing its operating budget. The plan should identify anticipated maintenance activities, service requirements, responsible parties, estimated expenditures, and completion expectations.
 
@@ -412,7 +412,7 @@ Each scheduled maintenance activity should include the following information:
 
 The maintenance plan should remain a working operational document throughout the year rather than becoming a static annual schedule. Changes in property conditions, weather, vendor availability, or financial circumstances may require adjustments.
 
-### 6.4.3 Seasonal Maintenance Calendar
+### 10.4.3 Seasonal Maintenance Calendar
 
 Associations operating in Minnesota must account for substantial seasonal weather variations, including freezing temperatures, snow accumulation, spring thawing, heavy rainfall, and summer heat.
 
@@ -428,7 +428,7 @@ A seasonal maintenance calendar allows the association to anticipate recurring s
 
 Seasonal maintenance schedules should be adjusted according to actual weather conditions, contractual requirements, asset conditions, and applicable maintenance responsibilities.
 
-### 6.4.4 Maintenance Prioritization
+### 10.4.4 Maintenance Prioritization
 
 Not all maintenance activities require the same response time or level of financial commitment. The association should establish a standardized prioritization system based on safety, property damage, operational disruption, legal obligations, and the consequences of delayed action.
 
@@ -443,7 +443,7 @@ These response periods are recommended operational targets rather than statutory
 
 Maintenance priorities should be determined using objective criteria rather than personal relationships, homeowner influence, or the frequency of complaints.
 
-### 6.4.5 Property Inspections and Condition Monitoring
+### 10.4.5 Property Inspections and Condition Monitoring
 
 Regular property inspections provide the association with information necessary to identify deterioration, verify maintenance requirements, and anticipate future expenditures.
 
@@ -468,7 +468,7 @@ Board members, administrators, and qualified volunteers may perform general obse
 
 An inspection finding or contractor recommendation does not independently authorize additional expenditures, property alterations, or asset removal.
 
-### 6.4.6 Maintenance Execution and Verification
+### 10.4.6 Maintenance Execution and Verification
 
 Scheduled maintenance should follow a consistent operational workflow that establishes responsibility from initial planning through final verification.
 
@@ -487,7 +487,7 @@ Maintenance activities should not be considered complete solely because a contra
 
 Verification requirements should be proportionate to the cost, complexity, and risk associated with the work. Routine services may be verified through periodic inspections and service reports, while significant repairs or capital projects may require formal acceptance inspections.
 
-### 6.4.7 Deferred Maintenance Management
+### 10.4.7 Deferred Maintenance Management
 
 Deferred maintenance occurs when necessary maintenance is postponed beyond its recommended timeframe. Although temporary deferral may be appropriate under certain circumstances, repeated postponement can increase repair costs, shorten asset service life, create safety hazards, and contribute to unexpected financial obligations.
 
@@ -512,7 +512,7 @@ The association should not present a favorable financial performance solely by p
 
 **Deferred maintenance is not a permanent cost saving. It is an unresolved operational obligation that may become more expensive over time.**
 
-### 6.4.8 Maintenance Budgeting and Financial Integration
+### 10.4.8 Maintenance Budgeting and Financial Integration
 
 The preventive maintenance program should be directly integrated with the association's annual operating budget and long-term reserve planning.
 
@@ -536,7 +536,7 @@ New services should not be introduced into the preventive maintenance program me
 
 Actual maintenance expenditures should be reviewed against budgeted amounts throughout the year. Significant variances should be investigated and incorporated into future maintenance planning.
 
-### 6.4.9 Maintenance Performance Measurement
+### 10.4.9 Maintenance Performance Measurement
 
 The association should establish measurable performance indicators to evaluate the effectiveness of its preventive maintenance program.
 
@@ -557,7 +557,7 @@ Performance indicators should be reviewed periodically and interpreted collectiv
 
 The objective is to identify opportunities for improvement rather than establish arbitrary performance targets that encourage incomplete reporting or unnecessary maintenance activities.
 
-### 6.4.10 Digital Maintenance Management
+### 10.4.10 Digital Maintenance Management
 
 The association should maintain its preventive maintenance schedule and supporting records within a centralized, association-controlled digital system.
 
@@ -582,7 +582,7 @@ AI-generated findings should be treated as decision-support information rather t
 
 Maintenance information should remain accessible to authorized successor boards regardless of changes in contractors, software providers, or administrative personnel.
 
-### 6.4.11 Annual Preventive Maintenance Review
+### 10.4.11 Annual Preventive Maintenance Review
 
 The board should conduct an annual review of the preventive maintenance program before approving the next operating budget and updating long-term reserve projections.
 
@@ -626,7 +626,7 @@ The annual review should identify emerging property risks, improve maintenance r
 
 **A well-managed association does not wait for its property to fail before deciding how to maintain it. Preventive maintenance transforms property management from reactive spending into planned, measurable, and financially sustainable stewardship.**
 
-## 6.5 Vendor Selection and Procurement
+## 10.5 Vendor Selection and Procurement
 
 Vendor selection and procurement are essential components of responsible association management. Every purchasing decision represents a commitment of homeowner resources and should be supported by a legitimate operational need, established legal authority, available funding, and a documented approval process.
 
@@ -636,7 +636,7 @@ The purpose of a structured procurement process is to protect association funds,
 
 The board should establish a written procurement policy that defines purchasing authority, competitive bidding requirements, expenditure thresholds, documentation standards, and exceptions for emergency circumstances.
 
-### 6.5.1 Procurement Principles
+### 10.5.1 Procurement Principles
 
 All association purchasing and vendor selection activities should be guided by the following principles:
 
@@ -652,7 +652,7 @@ All association purchasing and vendor selection activities should be guided by t
 
 The objective of competitive procurement is not necessarily to obtain the lowest initial price, but to obtain the greatest overall value while protecting the association from unnecessary financial and operational risks.
 
-### 6.5.2 Establishing the Operational Need
+### 10.5.2 Establishing the Operational Need
 
 Before initiating a purchase or requesting vendor proposals, the association should establish why the expenditure is necessary and whether the proposed service falls within its authorized responsibilities.
 
@@ -673,7 +673,7 @@ The association should avoid allowing contractors to independently define new op
 
 A contractor's recommendation may identify a legitimate maintenance concern, but it does not independently establish the association's obligation or authority to purchase additional services.
 
-### 6.5.3 Procurement Methods
+### 10.5.3 Procurement Methods
 
 The association should select a procurement method appropriate to the expenditure's value, complexity, frequency, and associated risk.
 
@@ -690,7 +690,7 @@ The association should select a procurement method appropriate to the expenditur
 
 The procurement method should provide reasonable competition without imposing administrative requirements disproportionate to the value or risk of the purchase.
 
-### 6.5.4 Purchasing Thresholds and Approval Authority
+### 10.5.4 Purchasing Thresholds and Approval Authority
 
 The association should adopt purchasing thresholds that establish the level of documentation, competitive comparison, and approval required for different expenditures.
 
@@ -717,7 +717,7 @@ Purchases must not be intentionally divided into smaller transactions to circumv
 
 These thresholds are recommended operating controls, not statutory requirements. Each association should formally adopt appropriate thresholds consistent with its governing documents and applicable law.
 
-### 6.5.5 Developing the Scope of Work
+### 10.5.5 Developing the Scope of Work
 
 A clearly defined Scope of Work (SOW) is the foundation of effective competitive procurement. Vendors cannot provide meaningful or comparable proposals when service requirements are incomplete, inconsistent, or subject to individual interpretation.
 
@@ -746,7 +746,7 @@ Where appropriate, the association should provide property maps, photographs, as
 
 The Scope of Work should remain under association control. Vendors may recommend improvements or alternatives, but any material change should be evaluated and approved before becoming a contractual obligation.
 
-### 6.5.6 Request for Proposal Process
+### 10.5.6 Request for Proposal Process
 
 For significant recurring services, specialized work, and major capital expenditures, the association should utilize a structured Request for Proposal (RFP) process.
 
@@ -776,7 +776,7 @@ When fewer than three proposals are received, the association should document it
 
 Competitive bidding should not become a procedural obstacle that prevents necessary maintenance when reasonable procurement efforts have been completed.
 
-### 6.5.7 Comparing Vendor Proposals
+### 10.5.7 Comparing Vendor Proposals
 
 Vendor proposals should be evaluated on an equivalent basis. Differences in service frequency, materials, contractual exclusions, equipment, staffing, and additional charges can make apparently similar proposals financially and operationally different.
 
@@ -800,7 +800,7 @@ A proposal with a lower base price may ultimately be more expensive if essential
 
 Detailed vendor evaluation, weighted scoring, and conflict-of-interest controls are addressed in Section 6.6.
 
-### 6.5.8 Total Cost of Ownership
+### 10.5.8 Total Cost of Ownership
 
 Procurement decisions should consider the Total Cost of Ownership (TCO) rather than focusing exclusively on the initial purchase price.
 
@@ -826,7 +826,7 @@ Similarly, a lower-priced landscaping contract may become more expensive if rout
 
 The association should consider these financial implications over an appropriate planning period consistent with the expected life of the asset or service agreement.
 
-### 6.5.9 Prevention of Duplicate Services and Unnecessary Expenditures
+### 10.5.9 Prevention of Duplicate Services and Unnecessary Expenditures
 
 Before entering into a new vendor agreement, the association should review existing contracts to determine whether the proposed services are already being provided.
 
@@ -864,7 +864,7 @@ The Contract and Service Register should be reviewed before authorizing addition
 
 **The association should not pay twice for the same operational responsibility.**
 
-### 6.5.10 Budget Authorization and New Services
+### 10.5.10 Budget Authorization and New Services
 
 Procurement should support the association's approved financial plan rather than create additional obligations independently of the budgeting process.
 
@@ -888,7 +888,7 @@ The existence of available cash does not independently establish authorization t
 
 Procurement decisions should remain consistent with the financial administration and funding principles established in Chapters 4 and 5.
 
-### 6.5.11 Sole-Source and Emergency Procurement
+### 10.5.11 Sole-Source and Emergency Procurement
 
 Competitive procurement may not be reasonably practicable in every circumstance. The association should establish narrowly defined exceptions for legitimate sole-source and emergency requirements.
 
@@ -924,7 +924,7 @@ The association should document:
 
 Emergency authority should not be used to bypass normal procurement requirements for foreseeable maintenance activities, discretionary improvements, or recurring services.
 
-### 6.5.12 Procurement Records and Decision Documentation
+### 10.5.12 Procurement Records and Decision Documentation
 
 Every significant procurement activity should generate a permanent association record sufficient to explain what was purchased, why it was necessary, how the vendor was selected, and who authorized the financial commitment.
 
@@ -954,7 +954,7 @@ Procurement records should remain under association control and be available to 
 
 Homeowner access should be administered in accordance with applicable records inspection requirements, confidentiality obligations, and the association's lawful records policies.
 
-### 6.5.13 Digital Procurement Management
+### 10.5.13 Digital Procurement Management
 
 The association should maintain procurement activities within a centralized, association-controlled digital system that supports documented purchasing decisions and financial oversight.
 
@@ -982,7 +982,7 @@ AI-generated findings should be independently verified against original proposal
 
 Artificial intelligence should not independently select vendors, authorize purchases, approve contracts, or commit association funds.
 
-### 6.5.14 Procurement Implementation Checklist
+### 10.5.14 Procurement Implementation Checklist
 
 Before authorizing a significant purchase or entering into a vendor agreement, the association should complete the following procurement review:
 
@@ -1032,7 +1032,7 @@ A structured procurement process protects homeowners from unnecessary expenditur
 
 **Responsible procurement is not simply the act of purchasing goods and services. It is the disciplined process of establishing necessity, encouraging competition, verifying authority, controlling costs, and demonstrating that every financial commitment serves the collective interests of the association's homeowners.**
 
-## 6.6 Vendor Evaluation and Conflict-of-Interest Controls
+## 10.6 Vendor Evaluation and Conflict-of-Interest Controls
 
 Vendor evaluation is a fundamental component of responsible association governance. The selection of contractors should reflect the collective interests of homeowners and be based on documented qualifications, competitive pricing, service reliability, contractual protections, and demonstrated operational capabilities.
 
@@ -1042,7 +1042,7 @@ A structured evaluation process establishes consistency, reduces subjective deci
 
 The objective is not necessarily to select the least expensive contractor, but to identify the qualified provider offering the greatest overall value while protecting the association's financial, operational, and legal interests.
 
-### 6.6.1 Vendor Qualification Requirements
+### 10.6.1 Vendor Qualification Requirements
 
 Before evaluating the financial merits of a proposal, the association should determine whether the prospective vendor possesses the qualifications necessary to perform the requested services.
 
@@ -1069,7 +1069,7 @@ Mandatory qualifications should be distinguished from preferred qualifications. 
 
 Qualification records should be retained within the association's centralized vendor records.
 
-### 6.6.2 Establishing Vendor Evaluation Criteria
+### 10.6.2 Establishing Vendor Evaluation Criteria
 
 Evaluation criteria should be established before proposals are received or reviewed. Predetermined criteria reduce the opportunity to manipulate the evaluation process to favor a particular contractor.
 
@@ -1092,7 +1092,7 @@ Evaluation criteria may vary depending on the service being purchased. For examp
 
 Any changes to evaluation criteria after proposals have been received should be documented, justified, and applied consistently to all participating vendors. Material changes may warrant requesting revised proposals.
 
-### 6.6.3 Weighted Vendor Evaluation Scorecard
+### 10.6.3 Weighted Vendor Evaluation Scorecard
 
 A weighted vendor evaluation scorecard provides a consistent method for comparing proposals across multiple financial and operational criteria.
 
@@ -1114,7 +1114,7 @@ The association may adjust these weights according to the complexity, cost, and 
 
 All evaluation weights should total 100 percent and should be established before scoring begins.
 
-### 6.6.4 Standardized Vendor Rating System
+### 10.6.4 Standardized Vendor Rating System
 
 Each vendor should be evaluated using a consistent numerical rating scale supported by documented evidence.
 
@@ -1138,7 +1138,7 @@ For a criterion weighted at 25 percent, a vendor receiving a rating of 4 out of 
 
 The individual weighted scores are added to determine the vendor's total evaluation score out of 100 possible points.
 
-### 6.6.5 Illustrative Vendor Evaluation
+### 10.6.5 Illustrative Vendor Evaluation
 
 The following example demonstrates how three qualified vendors may be compared using a weighted evaluation model.
 
@@ -1169,7 +1169,7 @@ The example demonstrates why the lowest-priced proposal may not necessarily repr
 
 However, numerical scores should inform rather than replace informed board judgment. The board should document any material considerations supporting a decision to select a vendor that did not receive the highest evaluation score.
 
-### 6.6.6 Independent Evaluation and Selection Committees
+### 10.6.6 Independent Evaluation and Selection Committees
 
 For significant recurring contracts, specialized services, or major capital expenditures, the association may establish a temporary Vendor Evaluation Committee to review proposals and provide recommendations to the board.
 
@@ -1193,7 +1193,7 @@ Evaluation committees should remain advisory unless specific authority has been 
 
 Committee participants should comply with the same confidentiality, ethical conduct, and conflict-of-interest standards applicable to association officials.
 
-### 6.6.7 Understanding Conflicts of Interest
+### 10.6.7 Understanding Conflicts of Interest
 
 A conflict of interest arises when an individual's personal, financial, professional, or other relationships may interfere with the individual's ability to exercise independent judgment on behalf of the association.
 
@@ -1209,7 +1209,7 @@ The existence of a relationship does not automatically establish misconduct or p
 
 The association should establish written conflict-of-interest procedures applicable to directors, officers, committee members, administrators, and other individuals participating in vendor selection or contract administration.
 
-### 6.6.8 Common Vendor-Related Conflicts of Interest
+### 10.6.8 Common Vendor-Related Conflicts of Interest
 
 Vendor-related conflicts may arise from direct or indirect relationships involving individuals participating in association decisions.
 
@@ -1232,7 +1232,7 @@ Conflict-of-interest controls should address both favoritism toward a preferred 
 
 Association procurement should not be used to reward personal relationships, settle personal disagreements, or generate private financial benefits.
 
-### 6.6.9 Conflict-of-Interest Disclosure Requirements
+### 10.6.9 Conflict-of-Interest Disclosure Requirements
 
 Individuals participating in vendor evaluations should disclose material relationships before reviewing proposals, participating in deliberations, or influencing purchasing decisions.
 
@@ -1266,7 +1266,7 @@ Annual conflict-of-interest declarations should supplement transaction-specific 
 
 Individuals should update their disclosures when circumstances change or new relationships become relevant to association business.
 
-### 6.6.10 Recusal, Abstention, and Independent Decision-Making
+### 10.6.10 Recusal, Abstention, and Independent Decision-Making
 
 When a material conflict of interest exists, the association should implement safeguards sufficient to protect the independence of the decision-making process.
 
@@ -1293,7 +1293,7 @@ Quorum requirements, voting eligibility, transaction approval procedures, and th
 
 **Abstaining from the final vote does not necessarily eliminate a conflict if the individual has already improperly influenced the selection process.**
 
-### 6.6.11 Related-Party Transactions
+### 10.6.11 Related-Party Transactions
 
 A related-party transaction occurs when the association conducts business with an individual or organization having a material relationship with a director, officer, administrator, committee member, or other relevant decision-maker.
 
@@ -1317,7 +1317,7 @@ A personal relationship should neither guarantee a vendor's selection nor automa
 
 The association should be able to demonstrate that the transaction was evaluated independently and approved in the association's interests.
 
-### 6.6.12 Gifts, Gratuities, Rebates, and Purchasing Incentives
+### 10.6.12 Gifts, Gratuities, Rebates, and Purchasing Incentives
 
 Individuals acting on behalf of the association should not personally benefit from procurement decisions at the expense of the association or its homeowners.
 
@@ -1345,7 +1345,7 @@ The association should distinguish legitimate reimbursements from purchasing arr
 
 **Association purchasing activity should benefit the association, not the individual authorizing or processing the expenditure.**
 
-### 6.6.13 Vendor Independence and Fair Competition
+### 10.6.13 Vendor Independence and Fair Competition
 
 All qualified prospective vendors should receive a reasonable opportunity to compete under consistent procurement requirements.
 
@@ -1371,7 +1371,7 @@ An established vendor relationship may provide legitimate advantages through ins
 
 Conversely, replacing an existing contractor should be supported by legitimate financial, operational, contractual, or performance considerations.
 
-### 6.6.14 Vendor Selection Decision Documentation
+### 10.6.14 Vendor Selection Decision Documentation
 
 The final vendor selection decision should be supported by sufficient documentation to allow an independent reviewer or successor board to understand the basis for the decision.
 
@@ -1400,7 +1400,7 @@ If the selected contractor did not receive the highest evaluation score or submi
 
 Selection documentation should remain factual, professional, and supported by available evidence.
 
-### 6.6.15 Reporting and Addressing Procurement Concerns
+### 10.6.15 Reporting and Addressing Procurement Concerns
 
 The association should establish a reasonable process through which homeowners, directors, committee members, administrators, and vendors can report suspected procurement irregularities or undisclosed conflicts of interest.
 
@@ -1424,7 +1424,7 @@ Where appropriate, the board should assign the review to disinterested individua
 
 Good-faith reporting of legitimate governance concerns should not result in retaliation, discriminatory treatment, or improper restrictions on homeowner rights.
 
-### 6.6.16 Digital Evaluation and Conflict-of-Interest Management
+### 10.6.16 Digital Evaluation and Conflict-of-Interest Management
 
 The association should maintain vendor evaluation records and conflict-of-interest disclosures within a centralized, association-controlled digital system.
 
@@ -1452,7 +1452,7 @@ Artificial intelligence should not independently disqualify vendors, determine w
 
 Final responsibility for procurement decisions remains with authorized association decision-makers.
 
-### 6.6.17 Minnesota Legal and Governance Considerations
+### 10.6.17 Minnesota Legal and Governance Considerations
 
 Minnesota homeowners associations should evaluate vendor selection and conflict-of-interest procedures in accordance with their governing documents, applicable statutes, corporate structure, and relevant legal obligations.
 
@@ -1472,7 +1472,7 @@ Associations should review current statutory requirements before adopting procur
 
 Recommended operating controls described in this section may exceed minimum statutory requirements and should not be interpreted as a statement that every recommended practice is independently mandated by Minnesota law.
 
-### 6.6.18 Vendor Evaluation and Conflict-of-Interest Checklist
+### 10.6.18 Vendor Evaluation and Conflict-of-Interest Checklist
 
 Before approving a significant vendor agreement, the association should complete the following evaluation and ethics review:
 
@@ -1530,7 +1530,7 @@ A transparent vendor evaluation process protects the association from inappropri
 
 **Association contracts belong to the homeowners collectively. No director, officer, administrator, committee member, or contractor should treat access to association business as a personal privilege, source of private financial benefit, or instrument of personal influence. Vendor selection must remain grounded in merit, independence, transparency, and responsible stewardship.**
 
-## 6.7 Contract Administration
+## 10.7 Contract Administration
 
 Contract administration is the structured process of developing, approving, executing, monitoring, and closing agreements between the association and its service providers. An effective contract establishes the rights, responsibilities, financial obligations, performance expectations, and remedies applicable to both parties.
 
@@ -1540,7 +1540,7 @@ The board remains responsible for overseeing contractual commitments even when a
 
 All recurring service agreements, significant purchases, and major maintenance projects should be supported by written contracts proportionate to their financial value, operational complexity, and associated risks.
 
-### 6.7.1 Contract Lifecycle Management
+### 10.7.1 Contract Lifecycle Management
 
 Every association contract progresses through a lifecycle beginning with the identification of an operational requirement and concluding with contract expiration, renewal, termination, or satisfactory completion.
 
@@ -1561,7 +1561,7 @@ Every association contract progresses through a lifecycle beginning with the ide
 
 Each stage should produce sufficient documentation to demonstrate that the association acted within its authority and fulfilled its contractual responsibilities.
 
-### 6.7.2 Essential Contract Requirements
+### 10.7.2 Essential Contract Requirements
 
 Association contracts should clearly identify the parties, define the services being purchased, establish financial obligations, and provide reasonable protections against operational and financial risks.
 
@@ -1597,7 +1597,7 @@ Association contracts should clearly identify the parties, define the services b
 
 Contract provisions should be reviewed in proportion to the value and risk of the agreement. Complex, long-term, or high-risk contracts may warrant review by qualified legal counsel and insurance professionals before execution.
 
-### 6.7.3 Contract Authority and Approval
+### 10.7.3 Contract Authority and Approval
 
 Before executing a contract, the association must establish that the proposed commitment falls within its legal authority, approved financial plan, and established purchasing procedures.
 
@@ -1626,7 +1626,7 @@ Individual directors, committee members, volunteers, and administrative personne
 
 Contract approval and contract execution should be distinguished from payment authorization. Signing an agreement does not independently establish that subsequent invoices are accurate or that contracted services have been satisfactorily performed.
 
-### 6.7.4 Contract Register
+### 10.7.4 Contract Register
 
 The association should maintain a centralized Contract Register identifying all active, pending, expired, and terminated contractual agreements.
 
@@ -1661,7 +1661,7 @@ The Contract Register should be reviewed regularly to identify approaching deadl
 
 Executed contracts should remain part of the association's historical records after expiration or termination.
 
-### 6.7.5 Designation of a Contract Administrator
+### 10.7.5 Designation of a Contract Administrator
 
 Each significant or recurring contract should have a designated administrator responsible for coordinating the agreement's operational requirements.
 
@@ -1686,7 +1686,7 @@ Designation as a contract administrator does not automatically confer authority 
 
 The association should communicate designated points of contact to contractors to prevent conflicting instructions from multiple directors, homeowners, or administrative personnel.
 
-### 6.7.6 Scope of Work and Service Boundaries
+### 10.7.6 Scope of Work and Service Boundaries
 
 A clearly defined Scope of Work establishes the services the contractor is authorized and obligated to perform.
 
@@ -1711,7 +1711,7 @@ A general maintenance agreement should not be interpreted as unrestricted author
 
 **The Scope of Work establishes both what a contractor is expected to perform and the boundaries beyond which the contractor is not authorized to act.**
 
-### 6.7.7 Service Level Agreements and Performance Standards
+### 10.7.7 Service Level Agreements and Performance Standards
 
 A Service Level Agreement (SLA) establishes measurable expectations for contractor performance. Service levels should be appropriate to the nature of the work and sufficiently specific to support independent verification.
 
@@ -1734,7 +1734,7 @@ Performance standards should also address legitimate exceptions involving weathe
 
 The association should avoid contractual language that relies exclusively on subjective terms such as satisfactory condition, reasonable service, or as needed without defining how those expectations will be evaluated.
 
-### 6.7.8 Contract Pricing and Financial Commitments
+### 10.7.8 Contract Pricing and Financial Commitments
 
 Contract pricing should be transparent, predictable, and sufficiently detailed to support invoice verification and financial planning.
 
@@ -1771,7 +1771,7 @@ Price increases should be governed by clearly defined contractual terms rather t
 
 The association should incorporate recurring contractual commitments into its annual operating budget and rolling cash forecast. Multiyear obligations should be evaluated according to their anticipated effect on future assessments, reserve contributions, and financial flexibility.
 
-### 6.7.9 Change Orders and Additional Work Authorization
+### 10.7.9 Change Orders and Additional Work Authorization
 
 A change order is a documented modification to an existing contract affecting its Scope of Work, pricing, schedule, materials, service boundaries, or other contractual obligations.
 
@@ -1816,7 +1816,7 @@ Significant modifications should not be used to circumvent competitive bidding r
 
 **A contractor's recommendation is not a purchase authorization, and a contractor's invoice is not a substitute for an approved change order.**
 
-### 6.7.10 Insurance, Licensing, and Risk Verification
+### 10.7.10 Insurance, Licensing, and Risk Verification
 
 The association should verify that contractors maintain appropriate qualifications, licensing, and insurance throughout the duration of their agreements.
 
@@ -1843,7 +1843,7 @@ The association should establish procedures for addressing expired coverage, sus
 
 Contractual indemnification, liability limitations, insurance requirements, and risk allocation provisions should receive appropriate professional review when the agreement presents significant exposure.
 
-### 6.7.11 Subcontractor Management
+### 10.7.11 Subcontractor Management
 
 Contractors may use subcontractors to perform specialized services or supplement operational capacity. However, subcontracting should not eliminate the primary contractor's responsibility for contractual performance.
 
@@ -1862,7 +1862,7 @@ Unless otherwise authorized, subcontractors should not independently negotiate a
 
 The primary contractor should remain responsible for coordinating and overseeing subcontracted activities in accordance with the agreement.
 
-### 6.7.12 Service Verification and Contract Compliance
+### 10.7.12 Service Verification and Contract Compliance
 
 Contract administration should include a structured process for determining whether purchased services have actually been delivered.
 
@@ -1891,7 +1891,7 @@ The association should preserve verification records sufficient to support invoi
 
 Detailed vendor performance measurement and invoice verification procedures are addressed in Sections 6.12 and 6.13.
 
-### 6.7.13 Invoice Review and Timely Payment
+### 10.7.13 Invoice Review and Timely Payment
 
 Responsible contract administration requires the association to fulfill its own financial obligations as consistently as it expects contractors to fulfill their service obligations.
 
@@ -1928,7 +1928,7 @@ When an invoice is disputed, the association should communicate the specific con
 
 **Accountability is reciprocal. The association should expect contractors to perform according to their agreements, and contractors should expect the association to fulfill its authorized payment obligations.**
 
-### 6.7.14 Contract Deficiencies and Corrective Action
+### 10.7.14 Contract Deficiencies and Corrective Action
 
 When contracted services fail to satisfy established requirements, the association should address deficiencies through a consistent, documented corrective-action process.
 
@@ -1962,7 +1962,7 @@ Repeated deficiencies, failure to complete corrective actions, or material contr
 
 The association should not impose financial penalties, withhold payments, or declare contractual default without an appropriate contractual or legal basis.
 
-### 6.7.15 Property Damage and Incident Reporting
+### 10.7.15 Property Damage and Incident Reporting
 
 Association contracts should establish clear responsibilities for preventing, reporting, investigating, and addressing property damage resulting from contracted activities.
 
@@ -1993,7 +1993,7 @@ Where appropriate, the association should coordinate with affected homeowners, c
 
 Contract termination or replacement should not eliminate the association's responsibility to preserve documentation concerning unresolved property damage, insurance claims, or contractual disputes.
 
-### 6.7.16 Contract Renewal and Expiration Management
+### 10.7.16 Contract Renewal and Expiration Management
 
 Contract renewal should be treated as an informed procurement decision rather than an automatic administrative activity.
 
@@ -2016,7 +2016,7 @@ Automatic renewal provisions should receive particular attention because missed 
 
 The association should avoid automatic renewal arrangements that unnecessarily restrict its ability to evaluate competitive alternatives or adjust services in response to changing operational and financial conditions.
 
-### 6.7.17 Contract Termination Provisions
+### 10.7.17 Contract Termination Provisions
 
 Every significant service agreement should clearly establish the circumstances under which either party may terminate the contractual relationship.
 
@@ -2042,7 +2042,7 @@ Contract termination should not be based solely on personal disagreements or uns
 
 Detailed vendor termination and transition procedures are addressed in Section 6.16.
 
-### 6.7.18 Association Records, Data, and Property Ownership
+### 10.7.18 Association Records, Data, and Property Ownership
 
 Contracts involving administrative services, technology, financial systems, access controls, maintenance records, or homeowner information should explicitly establish ownership and control of association records and property.
 
@@ -2073,7 +2073,7 @@ Record delivery procedures should account for applicable privacy requirements, c
 
 The conclusion of a contractual relationship should not result in the unnecessary loss of association records, operational knowledge, or authorized access to association-owned property.
 
-### 6.7.19 Contract Dispute Resolution
+### 10.7.19 Contract Dispute Resolution
 
 Disagreements may arise concerning service quality, contractual interpretation, additional charges, property damage, payment obligations, or termination requirements.
 
@@ -2098,7 +2098,7 @@ The association should consider the financial and operational consequences of pu
 
 Dispute resolution should protect the interests of the association without unnecessarily escalating ordinary operational disagreements.
 
-### 6.7.20 Contract Reporting and Board Oversight
+### 10.7.20 Contract Reporting and Board Oversight
 
 The board should receive periodic reporting concerning contractual commitments, vendor performance, financial exposure, and emerging operational risks.
 
@@ -2127,7 +2127,7 @@ The board should evaluate contract administration as part of its regular financi
 
 Material contractual decisions should be documented in appropriate association records and made available to homeowners in accordance with applicable records access requirements.
 
-### 6.7.21 Digital Contract Management
+### 10.7.21 Digital Contract Management
 
 The association should maintain its contractual agreements and supporting documentation within a centralized, association-controlled digital system.
 
@@ -2172,7 +2172,7 @@ AI-generated findings should be verified against executed agreements, applicable
 
 Artificial intelligence should not independently interpret binding legal obligations, execute contracts, authorize expenditures, waive contractual rights, or terminate vendor relationships.
 
-### 6.7.22 Annual Contract Administration Review
+### 10.7.22 Annual Contract Administration Review
 
 The association should conduct an annual review of its contractual commitments before approving the subsequent operating budget.
 
@@ -2228,7 +2228,7 @@ A successful contractual relationship depends upon clearly defined responsibilit
 
 **A signed contract is not the conclusion of the procurement process. It is the beginning of an ongoing operational responsibility. The association must actively administer its agreements to ensure that every contractual commitment produces the authorized services, measurable results, and financial value promised to its homeowners.**
 
-## 6.8 Landscaping and Grounds Maintenance
+## 10.8 Landscaping and Grounds Maintenance
 
 Landscaping and grounds maintenance represent some of the most visible and financially significant operational responsibilities of a homeowners association. Well-maintained grounds contribute to property values, neighborhood appearance, environmental sustainability, homeowner satisfaction, and the long-term preservation of community assets.
 
@@ -2238,7 +2238,7 @@ Landscaping contractors should operate within clearly defined contractual bounda
 
 The landscaping program should integrate the property responsibilities established in Section 6.2, the Asset Register established in Section 6.3, the preventive maintenance program established in Section 6.4, and the procurement and contract administration controls established in Sections 6.5 through 6.7.
 
-### 6.8.1 Landscaping Management Principles
+### 10.8.1 Landscaping Management Principles
 
 The association should establish landscaping policies based on the following principles:
 
@@ -2254,7 +2254,7 @@ The association should establish landscaping policies based on the following pri
 
 The association should distinguish between maintaining the community's existing landscaping and redesigning the community's landscaping. These activities involve different operational, financial, and potentially legal considerations.
 
-### 6.8.2 Landscaping Scope of Work
+### 10.8.2 Landscaping Scope of Work
 
 Landscaping contracts should clearly define the services included within the contractual price, the areas authorized for maintenance, the applicable performance standards, and the activities requiring additional approval.
 
@@ -2281,7 +2281,7 @@ The association should identify excluded services with the same level of clarity
 
 Services not included within the approved Scope of Work should require separate authorization in accordance with the association's procurement and change-order procedures.
 
-### 6.8.3 Landscaping Service Boundaries
+### 10.8.3 Landscaping Service Boundaries
 
 The association should maintain landscaping maps identifying the areas for which each contractor is responsible.
 
@@ -2306,7 +2306,7 @@ Contractors should receive updated service maps whenever maintenance boundaries 
 
 Operational maps should not be interpreted as legal surveys or independent evidence of property ownership. Recorded documents and verified property boundaries remain the governing references.
 
-### 6.8.4 Lawn and Turf Maintenance
+### 10.8.4 Lawn and Turf Maintenance
 
 Lawn maintenance standards should balance neighborhood appearance, turf health, environmental conditions, and responsible use of association resources.
 
@@ -2329,7 +2329,7 @@ The association should avoid contractual arrangements that encourage unnecessary
 
 Where seasonal conditions reduce maintenance requirements, the association and contractor should follow the applicable contractual provisions concerning service frequency and pricing adjustments.
 
-### 6.8.5 Tree and Shrub Maintenance
+### 10.8.5 Tree and Shrub Maintenance
 
 Trees and shrubs are long-term property assets that may contribute to privacy, property values, energy efficiency, erosion control, stormwater management, wildlife habitat, and community character.
 
@@ -2356,7 +2356,7 @@ The association should consider plant species, seasonal timing, natural growth p
 
 Contractors should not indiscriminately trim established vegetation solely to achieve visual uniformity where doing so may damage plants, reduce their useful lives, or conflict with approved landscaping arrangements.
 
-### 6.8.6 Homeowner Landscaping Protection
+### 10.8.6 Homeowner Landscaping Protection
 
 Individual homeowners may possess ownership rights over landscaping located on their property, including trees, shrubs, gardens, memorial plantings, and previously approved architectural improvements.
 
@@ -2383,7 +2383,7 @@ Where the association lacks sufficient authority to remove or materially alter h
 
 **The obligation to maintain homeowner landscaping is not an unrestricted right to destroy, replace, or redesign it.**
 
-### 6.8.7 Architectural Approvals and Existing Landscaping
+### 10.8.7 Architectural Approvals and Existing Landscaping
 
 Previously approved landscaping and architectural improvements should be incorporated into the association's property records and considered when developing contractor maintenance instructions.
 
@@ -2408,7 +2408,7 @@ If an approved improvement creates a documented safety concern, violates an appl
 
 The legal effect of an existing approval should be evaluated according to its terms, governing documents, and applicable law.
 
-### 6.8.8 Landscaping Preservation and Protection Markers
+### 10.8.8 Landscaping Preservation and Protection Markers
 
 The association may establish a standardized system for identifying trees, shrubs, gardens, and other property improvements requiring special maintenance instructions.
 
@@ -2432,7 +2432,7 @@ Contractors encountering an unfamiliar marker or conflicting maintenance instruc
 
 A preservation marker is an operational communication tool. It does not independently establish ownership, modify governing documents, or override lawful emergency authority.
 
-### 6.8.9 Tree, Shrub, and Planting Removal Authorization
+### 10.8.9 Tree, Shrub, and Planting Removal Authorization
 
 Permanent removal of established landscaping should be treated as a separate property management decision rather than an incidental maintenance activity.
 
@@ -2466,7 +2466,7 @@ Large-scale removal programs affecting multiple properties should receive additi
 
 The association should consider the cumulative effect of vegetation removal rather than evaluating every plant solely as an isolated maintenance expense.
 
-### 6.8.10 Memorial and Historically Significant Landscaping
+### 10.8.10 Memorial and Historically Significant Landscaping
 
 Established landscaping may possess significance beyond its replacement cost or ordinary maintenance requirements.
 
@@ -2488,7 +2488,7 @@ Before removing memorial or historically significant landscaping, the associatio
 
 Landscaping decisions should recognize that replacing a mature or meaningful tree with a new planting may not restore its original environmental, functional, or personal value.
 
-### 6.8.11 Emergency Landscaping and Hazard Mitigation
+### 10.8.11 Emergency Landscaping and Hazard Mitigation
 
 Immediate landscaping hazards may require expedited action to protect residents, buildings, vehicles, infrastructure, or other property.
 
@@ -2522,7 +2522,7 @@ The existence of an unhealthy, aging, inconvenient, or aesthetically undesirable
 
 Emergency authority should not be used to bypass normal maintenance authorization, homeowner notification, or competitive procurement requirements for foreseeable landscaping work.
 
-### 6.8.12 Environmental Stewardship and Chemical Management
+### 10.8.12 Environmental Stewardship and Chemical Management
 
 Landscaping practices should support the long-term environmental health of the community while maintaining safe, functional, and attractive grounds.
 
@@ -2562,7 +2562,7 @@ Contractors should not apply chemicals solely because they are included in a sta
 
 Any permitted application must comply with applicable law and product labeling requirements.
 
-### 6.8.13 Irrigation and Water Conservation
+### 10.8.13 Irrigation and Water Conservation
 
 Irrigation management should balance landscaping health, water conservation, infrastructure reliability, and operating expenditures.
 
@@ -2587,7 +2587,7 @@ Technology investments should be evaluated according to their operational benefi
 
 Contractors should not independently authorize significant irrigation repairs, equipment replacements, or system expansions outside established contractual and purchasing authority.
 
-### 6.8.14 Landscaping Equipment and Property Damage Prevention
+### 10.8.14 Landscaping Equipment and Property Damage Prevention
 
 Landscaping equipment can cause substantial damage when operated without appropriate precautions near buildings, established vegetation, vehicles, irrigation infrastructure, and homeowner improvements.
 
@@ -2617,7 +2617,7 @@ The association should preserve evidence, notify affected homeowners as appropri
 
 Damage should not be concealed, informally repaired without appropriate authorization, or omitted from maintenance records.
 
-### 6.8.15 Landscaping Financial Management
+### 10.8.15 Landscaping Financial Management
 
 Landscaping expenditures should be evaluated within the association's overall financial administration framework rather than treated as isolated seasonal purchasing decisions.
 
@@ -2647,7 +2647,7 @@ Landscaping cost increases should be evaluated against actual service requiremen
 
 New discretionary landscaping services should receive particular scrutiny when homeowner assessments are increasing or the association is experiencing unfavorable operating budget variances.
 
-### 6.8.16 Homeowner Communication and Maintenance Coordination
+### 10.8.16 Homeowner Communication and Maintenance Coordination
 
 Landscaping activities frequently occur near individually owned property and may directly affect homeowner access, privacy, gardens, outdoor improvements, and daily activities.
 
@@ -2675,7 +2675,7 @@ Contractors should direct questions concerning property ownership, disputed main
 
 Homeowner concerns should be evaluated objectively and should not result in inconsistent service delivery or retaliatory treatment.
 
-### 6.8.17 Landscaping Vendor Performance Measurement
+### 10.8.17 Landscaping Vendor Performance Measurement
 
 Landscaping performance should be evaluated according to documented contractual requirements rather than subjective preferences or the volume of complaints received.
 
@@ -2703,7 +2703,7 @@ The association should not penalize a contractor for declining to perform servic
 
 Conversely, contractors should not receive favorable performance evaluations merely because they perform additional unauthorized activities.
 
-### 6.8.18 Landscaping Records and Institutional Knowledge
+### 10.8.18 Landscaping Records and Institutional Knowledge
 
 Landscaping information should be maintained within a centralized, association-controlled digital archive connected to the Property Inventory and Asset Register.
 
@@ -2734,7 +2734,7 @@ Artificial intelligence may assist with retrieving architectural approvals, iden
 
 AI-generated findings should be verified against original records. Artificial intelligence should not independently authorize vegetation removal, determine property ownership, override architectural approvals, or direct contractors to perform additional work.
 
-### 6.8.19 Annual Landscaping and Grounds Review
+### 10.8.19 Annual Landscaping and Grounds Review
 
 The association should conduct an annual review of landscaping and grounds maintenance before approving the next operating budget and renewing significant landscaping contracts.
 
@@ -2788,7 +2788,7 @@ The association should conduct an annual review of landscaping and grounds maint
 
 ☐ Incorporate approved maintenance requirements into the annual budget
 
-### 6.8.20 Landscaping Management Summary
+### 10.8.20 Landscaping Management Summary
 
 Effective landscaping management requires more than mowing lawns, trimming shrubs, and maintaining neighborhood appearance. It requires a coordinated system of property stewardship, defined maintenance responsibilities, environmental awareness, financial discipline, contractor accountability, and respect for homeowner property rights.
 
@@ -2800,7 +2800,7 @@ The objective is to maintain a healthy, attractive, financially sustainable comm
 
 **Landscaping is a responsibility of stewardship, not an unrestricted exercise of control. The association should preserve what has been entrusted to it, maintain what it is obligated to maintain, and obtain proper authorization before permanently altering what belongs to others.**
 
-## 6.9 Snow and Ice Management
+## 10.9 Snow and Ice Management
 
 Snow and ice management is an essential operational responsibility for homeowners associations operating in Minnesota and other cold-weather climates. Effective winter maintenance protects residents, preserves accessibility, reduces property damage, supports emergency vehicle access, and minimizes exposure to preventable safety hazards and liability claims.
 
@@ -2810,7 +2810,7 @@ The association should establish a comprehensive winter maintenance program that
 
 The objective is to provide safe and reasonably accessible community infrastructure while maintaining predictable expenditures, protecting association assets, and ensuring that contractors perform within their authorized contractual responsibilities.
 
-### 6.9.1 Snow and Ice Management Principles
+### 10.9.1 Snow and Ice Management Principles
 
 The association's winter maintenance program should be guided by the following principles:
 
@@ -2826,7 +2826,7 @@ The association's winter maintenance program should be guided by the following p
 
 Snow and ice management should be treated as a planned seasonal operation rather than a series of independently authorized emergency expenditures.
 
-### 6.9.2 Snow and Ice Management Scope of Work
+### 10.9.2 Snow and Ice Management Scope of Work
 
 Snow removal contracts should clearly identify the services included within the contractual price, authorized service locations, accumulation thresholds, response expectations, and supplemental services requiring additional approval.
 
@@ -2852,7 +2852,7 @@ Contracts should distinguish between services included in the base agreement and
 
 Ambiguous contractual language may result in inconsistent service delivery, unexpected supplemental charges, or disagreements concerning contractor responsibilities.
 
-### 6.9.3 Winter Maintenance Property Maps
+### 10.9.3 Winter Maintenance Property Maps
 
 The association should maintain a Winter Maintenance Map identifying authorized snow removal areas, service priorities, infrastructure, and snow-placement restrictions.
 
@@ -2880,7 +2880,7 @@ Where appropriate, physical markers should be installed before snowfall obscures
 
 Operational maintenance maps should not substitute for recorded property boundaries, easements, or governing documents.
 
-### 6.9.4 Snow Accumulation and Service Triggers
+### 10.9.4 Snow Accumulation and Service Triggers
 
 A service trigger establishes the conditions under which the contractor is required to initiate snow removal or ice management activities.
 
@@ -2917,7 +2917,7 @@ Weather measurements may be obtained from:
 
 The contract should establish which measurement source governs when reported accumulation differs among available sources.
 
-### 6.9.5 Service Response and Completion Standards
+### 10.9.5 Service Response and Completion Standards
 
 Winter maintenance agreements should distinguish between service initiation, intermediate clearing, final completion, and follow-up treatment.
 
@@ -2940,7 +2940,7 @@ Service standards should not imply that the contractor guarantees continuously s
 
 However, contractual exceptions should not eliminate the contractor's responsibility to communicate delays, monitor conditions where required, and complete authorized services when reasonably possible.
 
-### 6.9.6 Winter Maintenance Prioritization
+### 10.9.6 Winter Maintenance Prioritization
 
 During significant weather events, contractors may be required to perform services in stages. The association should establish a maintenance priority structure that addresses critical access and safety requirements before lower-priority activities.
 
@@ -2959,7 +2959,7 @@ Contractors should not independently redefine maintenance priorities based solel
 
 Homeowners should receive information concerning established winter maintenance priorities so that service expectations remain reasonable and consistent.
 
-### 6.9.7 Snow Placement and Storage Management
+### 10.9.7 Snow Placement and Storage Management
 
 Snow accumulation creates operational challenges beyond the initial removal of snow from roads, sidewalks, and driveways.
 
@@ -2988,7 +2988,7 @@ Contractors should not independently establish new snow-storage locations withou
 
 Where designated storage areas become insufficient, the association should evaluate reasonable alternatives, including snow relocation, additional approved storage areas, or contracted hauling.
 
-### 6.9.8 Snow Relocation and Hauling
+### 10.9.8 Snow Relocation and Hauling
 
 Snow relocation and off-site hauling may become necessary during periods of substantial accumulation or when existing snowbanks interfere with safety, accessibility, or property protection.
 
@@ -3009,7 +3009,7 @@ Supplemental snow removal should be documented through the change-order procedur
 
 Contractors should not receive unrestricted authority to incur snow hauling expenses solely because snow-storage areas are becoming inconvenient to maintain.
 
-### 6.9.9 Ice Management and Deicing Practices
+### 10.9.9 Ice Management and Deicing Practices
 
 Ice management requires a combination of mechanical removal, weather monitoring, appropriate treatment materials, and attention to recurring freeze-thaw conditions.
 
@@ -3032,7 +3032,7 @@ Deicing materials should not be applied indiscriminately or solely according to 
 
 The association should establish an approved winter treatment policy identifying authorized materials, application methods, reporting requirements, and restrictions.
 
-### 6.9.10 Environmental Stewardship and Chloride Reduction
+### 10.9.10 Environmental Stewardship and Chloride Reduction
 
 Winter maintenance activities may contribute to environmental impacts through excessive salt application, chemical runoff, vegetation damage, soil contamination, and deterioration of infrastructure.
 
@@ -3059,7 +3059,7 @@ The association should evaluate proposed alternatives according to their effecti
 
 An alternative product should not automatically be considered environmentally preferable solely because it is marketed as environmentally friendly.
 
-### 6.9.11 Ice Treatment Authorization and Material Tracking
+### 10.9.11 Ice Treatment Authorization and Material Tracking
 
 Ice treatment can represent a significant supplemental winter maintenance expense, particularly when contractors charge separately for materials, equipment, or individual treatment events.
 
@@ -3094,7 +3094,7 @@ Where precise material measurements are unavailable, reasonable estimates should
 
 Treatment records should support invoice verification, financial planning, environmental assessment, and evaluation of contractor performance.
 
-### 6.9.12 Freeze-Thaw Conditions and Recurring Hazards
+### 10.9.12 Freeze-Thaw Conditions and Recurring Hazards
 
 Winter hazards may develop even when no new snowfall occurs. Melting snow, drainage deficiencies, roof runoff, changing temperatures, and accumulated snowbanks can create recurring ice conditions.
 
@@ -3119,7 +3119,7 @@ Repeated chemical treatment should not substitute indefinitely for correcting an
 
 Where practical, the association should evaluate permanent corrective measures that reduce recurring ice formation, maintenance expenditures, and safety risks.
 
-### 6.9.13 Contractor Weather Monitoring Responsibilities
+### 10.9.13 Contractor Weather Monitoring Responsibilities
 
 The snow and ice management agreement should establish responsibility for monitoring weather conditions and determining when contracted services are required.
 
@@ -3141,7 +3141,7 @@ The association should avoid arrangements in which routine contracted services d
 
 Where the contractor is responsible for automatic service initiation, the contract should clearly define the circumstances under which additional association authorization is required.
 
-### 6.9.14 Winter Weather Event Register
+### 10.9.14 Winter Weather Event Register
 
 Each significant winter weather event should receive a unique identification number connecting weather conditions, contractor activities, service reports, expenditures, and associated property records.
 
@@ -3173,7 +3173,7 @@ The Winter Weather Event Register provides a centralized operational history sup
 
 The association should maintain sufficient event documentation to distinguish actual weather conditions from contractor-reported activities and independently verified service delivery.
 
-### 6.9.15 Snow Removal Pricing Models
+### 10.9.15 Snow Removal Pricing Models
 
 Snow removal agreements may utilize several pricing structures. Each structure distributes weather-related financial risk differently between the association and contractor.
 
@@ -3195,7 +3195,7 @@ A fixed seasonal contract may provide greater budget predictability, while event
 
 Contract evaluation should consider long-term financial performance rather than relying exclusively on the weather conditions experienced during a single winter season.
 
-### 6.9.16 Supplemental Charges and Financial Controls
+### 10.9.16 Supplemental Charges and Financial Controls
 
 Winter maintenance contracts should clearly define additional charges and the circumstances under which those charges may be incurred.
 
@@ -3222,7 +3222,7 @@ Additional work outside those established conditions should require authorizatio
 
 **The association should not pay an additional charge for a service already included within its winter maintenance agreement.**
 
-### 6.9.17 Property Damage Prevention and Restoration
+### 10.9.17 Property Damage Prevention and Restoration
 
 Snow removal equipment may cause damage when pavement boundaries, landscaping, utility infrastructure, or property improvements become obscured by snow.
 
@@ -3251,7 +3251,7 @@ The association should preserve evidence, notify affected homeowners where appro
 
 Damage that becomes visible following spring thaw should be documented and reviewed against preseason photographs, contractor records, and available supporting evidence.
 
-### 6.9.18 Homeowner Responsibilities and Communication
+### 10.9.18 Homeowner Responsibilities and Communication
 
 Effective winter maintenance requires coordination among homeowners, contractors, association administrators, and the board.
 
@@ -3282,7 +3282,7 @@ The association should provide a clearly identified communication channel for re
 
 Homeowner requests for additional services should be evaluated against contractual responsibilities, documented conditions, and established purchasing authority.
 
-### 6.9.19 Accessibility and Resident Safety
+### 10.9.19 Accessibility and Resident Safety
 
 Winter maintenance programs should account for residents with mobility limitations, disabilities, and other accessibility needs.
 
@@ -3305,7 +3305,7 @@ Contractors should receive appropriate instructions identifying designated acces
 
 The association should distinguish between general maintenance priorities, individualized accommodation requests, and applicable legal obligations.
 
-### 6.9.20 Emergency Winter Weather Operations
+### 10.9.20 Emergency Winter Weather Operations
 
 Severe winter weather may create circumstances requiring expedited operational decisions beyond routine contractual procedures.
 
@@ -3339,7 +3339,7 @@ Where emergency circumstances require work outside existing contractual arrangem
 
 Emergency procedures should not become a substitute for preseason planning or adequately defined winter maintenance contracts.
 
-### 6.9.21 Winter Maintenance Service Verification
+### 10.9.21 Winter Maintenance Service Verification
 
 Snow and ice management services should be verified using methods appropriate to their contractual value, frequency, complexity, and associated safety risks.
 
@@ -3364,7 +3364,7 @@ Verification should evaluate actual property conditions and documented contractu
 
 The association should also consider legitimate changes in conditions occurring after service completion, including drifting, additional precipitation, and refreezing.
 
-### 6.9.22 Snow and Ice Invoice Verification
+### 10.9.22 Snow and Ice Invoice Verification
 
 Winter maintenance invoices should be reconciled against the executed contract, documented weather events, verified services, and authorized supplemental work.
 
@@ -3387,7 +3387,7 @@ Properly supported and approved invoices should be paid within established contr
 
 Winter maintenance expenditures should be incorporated into the association's accounts payable records, rolling cash forecast, and monthly budget variance reporting.
 
-### 6.9.23 Winter Maintenance Budgeting
+### 10.9.23 Winter Maintenance Budgeting
 
 Snow and ice management costs may fluctuate significantly depending on winter weather conditions, contractor pricing structures, treatment material consumption, and supplemental service requirements.
 
@@ -3414,7 +3414,7 @@ A mild winter may produce favorable operating variances, while a severe winter m
 
 The association should not defer necessary winter maintenance solely to achieve a favorable budget variance when doing so would compromise safety, accessibility, or existing contractual responsibilities.
 
-### 6.9.24 Snow and Ice Management Performance Indicators
+### 10.9.24 Snow and Ice Management Performance Indicators
 
 Winter maintenance contractor performance should be evaluated using measurable indicators supported by contractual requirements and documented service records.
 
@@ -3439,7 +3439,7 @@ For example, comparing the cost per weather event between two winters without co
 
 The objective is to identify meaningful operational improvements rather than penalize contractors for legitimate weather-related circumstances outside their reasonable control.
 
-### 6.9.25 Digital Winter Maintenance Management
+### 10.9.25 Digital Winter Maintenance Management
 
 The association should maintain winter maintenance information within a centralized, association-controlled digital system connected to its Property Inventory and Asset Register, Contract Register, financial records, and maintenance work orders.
 
@@ -3472,7 +3472,7 @@ However, automated weather information and AI-generated recommendations should b
 
 Artificial intelligence should not independently authorize supplemental services, determine legal liability, approve invoices, or direct contractors outside established association authority.
 
-### 6.9.26 Preseason Winter Maintenance Checklist
+### 10.9.26 Preseason Winter Maintenance Checklist
 
 Before the beginning of each winter season, the association should complete a structured readiness review.
 
@@ -3522,7 +3522,7 @@ Before the beginning of each winter season, the association should complete a st
 
 ☐ Confirm readiness before the first significant winter weather event
 
-### 6.9.27 Post-Season Winter Maintenance Review
+### 10.9.27 Post-Season Winter Maintenance Review
 
 Following the conclusion of each winter season, the association should evaluate operational performance, financial results, property conditions, and opportunities for improvement.
 
@@ -3574,7 +3574,7 @@ Following the conclusion of each winter season, the association should evaluate 
 
 The post-season review should establish a documented foundation for improving service reliability, controlling future expenditures, and reducing preventable winter maintenance risks.
 
-### 6.9.28 Snow and Ice Management Summary
+### 10.9.28 Snow and Ice Management Summary
 
 Effective snow and ice management requires more than hiring a contractor to clear roads and sidewalks. It requires a coordinated operational system that integrates weather monitoring, contractual service requirements, property protection, resident accessibility, environmental stewardship, financial oversight, and independent service verification.
 
@@ -3586,7 +3586,7 @@ The objective is not to eliminate every possible winter hazard or minimize expen
 
 **A successful winter maintenance program begins before the first snowfall, operates through clearly defined contractual responsibilities, and concludes with documented service verification, financial reconciliation, property restoration, and continuous improvement.**
 
-## 6.10 Work Orders and Resident Requests
+## 10.10 Work Orders and Resident Requests
 
 An effective work order management system provides a structured process for receiving, evaluating, assigning, completing, and documenting maintenance requests. It establishes accountability by ensuring that every reported property concern receives appropriate consideration, regardless of which homeowner submits the request or which individuals serve on the board.
 
@@ -3596,7 +3596,7 @@ The work order management system should integrate the Property Responsibility Ma
 
 The objective is to establish an operational system in which every maintenance request can be traced from initial submission through final resolution, including the decisions, expenditures, communications, and supporting documentation associated with the request.
 
-### 6.10.1 Work Order Management Principles
+### 10.10.1 Work Order Management Principles
 
 The association should establish its work order management procedures around the following principles:
 
@@ -3613,7 +3613,7 @@ The association should establish its work order management procedures around the
 
 Every maintenance request should receive appropriate consideration. However, submission of a request does not automatically establish association responsibility, authorize an expenditure, or guarantee that the requested work will be performed.
 
-### 6.10.2 Centralized Maintenance Request Intake
+### 10.10.2 Centralized Maintenance Request Intake
 
 The association should establish a centralized intake system through which homeowners can submit maintenance requests, report property damage, identify hazardous conditions, and communicate concerns regarding contracted services.
 
@@ -3637,7 +3637,7 @@ The association should provide reasonable alternatives for residents who cannot 
 
 Emergency reporting procedures should clearly distinguish association maintenance emergencies from situations requiring emergency services, utility providers, or other public authorities.
 
-### 6.10.3 Maintenance Requests and Work Orders
+### 10.10.3 Maintenance Requests and Work Orders
 
 A maintenance request and a work order represent related but distinct operational records.
 
@@ -3662,7 +3662,7 @@ The association should first determine whether the reported concern requires ins
 
 Multiple homeowner requests concerning the same underlying property condition may be associated with a single work order. This prevents duplicate assignments and unnecessary expenditures while preserving each homeowner's original communication.
 
-### 6.10.4 Maintenance Request and Work Order Register
+### 10.10.4 Maintenance Request and Work Order Register
 
 Every maintenance request and work order should receive a unique identification number and a permanent operational record.
 
@@ -3702,7 +3702,7 @@ The association should preserve original submission dates and subsequent status 
 
 Work order identification numbers should remain permanent even when requests are reassigned, reopened, deferred, or transferred to another contractor.
 
-### 6.10.5 Maintenance Request Lifecycle
+### 10.10.5 Maintenance Request Lifecycle
 
 Maintenance requests should progress through a standardized lifecycle that establishes responsibility and accountability at every operational stage.
 
@@ -3729,7 +3729,7 @@ Not every request requires each stage. Minor routine maintenance may proceed und
 
 The level of administrative oversight should remain proportionate to the cost, complexity, and risk associated with the work.
 
-### 6.10.6 Standardized Work Order Statuses
+### 10.10.6 Standardized Work Order Statuses
 
 The association should establish consistent status classifications so that homeowners, administrators, contractors, and board members can understand the progress of maintenance activities.
 
@@ -3763,7 +3763,7 @@ A request should not be marked resolved or closed simply to remove it from an ou
 
 Administrative closure should represent a documented disposition rather than an attempt to improve apparent performance statistics.
 
-### 6.10.7 Maintenance Prioritization and Triage
+### 10.10.7 Maintenance Prioritization and Triage
 
 Maintenance requests should be evaluated using the prioritization framework established in Section 6.4.
 
@@ -3792,7 +3792,7 @@ Multiple reports concerning the same condition may indicate broader operational 
 
 However, the underlying risk and maintenance requirement should remain the primary basis for determining urgency.
 
-### 6.10.8 Determining Association Responsibility
+### 10.10.8 Determining Association Responsibility
 
 Before authorizing work, the association should determine whether the reported concern falls within its established maintenance responsibilities.
 
@@ -3823,7 +3823,7 @@ The association should distinguish between requests that are:
 
 A lack of immediately available funding should not automatically be interpreted as establishing that the association has no maintenance responsibility.
 
-### 6.10.9 Inspection and Supporting Evidence
+### 10.10.9 Inspection and Supporting Evidence
 
 Certain maintenance requests may require an inspection before the association can determine responsibility, establish the appropriate Scope of Work, or authorize expenditures.
 
@@ -3851,7 +3851,7 @@ Where specialized knowledge is required, the association should obtain appropria
 
 A general property inspection should not be used as a substitute for a necessary structural, electrical, engineering, arboricultural, or other specialized professional assessment.
 
-### 6.10.10 Work Order Assignment and Responsibility
+### 10.10.10 Work Order Assignment and Responsibility
 
 Every authorized work order should identify the individual responsible for coordinating its completion and the party assigned to perform the work.
 
@@ -3876,7 +3876,7 @@ A work order should not remain unassigned merely because responsibility for coor
 
 Homeowners should not be required to determine which director is personally responsible for a maintenance issue before receiving assistance.
 
-### 6.10.11 Contractor Assignment and Service Boundaries
+### 10.10.11 Contractor Assignment and Service Boundaries
 
 Before assigning maintenance to a contractor, the association should determine whether the requested work is included within an existing agreement.
 
@@ -3903,7 +3903,7 @@ Additional work should require separate authorization unless expressly permitted
 
 The association should avoid paying additional charges for work already included within a recurring maintenance agreement.
 
-### 6.10.12 Work Order Financial Authorization
+### 10.10.12 Work Order Financial Authorization
 
 Maintenance requests should be integrated with the association's financial administration, purchasing authority, and contract management procedures.
 
@@ -3936,7 +3936,7 @@ The creation of a work order does not independently authorize an expenditure.
 
 Financial authorization should remain consistent with the controls established in Chapters 4 and 5 and the procurement requirements established in Section 6.5.
 
-### 6.10.13 Homeowner Communication and Status Updates
+### 10.10.13 Homeowner Communication and Status Updates
 
 Homeowners should receive reasonable communication concerning the receipt, evaluation, progress, and disposition of maintenance requests.
 
@@ -3964,7 +3964,7 @@ Communication should avoid unsupported promises concerning contractor availabili
 
 The association should distinguish between providing a homeowner with information and granting the homeowner authority to direct contracted services.
 
-### 6.10.14 Maintenance Completion and Independent Verification
+### 10.10.14 Maintenance Completion and Independent Verification
 
 Maintenance work should not automatically be considered complete solely because a contractor submits an invoice, updates a service ticket, or reports that the assigned work has been performed.
 
@@ -4001,7 +4001,7 @@ However, homeowner confirmation should not replace specialized inspections or ot
 
 **Reported completion and verified completion are separate operational events.**
 
-### 6.10.15 Work Order Closure Requirements
+### 10.10.15 Work Order Closure Requirements
 
 A work order should be formally closed only after its operational disposition has been appropriately documented.
 
@@ -4033,7 +4033,7 @@ A maintenance request should not be closed solely because:
 - The association wishes to reduce its outstanding maintenance backlog.
 - The responsible contractor or administrator has been replaced.
 
-### 6.10.16 Reopened Work Orders and Recurring Maintenance Problems
+### 10.10.16 Reopened Work Orders and Recurring Maintenance Problems
 
 A previously closed work order may require reopening when the original deficiency remains unresolved, completed work fails, additional evidence becomes available, or the same property condition reappears.
 
@@ -4058,7 +4058,7 @@ Similarly, repeated irrigation failures in the same location may justify evaluat
 
 Historical maintenance information should support root cause analysis and long-term corrective planning.
 
-### 6.10.17 Root Cause Analysis
+### 10.10.17 Root Cause Analysis
 
 Root cause analysis is a structured process for identifying the underlying conditions responsible for recurring operational problems.
 
@@ -4082,7 +4082,7 @@ The association should avoid assuming a root cause without sufficient supporting
 
 Where recurring repairs create substantial financial obligations, the association should compare the cumulative cost of temporary maintenance against the cost and expected benefits of a permanent corrective solution.
 
-### 6.10.18 Deferred and Outstanding Work Orders
+### 10.10.18 Deferred and Outstanding Work Orders
 
 Maintenance activities may require postponement because of weather conditions, material availability, contractor scheduling, financial limitations, or the need for additional professional evaluation.
 
@@ -4111,7 +4111,7 @@ The association should periodically review outstanding requests to ensure that l
 
 Significant unresolved maintenance obligations should be incorporated into operating budgets, reserve planning, contractor evaluations, and board reporting.
 
-### 6.10.19 Disputed Requests and Administrative Review
+### 10.10.19 Disputed Requests and Administrative Review
 
 Homeowners may disagree with an association's determination concerning maintenance responsibility, work quality, prioritization, or request closure.
 
@@ -4136,7 +4136,7 @@ However, the association should remain willing to correct decisions when new evi
 
 Homeowners should not receive adverse treatment merely because they request clarification, submit supporting evidence, or disagree with an association decision.
 
-### 6.10.20 Consistent Treatment of Homeowners
+### 10.10.20 Consistent Treatment of Homeowners
 
 Maintenance requests should be evaluated according to established policies and documented property conditions rather than personal relationships or differences of opinion.
 
@@ -4162,7 +4162,7 @@ Maintenance services should not be withheld, delayed, expanded, or preferentiall
 
 **Maintenance decisions should follow the condition of the property and the obligations of the association, not the identity or personal relationships of the homeowner.**
 
-### 6.10.21 Emergency Maintenance Requests
+### 10.10.21 Emergency Maintenance Requests
 
 Emergency maintenance requests require expedited evaluation and may necessitate action before ordinary procurement or approval procedures can reasonably be completed.
 
@@ -4197,7 +4197,7 @@ Emergency authority should be limited to actions reasonably necessary to stabili
 
 Once the immediate condition has been addressed, permanent repairs should return to ordinary procurement, financial authorization, and contract administration procedures where practicable.
 
-### 6.10.22 Work Order Performance Measurement
+### 10.10.22 Work Order Performance Measurement
 
 The association should establish measurable performance indicators to evaluate the effectiveness of its maintenance request and work order management system.
 
@@ -4230,7 +4230,7 @@ Where no applicable records exist for a measurement period, the indicator should
 
 The association should avoid performance targets that encourage premature closure, inappropriate denial of requests, unnecessary maintenance, or inaccurate classification of operational conditions.
 
-### 6.10.23 Maintenance Backlog and Board Reporting
+### 10.10.23 Maintenance Backlog and Board Reporting
 
 The board should receive periodic reporting concerning outstanding maintenance activities, operational risks, contractor performance, and associated expenditures.
 
@@ -4261,7 +4261,7 @@ Board reporting should identify operational trends and emerging risks while prot
 
 Where appropriate, aggregate maintenance performance information may be shared with homeowners to demonstrate association responsiveness and responsible stewardship.
 
-### 6.10.24 Digital Work Order Management
+### 10.10.24 Digital Work Order Management
 
 The association should maintain its work order management system within a centralized, association-controlled digital environment.
 
@@ -4296,7 +4296,7 @@ The association should retain administrative control over its maintenance inform
 
 Work order records should not reside exclusively in personal email accounts, private text messages, individual spreadsheets, or contractor-controlled systems inaccessible to the association.
 
-### 6.10.25 Artificial Intelligence and Maintenance Decision Support
+### 10.10.25 Artificial Intelligence and Maintenance Decision Support
 
 Artificial intelligence may assist authorized association representatives with organizing maintenance requests, retrieving historical information, identifying recurring deficiencies, and improving operational efficiency.
 
@@ -4337,7 +4337,7 @@ Artificial intelligence should not independently:
 
 Artificial intelligence should function as a decision-support resource rather than an independent governing authority.
 
-### 6.10.26 Privacy, Records Access, and Information Security
+### 10.10.26 Privacy, Records Access, and Information Security
 
 Maintenance requests may contain personal information, property photographs, accessibility considerations, insurance information, legal correspondence, or other confidential homeowner records.
 
@@ -4366,7 +4366,7 @@ Records relevant to unresolved disputes, insurance claims, or anticipated litiga
 
 Detailed digital records, information security, artificial intelligence, and homeowner privacy practices are addressed in Chapter 9.
 
-### 6.10.27 Annual Work Order Management Review
+### 10.10.27 Annual Work Order Management Review
 
 The association should conduct an annual review of its maintenance request and work order management system to evaluate operational effectiveness and identify opportunities for improvement.
 
@@ -4434,7 +4434,7 @@ The association should conduct an annual review of its maintenance request and w
 
 The annual review should evaluate whether the maintenance request system effectively supports homeowners, protects association property, controls expenditures, and preserves institutional knowledge.
 
-### 6.10.28 Work Order and Resident Request Summary
+### 10.10.28 Work Order and Resident Request Summary
 
 Effective maintenance request management requires more than receiving homeowner complaints and forwarding them to contractors. It requires a structured operational process that establishes responsibility, determines authority, prioritizes work, controls expenditures, verifies outcomes, and preserves supporting documentation.
 
@@ -4460,7 +4460,7 @@ Likewise, successor boards should not have to reconstruct unresolved maintenance
 
 **Every maintenance request deserves a documented disposition, every authorized work order requires an accountable owner, and every reported completion should receive appropriate verification. The objective is not simply to close maintenance tickets, but to resolve property concerns through a transparent, consistent, and sustainable operating system.**
 
-## 6.11 Resident Participation and Volunteer Labor
+## 10.11 Resident Participation and Volunteer Labor
 
 Resident participation is an important component of a sustainable self-managed homeowners association. Homeowners possess a diverse range of professional experience, technical knowledge, practical skills, and community knowledge that may contribute to effective association operations, property maintenance, and responsible financial management.
 
@@ -4470,7 +4470,7 @@ However, volunteer participation must be appropriately organized, authorized, su
 
 The objective is to utilize community resources responsibly without exposing homeowners or the association to unnecessary risks, creating inequitable treatment, or becoming dependent upon the continued availability of particular individuals.
 
-### 6.11.1 Resident Participation Principles
+### 10.11.1 Resident Participation Principles
 
 The association should establish its resident participation and volunteer program around the following principles:
 
@@ -4487,7 +4487,7 @@ The association should establish its resident participation and volunteer progra
 
 Resident participation should complement professional services rather than replace them indiscriminately.
 
-### 6.11.2 Categories of Resident Participation
+### 10.11.2 Categories of Resident Participation
 
 Homeowners may contribute to association operations through several distinct forms of participation.
 
@@ -4509,7 +4509,7 @@ The association should distinguish between informal community participation and 
 
 A homeowner who voluntarily reports a damaged sidewalk is participating in community stewardship. A homeowner assigned to conduct recurring property inspections is performing a designated association function that should be appropriately documented and supervised.
 
-### 6.11.3 Volunteer Labor Classification and Risk Assessment
+### 10.11.3 Volunteer Labor Classification and Risk Assessment
 
 Before assigning work to volunteers, the association should evaluate the nature of the activity, required qualifications, potential hazards, insurance implications, and consequences of improper performance.
 
@@ -4527,7 +4527,7 @@ Volunteer labor should not be used to avoid licensing requirements, insurance ob
 
 The potential financial savings from volunteer labor should be evaluated against the consequences of injury, property damage, defective workmanship, and inadequate insurance coverage.
 
-### 6.11.4 Volunteer Eligibility and Registration
+### 10.11.4 Volunteer Eligibility and Registration
 
 The association should establish reasonable eligibility requirements for individuals participating in organized volunteer activities.
 
@@ -4556,7 +4556,7 @@ The association should collect only information reasonably necessary to administ
 
 Sensitive personal information should remain protected according to the association's privacy and records management policies.
 
-### 6.11.5 Volunteer Authorization and Scope of Work
+### 10.11.5 Volunteer Authorization and Scope of Work
 
 Volunteer participation should operate within the same property management and authorization principles applicable to contracted maintenance activities.
 
@@ -4583,7 +4583,7 @@ The association should distinguish between authorization to perform a specific a
 
 **Volunteering to perform association work does not independently grant authority to govern, spend association funds, or alter property.**
 
-### 6.11.6 Volunteer Coordination and Supervision
+### 10.11.6 Volunteer Coordination and Supervision
 
 The association should designate a volunteer coordinator or responsible administrator for organized resident participation activities.
 
@@ -4608,7 +4608,7 @@ The volunteer coordinator should operate within established board authority and 
 
 Volunteer assignments should be manageable and should not create unreasonable expectations that residents remain continuously available to perform association functions.
 
-### 6.11.7 Volunteer Safety and Training
+### 10.11.7 Volunteer Safety and Training
 
 Safety should remain a primary consideration when evaluating volunteer activities.
 
@@ -4637,7 +4637,7 @@ Volunteers should be permitted to discontinue an assignment when conditions beco
 
 The association should establish a clear stop-work procedure permitting unsafe activities to be suspended until appropriate corrective measures have been implemented.
 
-### 6.11.8 Equipment, Tools, and Materials
+### 10.11.8 Equipment, Tools, and Materials
 
 Volunteer activities frequently require tools, equipment, supplies, and materials. These resources may be owned by the association, donated by residents, rented from suppliers, or provided voluntarily by participants.
 
@@ -4673,7 +4673,7 @@ The use of personally owned equipment should be voluntary and subject to an unde
 
 Volunteers should not be expected to assume significant personal equipment costs without prior agreement.
 
-### 6.11.9 Insurance and Liability Considerations
+### 10.11.9 Insurance and Liability Considerations
 
 Before establishing volunteer maintenance programs, the association should consult its insurance professionals to determine whether proposed activities are appropriately covered.
 
@@ -4699,7 +4699,7 @@ Volunteer agreements, acknowledgments, or liability waivers may be appropriate i
 
 Activities that cannot be performed with acceptable risk and appropriate insurance protection should be assigned to qualified outside professionals or otherwise postponed until suitable arrangements are established.
 
-### 6.11.10 Property Rights and Volunteer Maintenance Boundaries
+### 10.11.10 Property Rights and Volunteer Maintenance Boundaries
 
 Volunteer activities must respect the same property rights and maintenance limitations applicable to professional contractors.
 
@@ -4724,7 +4724,7 @@ Any authorized activity affecting individual homeowner property should follow th
 
 Volunteer enthusiasm should not substitute for appropriate property authorization.
 
-### 6.11.11 Sweat Equity and Community Improvement Projects
+### 10.11.11 Sweat Equity and Community Improvement Projects
 
 Sweat equity refers to the contribution of unpaid labor, practical skills, or professional expertise toward the creation, maintenance, or improvement of community assets.
 
@@ -4767,7 +4767,7 @@ A project may be inexpensive to construct through donated labor while creating s
 
 These obligations should be evaluated before the association accepts responsibility for a new community asset.
 
-### 6.11.12 Voluntary Donations and Community-Funded Projects
+### 10.11.12 Voluntary Donations and Community-Funded Projects
 
 The association may establish community-funded improvement projects supported by voluntary donations of money, labor, materials, or professional services, subject to its governing authority and applicable law.
 
@@ -4806,7 +4806,7 @@ Donors should not be promised charitable tax deductions unless the association's
 
 **Voluntary funding does not eliminate governance requirements, and volunteer construction does not eliminate future maintenance obligations.**
 
-### 6.11.13 Financial Valuation of Volunteer Contributions
+### 10.11.13 Financial Valuation of Volunteer Contributions
 
 The association may evaluate the economic benefit of volunteer participation by maintaining records of contributed labor, professional services, materials, and equipment usage.
 
@@ -4837,7 +4837,7 @@ Similarly, the estimated value of volunteer hours should not automatically be re
 
 The accounting treatment of donated services, materials, and other contributions should be evaluated according to applicable accounting standards and the association's reporting requirements.
 
-### 6.11.14 Volunteer Reimbursement and Purchasing Controls
+### 10.11.14 Volunteer Reimbursement and Purchasing Controls
 
 Volunteers may occasionally incur authorized expenses while performing association activities.
 
@@ -4875,7 +4875,7 @@ Personal purchasing rewards should not influence the selection of suppliers, pur
 
 The association should not require volunteers to personally finance significant association expenditures when appropriate association-controlled purchasing methods are available.
 
-### 6.11.15 Distinguishing Volunteers, Employees, Contractors, and Directors
+### 10.11.15 Distinguishing Volunteers, Employees, Contractors, and Directors
 
 When residents perform association activities, their legal and operational classification should reflect the actual nature of the working relationship.
 
@@ -4901,7 +4901,7 @@ For example, a homeowner serving as a director may also possess professional lan
 
 The association should evaluate the substance of the working relationship rather than relying exclusively on contractual labels.
 
-### 6.11.16 Compensation for Resident Services
+### 10.11.16 Compensation for Resident Services
 
 In certain circumstances, the association may determine that compensating a resident for operational, administrative, maintenance, or professional services provides legitimate financial or operational benefits.
 
@@ -4940,7 +4940,7 @@ The association should avoid informal compensation arrangements that obscure fin
 
 Compensated services involving directors and officers should also comply with the governance and accountability requirements established in Chapter 11.
 
-### 6.11.17 Volunteerism, Assessments, and Equal Treatment
+### 10.11.17 Volunteerism, Assessments, and Equal Treatment
 
 Association assessments should be established and allocated according to governing documents and applicable law.
 
@@ -4969,7 +4969,7 @@ The association should encourage participation without creating a system in whic
 
 **Volunteerism is a contribution to the community, not a condition of receiving the rights and services associated with membership.**
 
-### 6.11.18 Conflicts of Interest in Resident Participation
+### 10.11.18 Conflicts of Interest in Resident Participation
 
 Volunteer participation may create conflicts of interest when individuals performing association activities possess personal, financial, professional, or other interests associated with the decisions they influence.
 
@@ -4992,7 +4992,7 @@ A homeowner's willingness to contribute professional expertise should not automa
 
 Volunteer participation should support association objectives rather than provide privileged access to association business opportunities.
 
-### 6.11.19 Professional Expertise and Advisory Participation
+### 10.11.19 Professional Expertise and Advisory Participation
 
 Homeowners may possess professional experience that provides substantial value to association operations.
 
@@ -5019,7 +5019,7 @@ The association should not assume that informal volunteer advice creates a forma
 
 Where formal professional services are required, the association should establish an appropriate written arrangement and verify applicable qualifications, licensing, insurance, and professional obligations.
 
-### 6.11.20 Volunteer Access to Association Records and Systems
+### 10.11.20 Volunteer Access to Association Records and Systems
 
 Volunteers performing administrative, financial, technical, or governance-related activities may require access to association information.
 
@@ -5047,7 +5047,7 @@ Access permissions should be reviewed when an assignment changes and removed whe
 
 Association records and technology systems should remain under association control regardless of who develops, administers, or maintains them.
 
-### 6.11.21 Technology Development and Donated Administrative Systems
+### 10.11.21 Technology Development and Donated Administrative Systems
 
 Residents with technical expertise may contribute software, websites, databases, automation tools, digital archives, or artificial intelligence capabilities to support association operations.
 
@@ -5080,7 +5080,7 @@ These distinctions should be clearly documented before technology becomes essent
 
 Detailed technology governance, records management, cybersecurity, and artificial intelligence practices are addressed in Chapter 9.
 
-### 6.11.22 Volunteer Incident and Property Damage Reporting
+### 10.11.22 Volunteer Incident and Property Damage Reporting
 
 The association should establish procedures for documenting injuries, equipment damage, property damage, near misses, and other significant incidents occurring during authorized volunteer activities.
 
@@ -5108,7 +5108,7 @@ The association should preserve relevant evidence and consult insurance professi
 
 Incident reporting should focus on factual documentation, appropriate assistance, and prevention of future harm rather than discouraging individuals from reporting safety concerns.
 
-### 6.11.23 Volunteer Contribution Register
+### 10.11.23 Volunteer Contribution Register
 
 The association should maintain a centralized Volunteer Contribution Register documenting significant contributions of labor, materials, equipment, and professional services.
 
@@ -5139,7 +5139,7 @@ The association should avoid creating unnecessary competition among homeowners b
 
 Recognition should encourage community involvement rather than establish a hierarchy of membership.
 
-### 6.11.24 Volunteer Program Performance Measurement
+### 10.11.24 Volunteer Program Performance Measurement
 
 The association may establish operational indicators to evaluate whether volunteer activities provide meaningful community benefits while remaining safe, sustainable, and financially responsible.
 
@@ -5164,7 +5164,7 @@ The association should not evaluate individual homeowners' membership standing a
 
 Where no applicable activities exist for a measurement period, the relevant indicator should be reported as not applicable.
 
-### 6.11.25 Volunteer Recognition and Community Engagement
+### 10.11.25 Volunteer Recognition and Community Engagement
 
 Meaningful recognition can strengthen community relationships and encourage continued participation.
 
@@ -5189,7 +5189,7 @@ Similarly, volunteers should not receive governance privileges or preferential s
 
 The objective is to encourage a culture of cooperation in which residents contribute according to their interests, capabilities, and availability.
 
-### 6.11.26 Volunteer Continuity and Succession Planning
+### 10.11.26 Volunteer Continuity and Succession Planning
 
 A self-managed association should avoid becoming operationally dependent upon the unpaid labor or specialized knowledge of a single homeowner.
 
@@ -5218,7 +5218,7 @@ Volunteer contributions should improve the association's long-term sustainabilit
 
 Detailed continuity and succession planning practices are addressed in Chapter 12.
 
-### 6.11.27 Digital Volunteer Program Management
+### 10.11.27 Digital Volunteer Program Management
 
 Volunteer participation should be documented within a centralized, association-controlled digital system.
 
@@ -5252,7 +5252,7 @@ Artificial intelligence should not independently determine volunteer eligibility
 
 Technology should simplify volunteer coordination without creating unnecessary administrative burdens that discourage participation.
 
-### 6.11.28 Annual Volunteer Program Review
+### 10.11.28 Annual Volunteer Program Review
 
 The association should conduct an annual review of its resident participation and volunteer labor program to evaluate safety, financial benefits, operational sustainability, and community engagement.
 
@@ -5318,7 +5318,7 @@ The association should conduct an annual review of its resident participation an
 
 ☐ Incorporate anticipated volunteer program expenditures into the annual budget
 
-### 6.11.29 Resident Participation and Volunteer Labor Summary
+### 10.11.29 Resident Participation and Volunteer Labor Summary
 
 Resident participation represents one of the most valuable resources available to a self-managed homeowners association. Homeowners collectively possess knowledge, experience, professional expertise, practical abilities, and community relationships that may substantially improve association operations.
 
@@ -5336,7 +5336,7 @@ The ultimate objective is not to replace professional management with unlimited 
 
 **A strong community is built through voluntary cooperation, shared responsibility, and mutual respect. The association should create opportunities for homeowners to contribute to their neighborhood without making their rights dependent upon their willingness or ability to volunteer.**
 
-## 6.12 Vendor Performance Monitoring
+## 10.12 Vendor Performance Monitoring
 
 Vendor performance monitoring establishes a structured process for evaluating whether contracted services satisfy the association's operational requirements, contractual obligations, financial expectations, and property maintenance standards.
 
@@ -5346,7 +5346,7 @@ Performance monitoring should be based on objective measurements, documented obs
 
 The objective is to establish a professional, cooperative, and accountable relationship in which both the association and its contractors understand their responsibilities, receive meaningful performance feedback, and have reasonable opportunities to address operational deficiencies.
 
-### 6.12.1 Vendor Performance Management Principles
+### 10.12.1 Vendor Performance Management Principles
 
 The association should establish its vendor performance management program around the following principles:
 
@@ -5363,7 +5363,7 @@ The association should establish its vendor performance management program aroun
 
 Vendor performance monitoring should encourage improvement rather than function solely as a mechanism for identifying contractual violations.
 
-### 6.12.2 Establishing Performance Expectations
+### 10.12.2 Establishing Performance Expectations
 
 Performance expectations should be established during procurement and contract development rather than introduced after a contractor begins providing services.
 
@@ -5388,7 +5388,7 @@ Performance requirements should be sufficiently specific to support independent 
 
 The association should avoid penalizing contractors for failing to satisfy expectations that were not communicated, contractually established, or otherwise appropriately authorized.
 
-### 6.12.3 Key Performance Indicators
+### 10.12.3 Key Performance Indicators
 
 Key Performance Indicators (KPIs) provide measurable information concerning contractor reliability, service quality, financial performance, and contractual compliance.
 
@@ -5419,7 +5419,7 @@ Performance indicators should have clearly defined measurement periods, data sou
 
 Where no applicable activity occurred during a reporting period, the corresponding indicator should be reported as not applicable rather than assigned an artificial performance score.
 
-### 6.12.4 Establishing Performance Targets
+### 10.12.4 Establishing Performance Targets
 
 Performance targets establish the expected level of service against which actual results may be evaluated.
 
@@ -5448,7 +5448,7 @@ A performance target should not override a more stringent contractual requiremen
 
 For example, achieving a 95 percent service completion rate does not automatically eliminate the contractor's responsibility to perform the remaining contracted services.
 
-### 6.12.5 Service-Specific Performance Measurement
+### 10.12.5 Service-Specific Performance Measurement
 
 Different vendor categories require different performance evaluation methods.
 
@@ -5470,7 +5470,7 @@ The association should tailor performance indicators to the nature of each contr
 
 The association should avoid measuring contractor performance through indicators that are unrelated to the purchased service or beyond the contractor's established responsibilities.
 
-### 6.12.6 Vendor Performance Scorecard
+### 10.12.6 Vendor Performance Scorecard
 
 A standardized Vendor Performance Scorecard allows the association to evaluate ongoing contractor performance using a structured weighted assessment.
 
@@ -5503,7 +5503,7 @@ The weighted score should be calculated as follows:
 
 The individual weighted scores are combined to establish an overall performance score out of 100 possible points.
 
-### 6.12.7 Performance Classification and Administrative Response
+### 10.12.7 Performance Classification and Administrative Response
 
 The association may establish performance classifications to support consistent vendor reviews, corrective actions, and contract renewal decisions.
 
@@ -5525,7 +5525,7 @@ Similarly, a low performance score should not independently establish a legal ba
 
 Contractual remedies must remain consistent with the executed agreement and applicable law.
 
-### 6.12.8 Vendor Performance Data Collection
+### 10.12.8 Vendor Performance Data Collection
 
 Performance evaluations should be supported by accurate, verifiable, and appropriately maintained operational records.
 
@@ -5553,7 +5553,7 @@ The association should distinguish between contractor-reported information, home
 
 Unverified allegations should not be presented as confirmed contractual violations.
 
-### 6.12.9 Performance Review Frequency
+### 10.12.9 Performance Review Frequency
 
 Vendor performance should be reviewed at intervals appropriate to the frequency, financial significance, complexity, and risk of the contracted services.
 
@@ -5572,7 +5572,7 @@ The association should avoid waiting until contract expiration to communicate si
 
 Regular reviews provide contractors with opportunities to improve performance while allowing the association to identify emerging risks before they become substantial operational or financial problems.
 
-### 6.12.10 Financial Performance Monitoring
+### 10.12.10 Financial Performance Monitoring
 
 Vendor performance includes both operational service delivery and compliance with contractual financial obligations.
 
@@ -5601,7 +5601,7 @@ Conversely, expenditures remaining within the approved budget do not independent
 
 Financial performance should therefore be evaluated against both the association's budget and its contractual obligations.
 
-### 6.12.11 Reciprocal Performance and Association Accountability
+### 10.12.11 Reciprocal Performance and Association Accountability
 
 Effective vendor management requires the association to evaluate its own administrative performance as well as that of its contractors.
 
@@ -5641,7 +5641,7 @@ The association should establish internal performance indicators for its own con
 
 **The association cannot reasonably demand contractual accountability from its vendors while disregarding its own contractual obligations.**
 
-### 6.12.12 Homeowner Feedback and Complaint Validation
+### 10.12.12 Homeowner Feedback and Complaint Validation
 
 Homeowner feedback provides valuable information concerning the quality, consistency, and reliability of contracted services.
 
@@ -5672,7 +5672,7 @@ Both measurements may be useful, but they should not be treated as interchangeab
 
 The association should preserve the original complaints while maintaining an accurate count of verified service deficiencies.
 
-### 6.12.13 Identification and Classification of Vendor Deficiencies
+### 10.12.13 Identification and Classification of Vendor Deficiencies
 
 Vendor deficiencies should be classified according to their severity, frequency, financial implications, and potential consequences.
 
@@ -5692,7 +5692,7 @@ A deficiency should be associated with the applicable contract requirement, affe
 
 The association should distinguish between isolated errors and persistent operational failures.
 
-### 6.12.14 Vendor Deficiency Register
+### 10.12.14 Vendor Deficiency Register
 
 The association should maintain a centralized Vendor Deficiency Register documenting verified performance concerns and associated corrective actions.
 
@@ -5721,7 +5721,7 @@ The association should maintain a centralized Vendor Deficiency Register documen
 
 Deficiency records should remain accessible after resolution to support future performance evaluations, procurement decisions, and institutional continuity.
 
-### 6.12.15 Corrective Action Notices
+### 10.12.15 Corrective Action Notices
 
 When a contractor fails to satisfy an established contractual requirement, the association should communicate the deficiency through a documented corrective action process.
 
@@ -5749,7 +5749,7 @@ A formal corrective action notice should distinguish between a request for opera
 
 Where the agreement establishes specific notice procedures, the association should comply with those requirements.
 
-### 6.12.16 Corrective and Preventive Action
+### 10.12.16 Corrective and Preventive Action
 
 Corrective and Preventive Action (CAPA) is a structured process for addressing identified deficiencies and preventing their recurrence.
 
@@ -5780,7 +5780,7 @@ Not every minor service deficiency requires formal root cause analysis.
 
 The extent of corrective action should remain proportionate to the severity, recurrence, financial impact, and associated operational risks.
 
-### 6.12.17 Root Cause Analysis of Vendor Performance Problems
+### 10.12.17 Root Cause Analysis of Vendor Performance Problems
 
 Persistent vendor performance deficiencies may result from factors involving the contractor, association administration, contractual design, property conditions, or external circumstances.
 
@@ -5806,7 +5806,7 @@ The association should obtain sufficient supporting evidence before assigning re
 
 A recurring problem across multiple contractors may indicate a deficiency in the association's management system rather than an isolated vendor failure.
 
-### 6.12.18 Vendor Performance Improvement Plans
+### 10.12.18 Vendor Performance Improvement Plans
 
 When recurring deficiencies indicate that ordinary corrective action has been insufficient, the association may establish a formal Vendor Performance Improvement Plan.
 
@@ -5834,7 +5834,7 @@ Where new performance requirements are mutually agreed upon, the association sho
 
 The association should provide reasonable opportunities for improvement where appropriate without allowing persistent deficiencies to continue indefinitely.
 
-### 6.12.19 Vendor Performance Meetings
+### 10.12.19 Vendor Performance Meetings
 
 Periodic performance meetings provide an opportunity for the association and contractor to review service results, discuss operational concerns, identify emerging risks, and coordinate improvement activities.
 
@@ -5864,7 +5864,7 @@ Informal discussions during performance meetings should not independently modify
 
 The association should maintain a professional working relationship that encourages contractors to communicate legitimate operational concerns before they develop into significant service failures.
 
-### 6.12.20 Positive Performance and Vendor Recognition
+### 10.12.20 Positive Performance and Vendor Recognition
 
 Vendor performance monitoring should recognize successful performance as well as deficiencies.
 
@@ -5889,7 +5889,7 @@ Documented positive performance may support future contract renewal decisions, f
 
 However, recognition of successful performance should not create an automatic entitlement to contract renewal, exemption from competitive procurement, or preferential treatment outside established purchasing policies.
 
-### 6.12.21 Escalation and Contractual Remedies
+### 10.12.21 Escalation and Contractual Remedies
 
 Persistent or significant contractual deficiencies may require escalation beyond ordinary performance monitoring.
 
@@ -5918,7 +5918,7 @@ Contract termination should remain a deliberate governance decision supported by
 
 Detailed vendor termination and transition procedures are addressed in Section 6.16.
 
-### 6.12.22 Performance-Based Contract Renewal
+### 10.12.22 Performance-Based Contract Renewal
 
 Contract renewal should be supported by a comprehensive evaluation of the contractor's historical performance, continued operational necessity, pricing, and contractual terms.
 
@@ -5947,7 +5947,7 @@ Conversely, replacing a reliable contractor solely because of personal preferenc
 
 Vendor renewal decisions should be supported by objective findings and documented approval.
 
-### 6.12.23 Vendor Performance Reporting to the Board
+### 10.12.23 Vendor Performance Reporting to the Board
 
 The board should receive periodic vendor performance reports sufficient to support financial and operational oversight without requiring directors to personally administer every contracted service.
 
@@ -5977,7 +5977,7 @@ Significant deficiencies affecting safety, property rights, financial exposure, 
 
 Performance reporting should distinguish factual findings, unresolved concerns, administrative recommendations, and formally approved board decisions.
 
-### 6.12.24 Homeowner Transparency and Vendor Performance Information
+### 10.12.24 Homeowner Transparency and Vendor Performance Information
 
 Homeowners collectively fund association services and have a legitimate interest in understanding whether those services are being delivered effectively.
 
@@ -6005,7 +6005,7 @@ The association should avoid publishing unsupported allegations, personal critic
 
 Transparency should demonstrate responsible stewardship without unnecessarily damaging legitimate business relationships.
 
-### 6.12.25 Historical Vendor Performance Records
+### 10.12.25 Historical Vendor Performance Records
 
 The association should maintain a permanent operational history for each significant contractor.
 
@@ -6042,7 +6042,7 @@ The association should distinguish historical performance findings from current 
 
 A previous deficiency should not necessarily result in permanent exclusion from future procurement activities if the underlying concern has been appropriately addressed.
 
-### 6.12.26 Digital Vendor Performance Management
+### 10.12.26 Digital Vendor Performance Management
 
 The association should maintain vendor performance information within a centralized, association-controlled digital system connected to its Contract Register, Asset Register, Work Order Register, and financial records.
 
@@ -6073,7 +6073,7 @@ The association should retain control of vendor performance information regardle
 
 Vendor evaluation records should not exist exclusively within personal email accounts, undocumented conversations, or contractor-controlled systems inaccessible to authorized association representatives.
 
-### 6.12.27 Artificial Intelligence and Vendor Performance Analysis
+### 10.12.27 Artificial Intelligence and Vendor Performance Analysis
 
 Artificial intelligence may assist authorized association representatives in evaluating vendor performance, identifying operational trends, and retrieving historical information.
 
@@ -6113,7 +6113,7 @@ Artificial intelligence should not independently:
 
 Artificial intelligence should function as an analytical and decision-support resource rather than an independent contractual authority.
 
-### 6.12.28 Annual Vendor Performance Review Checklist
+### 10.12.28 Annual Vendor Performance Review Checklist
 
 The association should conduct a comprehensive annual vendor performance review before finalizing the subsequent operating budget and making significant contract renewal decisions.
 
@@ -6191,7 +6191,7 @@ The association should conduct a comprehensive annual vendor performance review 
 
 ☐ Incorporate anticipated contractual expenditures into the annual budget
 
-### 6.12.29 Vendor Performance Monitoring Summary
+### 10.12.29 Vendor Performance Monitoring Summary
 
 Effective vendor performance monitoring transforms contractual relationships from passive purchasing arrangements into structured systems of operational accountability, financial oversight, and continuous improvement.
 
@@ -6216,7 +6216,7 @@ The objective is not to create an adversarial relationship between the associati
 
 **Vendor accountability is not measured by the number of complaints issued or contracts terminated. It is measured by the association's ability to obtain reliable services, verify contractual performance, control expenditures, preserve property, and continuously improve operational outcomes while fulfilling its own contractual obligations.**
 
-## 6.13 Invoice Verification and Payment Authorization
+## 10.13 Invoice Verification and Payment Authorization
 
 Invoice verification and payment authorization represent the final financial control points in the association's procurement, maintenance, and contract administration processes. Every payment should correspond to a legitimate association obligation, an appropriately authorized purchase or contractual commitment, and sufficient evidence that the associated goods or services were delivered.
 
@@ -6228,7 +6228,7 @@ The invoice verification process should integrate the financial administration c
 
 The objective is to establish a financial control system in which every expenditure can be independently traced from its original authorization through service delivery, invoice verification, payment approval, bank reconciliation, and permanent documentation.
 
-### 6.13.1 Invoice Verification and Payment Principles
+### 10.13.1 Invoice Verification and Payment Principles
 
 The association should establish its invoice verification and payment procedures around the following principles:
 
@@ -6245,7 +6245,7 @@ The association should establish its invoice verification and payment procedures
 
 Payment authorization should represent an informed financial decision rather than an administrative formality.
 
-### 6.13.2 Three-Way Invoice Matching
+### 10.13.2 Three-Way Invoice Matching
 
 The association should utilize a Three-Way Matching process before authorizing payment for goods or services.
 
@@ -6278,7 +6278,7 @@ These exceptions should remain subject to appropriate authorization and subseque
 
 **A contract establishes what was authorized, service documentation establishes what was received, and an invoice establishes what is being charged. All three should support the payment decision.**
 
-### 6.13.3 Invoice Intake and Registration
+### 10.13.3 Invoice Intake and Registration
 
 The association should establish a centralized invoice intake process to ensure that financial obligations are identified, recorded, assigned, and processed consistently.
 
@@ -6318,7 +6318,7 @@ Invoice registration should occur promptly upon receipt so that outstanding fina
 
 An invoice should not be omitted from accounts payable reporting simply because it has not yet been approved for payment.
 
-### 6.13.4 Invoice Documentation Requirements
+### 10.13.4 Invoice Documentation Requirements
 
 Vendor invoices should contain sufficient information to permit independent verification of the requested payment.
 
@@ -6347,7 +6347,7 @@ The association should request clarification or corrected documentation when nec
 
 An invoice should not be rejected solely for minor formatting deficiencies when the underlying financial obligation can otherwise be adequately verified.
 
-### 6.13.5 Verification of Contractual Pricing
+### 10.13.5 Verification of Contractual Pricing
 
 Invoices should be compared against executed contracts, approved estimates, purchase authorizations, and applicable change orders.
 
@@ -6372,7 +6372,7 @@ When contractual pricing changes, the association should preserve documentation 
 
 An updated invoice does not independently establish an authorized contract amendment.
 
-### 6.13.6 Verification of Goods and Services Received
+### 10.13.6 Verification of Goods and Services Received
 
 The association should independently establish that invoiced goods or services were received in accordance with the applicable agreement.
 
@@ -6401,7 +6401,7 @@ Similarly, a contractor's invoice should not be treated as sufficient evidence t
 
 Where work is incomplete or deficient, the association should evaluate the applicable contractual payment obligations, communicate concerns promptly, and document any disputed amounts.
 
-### 6.13.7 Segregation of Financial Duties
+### 10.13.7 Segregation of Financial Duties
 
 Segregation of duties is an internal control intended to reduce the risk of errors, unauthorized expenditures, and financial misconduct by distributing financial responsibilities among multiple authorized individuals.
 
@@ -6427,7 +6427,7 @@ For example, an individual should not independently select a contractor, authori
 
 Segregation of duties protects both association assets and the individuals responsible for administering those assets.
 
-### 6.13.8 Compensating Controls for Small Associations
+### 10.13.8 Compensating Controls for Small Associations
 
 Smaller homeowners associations may not have sufficient administrative personnel to assign every financial responsibility to a different individual.
 
@@ -6452,7 +6452,7 @@ Simply having multiple individuals with access to the same financial system does
 
 Each authorized individual should have a defined responsibility, appropriate system permissions, and an obligation to perform meaningful review.
 
-### 6.13.9 Dual Payment Authorization
+### 10.13.9 Dual Payment Authorization
 
 The association should establish dual payment authorization procedures consistent with the banking authority and financial control requirements established in Chapter 5.
 
@@ -6482,7 +6482,7 @@ Dual authorization should represent independent verification rather than the aut
 
 The association should prohibit blank signed checks, shared banking credentials, unrestricted signature stamps, and other practices that undermine meaningful financial oversight.
 
-### 6.13.10 Invoice Discrepancies and Exception Management
+### 10.13.10 Invoice Discrepancies and Exception Management
 
 Invoice discrepancies occur when submitted charges do not correspond to contractual pricing, authorized purchases, verified service delivery, or other established financial requirements.
 
@@ -6532,7 +6532,7 @@ The existence of a discrepancy should not automatically be interpreted as eviden
 
 Administrative errors should be distinguished from recurring irregularities and verified intentional wrongdoing.
 
-### 6.13.11 Disputed Invoices and Partial Payments
+### 10.13.11 Disputed Invoices and Partial Payments
 
 A disputed invoice may contain both legitimate contractual charges and amounts requiring further review.
 
@@ -6559,7 +6559,7 @@ Material payment disputes, construction payment obligations, lien-related concer
 
 The objective is to resolve legitimate discrepancies without unnecessarily damaging vendor relationships or exposing the association to avoidable contractual liability.
 
-### 6.13.12 Timely Payment and Vendor Relationships
+### 10.13.12 Timely Payment and Vendor Relationships
 
 Timely payment is an essential component of responsible contract administration.
 
@@ -6600,7 +6600,7 @@ Invoices requiring additional verification should remain actively monitored rath
 
 **The association should pay legitimate obligations on time, not merely when it becomes administratively convenient to do so.**
 
-### 6.13.13 Accounts Payable Aging and Outstanding Obligations
+### 10.13.13 Accounts Payable Aging and Outstanding Obligations
 
 The association should maintain an Accounts Payable Aging Report identifying unpaid invoices, approaching payment deadlines, overdue obligations, disputed amounts, and anticipated cash requirements.
 
@@ -6634,7 +6634,7 @@ Accounts payable reporting should distinguish between invoices awaiting routine 
 
 The absence of an issued payment does not necessarily indicate that the association has avoided an expense or eliminated a contractual obligation.
 
-### 6.13.14 Batch Payments and Accounting Period Integrity
+### 10.13.14 Batch Payments and Accounting Period Integrity
 
 Associations may process multiple vendor payments through scheduled payment batches to improve administrative efficiency and reduce transaction costs.
 
@@ -6677,7 +6677,7 @@ Under accrual-based accounting, expenses and liabilities should generally be rec
 
 **Delaying payment does not eliminate the underlying financial obligation.**
 
-### 6.13.15 Budget Variance and Expense Recognition
+### 10.13.15 Budget Variance and Expense Recognition
 
 Invoice administration should support accurate and timely financial reporting.
 
@@ -6714,7 +6714,7 @@ A favorable cash position resulting from unpaid vendor invoices should not be pr
 
 Likewise, a large payment batch should not automatically be interpreted as an increase in the underlying cost of services.
 
-### 6.13.16 Duplicate Invoice and Payment Prevention
+### 10.13.16 Duplicate Invoice and Payment Prevention
 
 Duplicate payments may occur when invoices are submitted repeatedly, entered into multiple systems, included in different payment batches, or paid through more than one financial account.
 
@@ -6741,7 +6741,7 @@ The association should investigate potential duplicates before authorizing payme
 
 When a duplicate payment has occurred, the association should document the circumstances, request an appropriate refund or credit, reconcile the financial records, and evaluate corrective controls.
 
-### 6.13.17 Vendor Master Record and Payment Information Controls
+### 10.13.17 Vendor Master Record and Payment Information Controls
 
 The association should maintain an approved Vendor Master Register containing verified business and payment information for authorized contractors and suppliers.
 
@@ -6767,7 +6767,7 @@ Sensitive banking and taxpayer identification information should be protected th
 
 Changes to vendor master records should receive independent review, particularly when they affect payment destinations.
 
-### 6.13.18 Fraud Prevention and Payment Redirection
+### 10.13.18 Fraud Prevention and Payment Redirection
 
 Invoice fraud and payment redirection schemes may involve fraudulent invoices, impersonated vendors, unauthorized banking changes, compromised email accounts, or misleading requests for expedited payment.
 
@@ -6800,7 +6800,7 @@ The association should not rely exclusively on telephone numbers, email addresse
 
 Suspected fraudulent transactions should be reported promptly to the association's financial institution and other appropriate parties.
 
-### 6.13.19 Authorized Payment Methods
+### 10.13.19 Authorized Payment Methods
 
 The association should establish approved payment methods that balance operational convenience, transaction security, financial accountability, and administrative cost.
 
@@ -6822,7 +6822,7 @@ The association should evaluate transaction fees, payment processing costs, frau
 
 Financial convenience should not override appropriate approval controls.
 
-### 6.13.20 Automatic Payments and Recurring Withdrawals
+### 10.13.20 Automatic Payments and Recurring Withdrawals
 
 Automatic payments may be appropriate for utilities, insurance premiums, technology subscriptions, recurring contracts, and other predictable financial obligations.
 
@@ -6849,7 +6849,7 @@ When contracts expire or services are terminated, associated automatic payment a
 
 An automatic withdrawal is a payment mechanism, not an exemption from invoice verification or financial accountability.
 
-### 6.13.21 Credit Card Purchases and Financial Incentives
+### 10.13.21 Credit Card Purchases and Financial Incentives
 
 Association credit cards may provide operational convenience for routine purchases, authorized supplies, and certain emergency expenditures.
 
@@ -6882,7 +6882,7 @@ For example, a payment method offering a reward should not be selected when asso
 
 **The purpose of association purchasing is to obtain necessary goods and services, not to maximize rewards for the individual processing the transaction.**
 
-### 6.13.22 Advance Payments, Deposits, and Retainage
+### 10.13.22 Advance Payments, Deposits, and Retainage
 
 Certain contractual arrangements may require payment before final delivery or satisfactory completion.
 
@@ -6908,7 +6908,7 @@ Significant construction-related payments may require additional safeguards invo
 
 The association should obtain professional guidance when advance payments, construction obligations, or potential lien exposure create material financial risks.
 
-### 6.13.23 Refunds, Credits, and Financial Recoveries
+### 10.13.23 Refunds, Credits, and Financial Recoveries
 
 The association should maintain visibility into financial amounts owed back to the association by vendors, contractors, insurers, and other service providers.
 
@@ -6948,7 +6948,7 @@ Outstanding recoveries should not be ignored merely because the original payment
 
 Material unresolved recoveries should be included in board financial reporting.
 
-### 6.13.24 Payment Approval Documentation
+### 10.13.24 Payment Approval Documentation
 
 Every significant association payment should have sufficient documentation to establish that the transaction was appropriately reviewed and authorized.
 
@@ -6981,7 +6981,7 @@ An approval should not automatically remain valid after a material change to the
 
 Material changes should receive renewed review and authorization.
 
-### 6.13.25 Bank Reconciliation and Independent Financial Review
+### 10.13.25 Bank Reconciliation and Independent Financial Review
 
 Payment authorization establishes approval to release association funds. Bank reconciliation establishes whether the resulting financial transaction actually occurred and was accurately recorded.
 
@@ -7008,7 +7008,7 @@ Bank reconciliation should not consist solely of confirming that the ending bala
 
 It should establish that individual transactions were legitimate, authorized, accurately recorded, and properly supported.
 
-### 6.13.26 Invoice and Payment Audit Trail
+### 10.13.26 Invoice and Payment Audit Trail
 
 The association should maintain a complete financial audit trail allowing authorized reviewers and successor boards to reconstruct significant expenditures.
 
@@ -7039,7 +7039,7 @@ However, every expenditure should have sufficient supporting information to esta
 
 Financial records should remain under association control rather than being distributed exclusively among personal accounts, individual directors, management companies, or contractors.
 
-### 6.13.27 Accounts Payable Performance Measurement
+### 10.13.27 Accounts Payable Performance Measurement
 
 The association should establish measurable performance indicators to evaluate the accuracy, timeliness, and effectiveness of its accounts payable procedures.
 
@@ -7069,7 +7069,7 @@ The association should avoid performance targets that encourage premature invoic
 
 The objective is to improve financial accuracy and processing reliability without compromising internal controls.
 
-### 6.13.28 Board Reporting and Financial Oversight
+### 10.13.28 Board Reporting and Financial Oversight
 
 The board should receive periodic accounts payable reporting sufficient to evaluate contractual obligations, outstanding liabilities, cash requirements, payment performance, and emerging financial risks.
 
@@ -7100,7 +7100,7 @@ Material financial developments should be communicated promptly rather than defe
 
 Examples may include insufficient operating cash, significant overdue obligations, suspected fraudulent payments, unexpected vendor charges, or unauthorized financial transactions.
 
-### 6.13.29 Homeowner Financial Transparency
+### 10.13.29 Homeowner Financial Transparency
 
 Homeowners collectively fund association operations and should receive meaningful information concerning association expenditures, outstanding obligations, and financial performance.
 
@@ -7127,7 +7127,7 @@ Invoices and supporting financial documentation should be retained and made avai
 
 Financial reporting should not be structured in a manner that prevents homeowners from understanding material expenditures or independently evaluating association financial performance.
 
-### 6.13.30 Digital Invoice and Payment Management
+### 10.13.30 Digital Invoice and Payment Management
 
 The association should maintain its invoice verification and payment authorization procedures within a centralized, association-controlled financial administration system.
 
@@ -7165,7 +7165,7 @@ The association should retain administrative control over financial records rega
 
 No financial system should become the exclusive property of an individual administrator when it contains essential association financial information.
 
-### 6.13.31 Artificial Intelligence and Financial Verification
+### 10.13.31 Artificial Intelligence and Financial Verification
 
 Artificial intelligence may assist authorized association representatives with invoice processing, financial analysis, document retrieval, and identification of potential financial irregularities.
 
@@ -7204,7 +7204,7 @@ Artificial intelligence should not independently:
 
 Artificial intelligence should function as a financial decision-support and verification resource rather than an independent financial authority.
 
-### 6.13.32 Invoice Verification and Payment Authorization Checklist
+### 10.13.32 Invoice Verification and Payment Authorization Checklist
 
 Before authorizing a significant vendor payment, the association should complete the following verification process:
 
@@ -7272,7 +7272,7 @@ Before authorizing a significant vendor payment, the association should complete
 
 ☐ Include material financial obligations and exceptions in board reporting
 
-### 6.13.33 Monthly Accounts Payable Review
+### 10.13.33 Monthly Accounts Payable Review
 
 As part of its monthly financial administration responsibilities, the association should conduct a structured review of accounts payable and payment controls.
 
@@ -7326,7 +7326,7 @@ As part of its monthly financial administration responsibilities, the associatio
 
 The monthly review should ensure that financial obligations remain visible, authorized payments are accurately recorded, and unresolved discrepancies receive appropriate attention.
 
-### 6.13.34 Invoice Verification and Payment Authorization Summary
+### 10.13.34 Invoice Verification and Payment Authorization Summary
 
 Effective invoice verification and payment authorization protect association assets by connecting purchasing decisions, contractual obligations, service delivery, financial approvals, and banking activity into a single independently verifiable process.
 
@@ -7357,7 +7357,7 @@ The objective is not simply to prevent money from leaving the association's acco
 
 **Every association payment should have a documented purpose, established authority, verified financial obligation, independent approval, and permanent audit trail. The association's responsibility is not merely to control spending, but to pay legitimate obligations accurately, transparently, and on time.**
 
-## 6.14 Emergency Maintenance and Property Damage
+## 10.14 Emergency Maintenance and Property Damage
 
 Emergency maintenance and property damage management are essential components of an association's operational preparedness and risk management framework. Unexpected events may require immediate decisions to protect residents, preserve property, prevent further deterioration, restore essential services, and limit financial exposure.
 
@@ -7369,7 +7369,7 @@ The association should distinguish between emergency response, property damage i
 
 The objective is to establish a coordinated emergency management system that allows the association to respond promptly without sacrificing financial accountability, homeowner property rights, contractual protections, or institutional knowledge.
 
-### 6.14.1 Emergency Management Principles
+### 10.14.1 Emergency Management Principles
 
 The association should establish its emergency maintenance and property damage management procedures around the following principles:
 
@@ -7388,7 +7388,7 @@ The association should establish its emergency maintenance and property damage m
 
 Emergency management should protect the association from immediate harm without creating unrestricted authority to spend association funds or permanently alter property.
 
-### 6.14.2 Emergency Classification
+### 10.14.2 Emergency Classification
 
 Not every unexpected maintenance requirement constitutes an emergency. The association should establish consistent criteria for determining whether expedited emergency procedures are appropriate.
 
@@ -7408,7 +7408,7 @@ Emergency classification should be consistent with the maintenance prioritizatio
 
 An inconvenience, contractor scheduling opportunity, administrative delay, or previously known maintenance deficiency does not independently establish emergency authority.
 
-### 6.14.3 Emergency Preparedness Plan
+### 10.14.3 Emergency Preparedness Plan
 
 The association should maintain a written Emergency Preparedness and Response Plan identifying procedures for responding to foreseeable emergency conditions.
 
@@ -7435,7 +7435,7 @@ Emergency plans should address seasonal conditions relevant to the association's
 
 For Minnesota associations, preparedness should account for severe winter weather, freezing temperatures, spring thaw, flooding, thunderstorms, high winds, hail, and fallen vegetation.
 
-### 6.14.4 Emergency Authority and Decision-Making
+### 10.14.4 Emergency Authority and Decision-Making
 
 The association should establish a clearly defined emergency authorization structure that identifies who may initiate emergency services when ordinary approval procedures are impracticable.
 
@@ -7459,7 +7459,7 @@ The association should identify backup decision-makers and establish escalation 
 
 Individual homeowners should not be expected to obtain board authorization before contacting public emergency services when immediate assistance is necessary.
 
-### 6.14.5 Emergency Spending Authority
+### 10.14.5 Emergency Spending Authority
 
 Emergency spending authority should establish reasonable financial limitations while allowing authorized representatives to respond promptly to significant threats.
 
@@ -7484,7 +7484,7 @@ Emergency purchasing authority should be limited to the actions reasonably neces
 
 Where circumstances require expenditure beyond ordinary delegated authority, the association should obtain additional approval as promptly as reasonably possible and document the circumstances requiring the expenditure.
 
-### 6.14.6 Approved Emergency Contractors
+### 10.14.6 Approved Emergency Contractors
 
 The association should maintain a current list of qualified contractors capable of responding to anticipated emergency conditions.
 
@@ -7524,7 +7524,7 @@ Emergency contractors should receive the same appropriate qualification and insu
 
 Where an unfamiliar contractor must be engaged during an emergency, the association should perform reasonable verification consistent with the urgency and circumstances of the incident.
 
-### 6.14.7 Emergency Response Lifecycle
+### 10.14.7 Emergency Response Lifecycle
 
 Emergency incidents should progress through a coordinated operational lifecycle that distinguishes immediate response from subsequent restoration and administrative review.
 
@@ -7551,7 +7551,7 @@ The association should avoid treating the immediate stabilization of an emergenc
 
 Property damage, insurance claims, financial obligations, and permanent restoration activities may remain outstanding after the immediate hazard has been addressed.
 
-### 6.14.8 Emergency Stabilization Versus Permanent Restoration
+### 10.14.8 Emergency Stabilization Versus Permanent Restoration
 
 Emergency stabilization and permanent restoration serve different operational purposes and may require different authorization procedures.
 
@@ -7574,7 +7574,7 @@ Once ordinary procurement and approval procedures become reasonably practicable,
 
 **Emergency authority exists to prevent additional harm, not to create unrestricted authority for permanent property changes or financial commitments.**
 
-### 6.14.9 Property Damage Classification
+### 10.14.9 Property Damage Classification
 
 Property damage may arise from weather events, infrastructure failures, contractor activities, homeowner actions, unauthorized maintenance, accidents, or other circumstances.
 
@@ -7599,7 +7599,7 @@ Damage classification should not be treated as a final determination of legal li
 
 The association should distinguish observed conditions from allegations, preliminary findings, professional assessments, and legally established responsibility.
 
-### 6.14.10 Emergency and Property Damage Incident Register
+### 10.14.10 Emergency and Property Damage Incident Register
 
 Every significant emergency event or property damage incident should receive a unique identification number and a permanent association record.
 
@@ -7639,7 +7639,7 @@ Incident records should preserve the original information and subsequent finding
 
 Corrections or additions should remain traceable through appropriate change histories.
 
-### 6.14.11 Evidence Preservation and Photographic Documentation
+### 10.14.11 Evidence Preservation and Photographic Documentation
 
 Evidence preservation is essential when emergency conditions, contractor activities, insurance claims, or property damage may result in financial or legal disputes.
 
@@ -7688,7 +7688,7 @@ The association should preserve relevant electronic metadata where reasonably pr
 
 Evidence preservation should never delay necessary life safety intervention or reasonable measures to prevent additional property damage.
 
-### 6.14.12 Preexisting Conditions and Baseline Documentation
+### 10.14.12 Preexisting Conditions and Baseline Documentation
 
 Determining whether damage resulted from a particular incident may require comparison with the property's previous condition.
 
@@ -7711,7 +7711,7 @@ Without adequate baseline documentation, the association may encounter difficult
 
 Preseason landscaping and winter maintenance inspections may provide particularly useful records for evaluating contractor-related property damage.
 
-### 6.14.13 Contractor-Caused Property Damage
+### 10.14.13 Contractor-Caused Property Damage
 
 Contractors performing association services may inadvertently or improperly damage common property, homeowner-owned property, landscaping, buildings, vehicles, or other improvements.
 
@@ -7759,7 +7759,7 @@ This does not automatically establish that the association is legally liable for
 
 Responsibility should be evaluated according to the facts, governing documents, contractual provisions, insurance arrangements, and applicable law.
 
-### 6.14.14 Unauthorized Property Alterations and Removals
+### 10.14.14 Unauthorized Property Alterations and Removals
 
 Unauthorized property alterations may create significant financial, operational, and legal exposure, particularly when established landscaping, architectural improvements, or individually owned property are permanently modified or removed.
 
@@ -7802,7 +7802,7 @@ A replacement planting or physical repair may not fully restore the original fun
 
 Professional valuation or specialized legal guidance may be necessary when established vegetation or other significant property improvements have been damaged or permanently removed.
 
-### 6.14.15 Property Ownership and Financial Responsibility
+### 10.14.15 Property Ownership and Financial Responsibility
 
 Property ownership, maintenance responsibility, insurance responsibility, and legal liability are separate considerations.
 
@@ -7823,7 +7823,7 @@ The association should evaluate each responsibility independently using applicab
 
 A preliminary decision concerning maintenance responsibility should not automatically be treated as a final determination of financial liability.
 
-### 6.14.16 Homeowner Property Damage Reporting
+### 10.14.16 Homeowner Property Damage Reporting
 
 Homeowners should have a clearly identified method for reporting property damage potentially associated with association maintenance, contractors, infrastructure failures, or other community operations.
 
@@ -7855,7 +7855,7 @@ Homeowners should not be required to establish final legal liability before the 
 
 The association should distinguish acknowledgment of a reported incident from an admission of legal or financial responsibility.
 
-### 6.14.17 Insurance Notification and Claim Coordination
+### 10.14.17 Insurance Notification and Claim Coordination
 
 The association should maintain established procedures for notifying insurance professionals of incidents that may involve covered losses, third-party liability, property damage, or other insured risks.
 
@@ -7882,7 +7882,7 @@ The association should not assume that every reported incident is covered or tha
 
 Significant incidents should receive appropriate professional guidance concerning notice requirements, evidence preservation, mitigation obligations, and potential recovery rights.
 
-### 6.14.18 Insurance Claim Register
+### 10.14.18 Insurance Claim Register
 
 The association should maintain a centralized Insurance Claim Register connected to its Incident Register and financial records.
 
@@ -7914,7 +7914,7 @@ Anticipated insurance recoveries should not automatically be treated as guarante
 
 Financial reporting should accurately reflect outstanding restoration obligations and applicable accounting treatment.
 
-### 6.14.19 Damage Assessment and Restoration Planning
+### 10.14.19 Damage Assessment and Restoration Planning
 
 Following stabilization, the association should evaluate the extent of damage and establish an appropriate restoration plan.
 
@@ -7941,7 +7941,7 @@ The association should distinguish between restoring damaged property and using 
 
 Where proposed restoration materially differs from the property's previous condition, the association should obtain appropriate authorization and evaluate the additional financial and legal implications.
 
-### 6.14.20 Restoration of Trees, Shrubs, and Natural Assets
+### 10.14.20 Restoration of Trees, Shrubs, and Natural Assets
 
 Damage to established vegetation may require specialized assessment because mature landscaping cannot always be restored through ordinary replacement.
 
@@ -7972,7 +7972,7 @@ Restoration agreements should identify the specific work to be performed, replac
 
 Where physical restoration cannot reasonably reproduce the previous condition, the association should evaluate available alternatives with affected parties and appropriate professional advisers.
 
-### 6.14.21 Contractor Insurance and Financial Recovery
+### 10.14.21 Contractor Insurance and Financial Recovery
 
 When contractor activities potentially result in property damage, the association should evaluate available contractual remedies, insurance coverage, and other lawful recovery opportunities.
 
@@ -8000,7 +8000,7 @@ The association should avoid making unauthorized promises concerning reimburseme
 
 Material claims should be coordinated with appropriate insurance professionals and legal counsel, particularly when multiple insurance policies or potentially responsible parties are involved.
 
-### 6.14.22 Deductibles and Allocation of Uninsured Costs
+### 10.14.22 Deductibles and Allocation of Uninsured Costs
 
 Insurance coverage may include deductibles, exclusions, limitations, or other conditions that leave portions of a loss uninsured.
 
@@ -8027,7 +8027,7 @@ For example, the association may need to fund an authorized emergency stabilizat
 
 Initial payment does not independently establish final legal responsibility.
 
-### 6.14.23 Emergency Financial Administration
+### 10.14.23 Emergency Financial Administration
 
 Emergency expenditures should remain integrated with the financial administration controls established in Chapters 4 and 5 and the invoice verification procedures established in Section 6.13.
 
@@ -8070,7 +8070,7 @@ This example illustrates operational financial analysis rather than a prescribed
 
 Anticipated recoveries that have not been received should remain separately disclosed.
 
-### 6.14.24 Emergency Invoice Verification
+### 10.14.24 Emergency Invoice Verification
 
 Emergency circumstances may require expedited authorization, but they should not eliminate subsequent invoice verification.
 
@@ -8098,7 +8098,7 @@ Contractors should not receive unrestricted authority to expand billable activit
 
 Properly supported emergency invoices should be processed according to applicable contractual payment terms.
 
-### 6.14.25 Homeowner Communication During Emergencies
+### 10.14.25 Homeowner Communication During Emergencies
 
 Emergency communication should provide homeowners with timely, factual, and useful information concerning conditions affecting safety, property, accessibility, and association services.
 
@@ -8125,7 +8125,7 @@ Confidential homeowner information should remain protected.
 
 Significant developments affecting individual properties should be communicated directly to affected homeowners where appropriate.
 
-### 6.14.26 Incident Investigation and Responsibility Determination
+### 10.14.26 Incident Investigation and Responsibility Determination
 
 Significant property damage incidents should receive an objective investigation sufficient to establish relevant facts and identify appropriate corrective actions.
 
@@ -8152,7 +8152,7 @@ Investigation findings should remain factual, professionally documented, and sup
 
 The association should distinguish administrative findings from legally binding determinations of fault or liability.
 
-### 6.14.27 Property Damage Disputes and Legal Review
+### 10.14.27 Property Damage Disputes and Legal Review
 
 Property damage disputes may arise concerning ownership, maintenance authority, contractor responsibility, insurance coverage, restoration requirements, or financial reimbursement.
 
@@ -8192,7 +8192,7 @@ The association should avoid prematurely admitting or denying liability without 
 
 Legal consultation should protect the association's legitimate interests while supporting fair and responsible consideration of affected homeowners.
 
-### 6.14.28 Minnesota Legal and Regulatory Considerations
+### 10.14.28 Minnesota Legal and Regulatory Considerations
 
 Minnesota associations should administer emergency maintenance and property damage incidents in accordance with applicable governing documents, contractual obligations, insurance requirements, and relevant statutes.
 
@@ -8217,7 +8217,7 @@ The association should verify current statutory requirements before relying upon
 
 Emergency operating procedures recommended in this handbook should not be interpreted as independently establishing legal authority beyond that provided by applicable law and governing documents.
 
-### 6.14.29 Root Cause Analysis and Incident Prevention
+### 10.14.29 Root Cause Analysis and Incident Prevention
 
 Emergency incidents and property damage should provide opportunities for operational improvement.
 
@@ -8246,7 +8246,7 @@ Corrective actions should address both the immediate property condition and the 
 
 The association should verify that corrective measures remain effective over time.
 
-### 6.14.30 Emergency and Property Damage Performance Indicators
+### 10.14.30 Emergency and Property Damage Performance Indicators
 
 The association may establish measurable performance indicators to evaluate emergency preparedness, response effectiveness, property protection, and financial recovery.
 
@@ -8273,7 +8273,7 @@ Performance indicators should be interpreted according to the severity and compl
 
 The association should avoid performance targets that encourage premature incident closure, inadequate investigation, delayed emergency reporting, or inappropriate denial of legitimate property damage concerns.
 
-### 6.14.31 Board Reporting and Emergency Oversight
+### 10.14.31 Board Reporting and Emergency Oversight
 
 The board should receive periodic reporting concerning emergency incidents, property damage, insurance claims, restoration activities, and associated financial exposure.
 
@@ -8301,7 +8301,7 @@ Significant emergencies, material property damage, potential legal exposure, and
 
 Board oversight should ensure that unresolved incidents receive appropriate attention and are not forgotten following contractor replacement, management transitions, or changes in board membership.
 
-### 6.14.32 Digital Incident and Emergency Management
+### 10.14.32 Digital Incident and Emergency Management
 
 The association should maintain emergency and property damage records within a centralized, association-controlled digital system.
 
@@ -8338,7 +8338,7 @@ The association should maintain appropriate alternative access arrangements for 
 
 Incident information should remain under association control regardless of changes in board membership, management companies, contractors, insurance representatives, or technology providers.
 
-### 6.14.33 Artificial Intelligence and Incident Analysis
+### 10.14.33 Artificial Intelligence and Incident Analysis
 
 Artificial intelligence may assist authorized association representatives in organizing incident information, retrieving historical records, identifying relevant contractual provisions, and evaluating recurring operational problems.
 
@@ -8377,7 +8377,7 @@ AI-assisted timeline reconstruction should clearly distinguish documented dates,
 
 Artificial intelligence should function as a documentation, analytical, and decision-support resource rather than an independent emergency management or legal authority.
 
-### 6.14.34 Immediate Emergency Response Checklist
+### 10.14.34 Immediate Emergency Response Checklist
 
 When a significant emergency occurs, authorized association representatives should complete the following activities as circumstances permit:
 
@@ -8425,7 +8425,7 @@ When a significant emergency occurs, authorized association representatives shou
 
 Life safety and reasonable prevention of additional property damage should take priority over completing administrative documentation during the immediate emergency response.
 
-### 6.14.35 Property Damage Investigation and Restoration Checklist
+### 10.14.35 Property Damage Investigation and Restoration Checklist
 
 Following stabilization or receipt of a significant property damage report, the association should complete an appropriate investigation and restoration review.
 
@@ -8503,7 +8503,7 @@ Following stabilization or receipt of a significant property damage report, the 
 
 ☐ Preserve the complete incident record
 
-### 6.14.36 Annual Emergency Preparedness and Property Damage Review
+### 10.14.36 Annual Emergency Preparedness and Property Damage Review
 
 The association should conduct an annual review of its emergency preparedness and property damage management program.
 
@@ -8575,7 +8575,7 @@ The review should occur before approving the subsequent operating budget and ren
 
 The annual review should identify opportunities to reduce emergency frequency, improve contractor accountability, strengthen property protection, and limit avoidable financial exposure.
 
-### 6.14.37 Emergency Maintenance and Property Damage Summary
+### 10.14.37 Emergency Maintenance and Property Damage Summary
 
 Effective emergency maintenance and property damage management requires more than responding to unexpected events. It requires a structured operational framework that establishes emergency authority, protects residents and property, controls expenditures, preserves evidence, coordinates insurance coverage, and ensures appropriate restoration.
 
@@ -8611,7 +8611,7 @@ The objective is not merely to end an emergency or close an incident report. It 
 
 **An emergency may justify expedited action, but it does not eliminate accountability. The association must protect what is endangered, document what occurred, investigate what was damaged, restore what can reasonably be restored, and learn from the event to prevent future harm.**
 
-## 6.15 Digital Records and Institutional Knowledge
+## 10.15 Digital Records and Institutional Knowledge
 
 Digital records and institutional knowledge form the informational foundation of a sustainable self-managed homeowners association. Effective property and vendor management depends not only on the ability to perform maintenance and administer contracts, but also on the ability to preserve, retrieve, verify, and transfer the information supporting those activities.
 
@@ -8621,7 +8621,7 @@ The association should maintain a centralized, searchable, secure, and associati
 
 The objective is to transform accumulated association records into usable institutional knowledge that supports informed decision-making, consistent homeowner treatment, operational efficiency, financial accountability, and long-term organizational continuity.
 
-### 6.15.1 Digital Records Management Principles
+### 10.15.1 Digital Records Management Principles
 
 The association should establish its digital records management framework around the following principles:
 
@@ -8639,7 +8639,7 @@ The association should establish its digital records management framework around
 
 A digital archive should serve as an active operational resource rather than merely a collection of accumulated documents.
 
-### 6.15.2 Records Management and Institutional Knowledge
+### 10.15.2 Records Management and Institutional Knowledge
 
 Records management and institutional knowledge represent related but distinct organizational capabilities.
 
@@ -8660,7 +8660,7 @@ For example, a previous board may have approved a particular landscaping replace
 
 The association should preserve both the decision and the reasoning supporting it.
 
-### 6.15.3 Centralized Association Digital Archive
+### 10.15.3 Centralized Association Digital Archive
 
 The association should maintain a centralized Digital Records Archive containing operational, financial, contractual, and property management documentation.
 
@@ -8687,7 +8687,7 @@ The archive should remain under association control and should not depend exclus
 
 The archive should provide a consistent organizational structure that allows information to be retrieved without requiring prior knowledge of who originally created or maintained the record.
 
-### 6.15.4 Digital Records Classification
+### 10.15.4 Digital Records Classification
 
 Association records should be classified according to their operational purpose, sensitivity, ownership, retention requirements, and relationship to other association activities.
 
@@ -8715,7 +8715,7 @@ These classifications are illustrative and may be adjusted to accommodate the as
 
 Record classifications should remain consistent across administrative systems wherever reasonably practicable.
 
-### 6.15.5 Unique Record Identification
+### 10.15.5 Unique Record Identification
 
 Significant association records should receive unique identifiers that remain associated with those records throughout their operational lives.
 
@@ -8741,7 +8741,7 @@ For example, a landscaping invoice may be associated with a vendor record, an ex
 
 These relationships should remain traceable through the digital archive.
 
-### 6.15.6 Document Metadata and Indexing
+### 10.15.6 Document Metadata and Indexing
 
 Metadata is structured information describing the characteristics, origin, classification, and operational relationships of a record.
 
@@ -8776,7 +8776,7 @@ Metadata should distinguish verified information from estimated, incomplete, or 
 
 A document should remain discoverable even when its original filename does not clearly describe its contents.
 
-### 6.15.7 Document Naming Conventions
+### 10.15.7 Document Naming Conventions
 
 The association should establish standardized document naming conventions that support consistent identification and retrieval.
 
@@ -8801,7 +8801,7 @@ Document management systems may automatically generate identifiers and metadata 
 
 The original filename and source information should be preserved where necessary for historical or evidentiary purposes.
 
-### 6.15.8 Relational Records Management
+### 10.15.8 Relational Records Management
 
 Traditional document storage systems often organize information into separate folders based on department, year, vendor, or document type. Although folder structures are useful, association operations frequently require relationships among multiple categories of information.
 
@@ -8837,7 +8837,7 @@ The association should avoid unnecessarily duplicating documents merely because 
 
 A single authoritative record may be referenced from several locations within the digital system.
 
-### 6.15.9 Property-Level Historical Records
+### 10.15.9 Property-Level Historical Records
 
 The association should maintain a searchable operational history for individual properties and significant common-area assets where appropriate.
 
@@ -8869,7 +8869,7 @@ Personal information belonging to previous homeowners should remain subject to a
 
 The association should not unnecessarily erase property history merely because ownership has transferred.
 
-### 6.15.10 Vendor Historical Records
+### 10.15.10 Vendor Historical Records
 
 Each significant vendor should have a centralized operational history supporting procurement, contract administration, performance monitoring, financial analysis, and transition planning.
 
@@ -8894,7 +8894,7 @@ The association should distinguish verified contractual deficiencies from unreso
 
 A vendor's historical record should support informed future evaluations without automatically creating permanent exclusion based on a previous disagreement or corrected deficiency.
 
-### 6.15.11 Preservation of Architectural Approvals
+### 10.15.11 Preservation of Architectural Approvals
 
 Architectural approvals represent significant institutional records because they may establish conditions applicable to homeowner-installed improvements, landscaping, exterior modifications, and property maintenance.
 
@@ -8927,7 +8927,7 @@ Changes in directors, management companies, or contractors should not result in 
 
 The continuing legal effect of an approval should be evaluated according to its terms, applicable governing documents, and law.
 
-### 6.15.12 Historical Decisions and Organizational Precedent
+### 10.15.12 Historical Decisions and Organizational Precedent
 
 Historical association decisions can provide valuable context when evaluating comparable homeowner requests, vendor disputes, maintenance responsibilities, or operational concerns.
 
@@ -8966,7 +8966,7 @@ However, it may provide relevant context when evaluating a subsequent incident i
 
 **Institutional knowledge should promote consistency without perpetuating historical errors or converting individual exceptions into unauthorized association policy.**
 
-### 6.15.13 Decision Documentation and Rationale
+### 10.15.13 Decision Documentation and Rationale
 
 Preserving a final decision without preserving its supporting rationale may leave successor boards unable to understand why the decision was made.
 
@@ -8996,7 +8996,7 @@ Routine maintenance may require only a work order and supporting authorization, 
 
 The association should preserve the basis for decisions rather than attempt to reconstruct their justification after a disagreement arises.
 
-### 6.15.14 Authoritative Records and Source Reliability
+### 10.15.14 Authoritative Records and Source Reliability
 
 Not all association information carries the same evidentiary or governance significance.
 
@@ -9022,7 +9022,7 @@ The relative significance of records depends on the matter being evaluated. For 
 
 When records conflict, the association should identify the discrepancy and evaluate the applicable authority rather than silently selecting whichever record supports a preferred outcome.
 
-### 6.15.15 Document Version Control
+### 10.15.15 Document Version Control
 
 Document version control ensures that authorized individuals can distinguish current operational requirements from outdated, draft, or superseded information.
 
@@ -9057,7 +9057,7 @@ Executed contracts, approved architectural applications, finalized financial rec
 
 When a correction or amendment is necessary, the original record should remain available with the subsequent authorized modification.
 
-### 6.15.16 Official Communications and Correspondence
+### 10.15.16 Official Communications and Correspondence
 
 Material association communications should be preserved within the appropriate operational record.
 
@@ -9085,7 +9085,7 @@ When material association business is conducted through personal communication c
 
 Informal communications should not substitute for legally required meeting procedures, formal approvals, or authorized contractual decisions.
 
-### 6.15.17 Photographic and Visual Documentation
+### 10.15.17 Photographic and Visual Documentation
 
 Photographs, maps, diagrams, and other visual records provide valuable evidence concerning property conditions, contractor performance, architectural improvements, and historical maintenance activities.
 
@@ -9110,7 +9110,7 @@ Annotated copies may be created to identify relevant conditions, provided the or
 
 Photographic documentation should respect homeowner privacy and should not involve unnecessary collection of unrelated personal information.
 
-### 6.15.18 Digital Records Access Classification
+### 10.15.18 Digital Records Access Classification
 
 The association should establish access classifications that protect confidential information while supporting lawful homeowner access and authorized operational responsibilities.
 
@@ -9134,7 +9134,7 @@ A document designated as internal or restricted may still be subject to applicab
 
 The association should review the legal basis for restrictions rather than treating administrative classification as a blanket exemption from disclosure.
 
-### 6.15.19 Records Visibility and Restricted Document Requests
+### 10.15.19 Records Visibility and Restricted Document Requests
 
 Document visibility and document content access are separate concepts.
 
@@ -9173,7 +9173,7 @@ The association should provide a meaningful explanation when access is denied or
 
 **Confidentiality should protect information that legitimately requires protection, not conceal the existence of ordinary association operations.**
 
-### 6.15.20 Role-Based Access Control
+### 10.15.20 Role-Based Access Control
 
 Role-Based Access Control (RBAC) assigns system permissions according to an individual's authorized association responsibilities.
 
@@ -9202,7 +9202,7 @@ System administrators should not receive unrestricted business authority solely 
 
 Access permissions should be reviewed periodically and whenever an individual's responsibilities change.
 
-### 6.15.21 Information Security and Authentication
+### 10.15.21 Information Security and Authentication
 
 Association information systems should incorporate appropriate security controls to reduce unauthorized access, accidental disclosure, data loss, and improper modification.
 
@@ -9235,7 +9235,7 @@ The association should maintain authorized recovery procedures so essential syst
 
 Detailed information security requirements are addressed in Chapter 9.
 
-### 6.15.22 Audit Trails and Administrative Accountability
+### 10.15.22 Audit Trails and Administrative Accountability
 
 An audit trail is a documented history of significant activities occurring within an information system.
 
@@ -9264,7 +9264,7 @@ Audit trail retention should be established according to operational risk, appli
 
 Audit trails should support legitimate association oversight rather than unnecessary monitoring of homeowners.
 
-### 6.15.23 Records Retention and Authorized Disposal
+### 10.15.23 Records Retention and Authorized Disposal
 
 The association should establish a written Records Retention Schedule identifying how long different categories of records should remain available.
 
@@ -9295,7 +9295,7 @@ Authorized disposal should follow a documented process identifying the records a
 
 Digital disposal should account for backup copies, archived systems, and applicable information security requirements.
 
-### 6.15.24 Legal Preservation and Litigation Holds
+### 10.15.24 Legal Preservation and Litigation Holds
 
 When litigation, insurance claims, contractual disputes, regulatory investigations, or other significant legal matters are pending or reasonably anticipated, the association may have obligations to preserve relevant information.
 
@@ -9328,7 +9328,7 @@ The association should not assume that routine retention policies permit destruc
 
 Management transitions, contract termination, software replacement, and changes in board membership should not interrupt applicable evidence preservation responsibilities.
 
-### 6.15.25 Digital Backups and Disaster Recovery
+### 10.15.25 Digital Backups and Disaster Recovery
 
 Digital records should be protected against accidental deletion, equipment failure, cybersecurity incidents, software defects, and loss of access to technology providers.
 
@@ -9358,7 +9358,7 @@ The association should periodically test restoration procedures rather than assu
 
 A backup is valuable only when the association can retrieve and use the preserved information.
 
-### 6.15.26 Data Portability and Technology Independence
+### 10.15.26 Data Portability and Technology Independence
 
 The association should retain the ability to transfer its records between technology platforms, management companies, administrative systems, and service providers.
 
@@ -9400,7 +9400,7 @@ A collection of disconnected PDF files may not provide the same operational valu
 
 **Association records should remain portable, usable, and accessible independently of the continued services of a particular management company or software provider.**
 
-### 6.15.27 Management Company and Vendor Records Transitions
+### 10.15.27 Management Company and Vendor Records Transitions
 
 When an association changes management companies, administrators, or significant service providers, it should establish a documented records transfer process.
 
@@ -9454,7 +9454,7 @@ The association should verify completeness, accessibility, historical coverage, 
 
 Detailed management transitions are addressed in Chapter 3.
 
-### 6.15.28 Institutional Knowledge Transfer and Succession
+### 10.15.28 Institutional Knowledge Transfer and Succession
 
 Institutional knowledge includes operational understanding that may not be fully captured within formal contracts, financial statements, or individual documents.
 
@@ -9494,7 +9494,7 @@ Informal knowledge should be verified and documented before being presented as e
 
 Detailed succession planning requirements are addressed in Chapter 12.
 
-### 6.15.29 Searchable Institutional Knowledge Systems
+### 10.15.29 Searchable Institutional Knowledge Systems
 
 A searchable institutional knowledge system enables authorized users to retrieve relevant information across contracts, maintenance records, financial documentation, architectural approvals, and governance history.
 
@@ -9522,7 +9522,7 @@ The system should provide access to supporting source records rather than presen
 
 Search results should respect applicable access permissions and should not reveal restricted information through document previews, snippets, or related metadata.
 
-### 6.15.30 Artificial Intelligence and Retrieval-Augmented Generation
+### 10.15.30 Artificial Intelligence and Retrieval-Augmented Generation
 
 Artificial intelligence may improve the association's ability to locate, organize, summarize, and analyze accumulated institutional knowledge.
 
@@ -9565,7 +9565,7 @@ However, retrieval accuracy depends on the completeness, organization, quality, 
 
 An AI system cannot reliably retrieve an association record that has not been preserved or made available within its authorized information environment.
 
-### 6.15.31 Source Citations and AI Traceability
+### 10.15.31 Source Citations and AI Traceability
 
 AI-generated responses concerning association operations should include sufficient source references to allow authorized users to independently verify the information.
 
@@ -9602,7 +9602,7 @@ This distinction is essential when historical records may be incomplete.
 
 **An AI-generated answer should provide a path to the source, not require the user to accept the answer on trust.**
 
-### 6.15.32 AI-Assisted Historical Decision Analysis
+### 10.15.32 AI-Assisted Historical Decision Analysis
 
 Artificial intelligence may assist authorized decision-makers in locating historical association decisions involving comparable maintenance requests, architectural applications, vendor disputes, and property responsibilities.
 
@@ -9631,7 +9631,7 @@ The AI system should assist in identifying these distinctions rather than genera
 
 Final responsibility for interpreting historical decisions remains with authorized association decision-makers.
 
-### 6.15.33 AI Information Containment and Confidentiality
+### 10.15.33 AI Information Containment and Confidentiality
 
 Artificial intelligence systems accessing association records should incorporate appropriate safeguards to prevent unauthorized disclosure of confidential information.
 
@@ -9664,7 +9664,7 @@ External AI service arrangements should be evaluated concerning data retention, 
 
 The association should not assume that information submitted to every external AI service receives equivalent privacy protection.
 
-### 6.15.34 AI-Assisted Redaction and Disclosure Review
+### 10.15.34 AI-Assisted Redaction and Disclosure Review
 
 Artificial intelligence may assist with identifying potentially sensitive information within association records.
 
@@ -9703,7 +9703,7 @@ Redacted documents should be verified before disclosure to ensure protected info
 
 AI-assisted redaction should not be used to unnecessarily conceal ordinary association expenditures, contractual terms, maintenance decisions, or governance records that homeowners are legally entitled to inspect.
 
-### 6.15.35 Limitations on Autonomous AI Authority
+### 10.15.35 Limitations on Autonomous AI Authority
 
 Artificial intelligence should operate as a research, analytical, administrative, and decision-support resource.
 
@@ -9738,7 +9738,7 @@ Automation should remain distinguishable from the exercise of independent govern
 
 **Artificial intelligence may help explain what the association knows, but it should not independently determine what the association is authorized to do.**
 
-### 6.15.36 Digital Records Performance Measurement
+### 10.15.36 Digital Records Performance Measurement
 
 The association may establish measurable indicators to evaluate the completeness, accessibility, reliability, and security of its digital records management program.
 
@@ -9767,7 +9767,7 @@ A high document count does not necessarily indicate an effective records managem
 
 The association should measure whether information is complete, accurate, usable, appropriately protected, and retrievable when needed.
 
-### 6.15.37 Annual Digital Records and Institutional Knowledge Review
+### 10.15.37 Annual Digital Records and Institutional Knowledge Review
 
 The association should conduct an annual review of its digital records and institutional knowledge management practices.
 
@@ -9859,7 +9859,7 @@ The review should evaluate whether operational records remain complete, accessib
 
 The annual review should identify information management deficiencies before they result in lost records, unauthorized disclosures, inconsistent governance decisions, unnecessary legal expenses, or operational disruption.
 
-### 6.15.38 Digital Records and Institutional Knowledge Summary
+### 10.15.38 Digital Records and Institutional Knowledge Summary
 
 Effective digital records management requires more than scanning documents and storing files electronically. It requires a structured information environment that preserves original records, establishes relationships between operational activities, protects confidential information, supports authorized access, and transforms historical information into usable institutional knowledge.
 
@@ -9891,7 +9891,7 @@ The association should remain the custodian of its institutional knowledge regar
 
 **Board members change, contractors change, management companies change, and technology changes. The association remains. Its records, operational history, and institutional knowledge must remain accessible, protected, and transferable so that each generation of leadership can build upon the work of its predecessors rather than begin again.**
 
-## 6.16 Vendor Termination and Transition
+## 10.16 Vendor Termination and Transition
 
 Vendor termination and transition are essential components of effective contract administration and operational continuity. Although establishing productive, long-term vendor relationships can provide financial and operational benefits, the association must retain the ability to replace service providers when contractual performance, financial conditions, operational requirements, or strategic objectives warrant a change.
 
@@ -9901,7 +9901,7 @@ A successful vendor transition requires more than delivering a termination notic
 
 The objective is to ensure that the association remains operationally independent, financially protected, and capable of changing service providers without unnecessary disruption, loss of information, or abandonment of unresolved contractual obligations.
 
-### 6.16.1 Vendor Termination and Transition Principles
+### 10.16.1 Vendor Termination and Transition Principles
 
 The association should establish its vendor termination and transition procedures around the following principles:
 
@@ -9919,7 +9919,7 @@ The association should establish its vendor termination and transition procedure
 
 The association should maintain the ability to replace contractors without becoming unnecessarily dependent upon their continued cooperation or administrative systems.
 
-### 6.16.2 Reasons for Vendor Termination or Nonrenewal
+### 10.16.2 Reasons for Vendor Termination or Nonrenewal
 
 Vendor relationships may conclude for numerous legitimate operational, financial, contractual, or strategic reasons.
 
@@ -9946,7 +9946,7 @@ The existence of a legitimate operational reason to replace a contractor does no
 
 The association should distinguish between its desire to discontinue a service relationship and its legal or contractual authority to do so.
 
-### 6.16.3 Types of Contract Termination
+### 10.16.3 Types of Contract Termination
 
 Contract termination may occur through several mechanisms, each involving different contractual requirements and financial consequences.
 
@@ -9969,7 +9969,7 @@ For example, a decision not to renew an expiring landscaping contract does not n
 
 Likewise, dissatisfaction with contractor performance does not independently establish the right to terminate a contract for cause.
 
-### 6.16.4 Contractual Review Before Termination
+### 10.16.4 Contractual Review Before Termination
 
 Before authorizing termination or nonrenewal, the association should review the complete executed agreement, including amendments, extensions, change orders, and incorporated contractual documents.
 
@@ -10000,7 +10000,7 @@ The association should calculate notice deadlines according to the actual contra
 
 Where contractual requirements are ambiguous or termination may create significant financial or legal exposure, the association should obtain qualified legal guidance before proceeding.
 
-### 6.16.5 Objective Termination Decision-Making
+### 10.16.5 Objective Termination Decision-Making
 
 Vendor termination decisions should be supported by documented evidence and legitimate association interests.
 
@@ -10032,7 +10032,7 @@ Conversely, an association should not retain an underperforming contractor solel
 
 **Vendor retention and vendor termination should both be supported by objective evidence and the collective interests of the association.**
 
-### 6.16.6 Termination Impact Assessment
+### 10.16.6 Termination Impact Assessment
 
 Before terminating a significant vendor agreement, the association should conduct a Termination Impact Assessment to identify potential operational, financial, contractual, and governance consequences.
 
@@ -10057,7 +10057,7 @@ This assessment should distinguish short-term transition expenses from long-term
 
 A financially unfavorable contract may still require an orderly transition to prevent termination expenses or service interruptions from exceeding the anticipated savings.
 
-### 6.16.7 Board Authorization and Decision Documentation
+### 10.16.7 Board Authorization and Decision Documentation
 
 Termination of significant vendor agreements should receive appropriate authorization under the association's governing documents, contractual authority, and adopted operating policies.
 
@@ -10083,7 +10083,7 @@ Individual directors, officers, committee members, homeowners, or administrative
 
 The association should avoid communicating an irrevocable termination decision before the necessary governance authorization has been obtained.
 
-### 6.16.8 Conflict-of-Interest Controls During Termination
+### 10.16.8 Conflict-of-Interest Controls During Termination
 
 Vendor termination and replacement decisions may create conflicts of interest similar to those encountered during initial procurement.
 
@@ -10106,7 +10106,7 @@ The association should ensure that individuals involved in disputed vendor decis
 
 Termination should not be used as an instrument of personal retaliation or preferential business arrangements.
 
-### 6.16.9 Formal Termination and Nonrenewal Notices
+### 10.16.9 Formal Termination and Nonrenewal Notices
 
 Termination and nonrenewal notices should be prepared and delivered according to the applicable contractual requirements.
 
@@ -10134,7 +10134,7 @@ Termination notices should remain factual, professional, and consistent with the
 
 The association should avoid unnecessary personal criticism, unsupported allegations, or language that may create unintended contractual or legal consequences.
 
-### 6.16.10 Proof of Notice and Delivery
+### 10.16.10 Proof of Notice and Delivery
 
 The association should preserve evidence demonstrating that termination notices were delivered according to contractual requirements.
 
@@ -10168,7 +10168,7 @@ The association should not assume that an informal conversation, verbal statemen
 
 Failure to provide appropriate notice may result in automatic renewal, continuing contractual obligations, termination expenses, or disputes.
 
-### 6.16.11 Cure Periods and Corrective Action Requirements
+### 10.16.11 Cure Periods and Corrective Action Requirements
 
 Some contracts require the association to provide a contractor with notice of a deficiency and an opportunity to correct it before exercising termination rights.
 
@@ -10193,7 +10193,7 @@ The association should not assume that previous informal complaints satisfy cont
 
 Where significant safety concerns or immediate property risks exist, protective measures may be necessary before the contractual dispute is fully resolved. Such measures should remain consistent with applicable emergency authority and legal obligations.
 
-### 6.16.12 Negotiated Early Termination
+### 10.16.12 Negotiated Early Termination
 
 In some circumstances, both parties may benefit from ending a contractual relationship before its scheduled expiration.
 
@@ -10223,7 +10223,7 @@ Material settlement agreements and releases should receive qualified legal revie
 
 The association should avoid unintentionally releasing unresolved property damage claims, warranty rights, financial recoveries, or other valuable contractual protections.
 
-### 6.16.13 Vendor-Initiated Termination
+### 10.16.13 Vendor-Initiated Termination
 
 A contractor may independently elect to terminate or decline renewal of its agreement.
 
@@ -10248,7 +10248,7 @@ Vendor-initiated termination should not automatically eliminate obligations invo
 
 Where the departing vendor provides essential services, the association should prioritize continuity rather than allow disagreements concerning termination to delay necessary replacement arrangements.
 
-### 6.16.14 Vendor Transition Plan
+### 10.16.14 Vendor Transition Plan
 
 Every significant vendor termination should be supported by a written Vendor Transition Plan.
 
@@ -10279,7 +10279,7 @@ Transition plans should be proportionate to the financial significance and opera
 
 Replacing a minor supplier may require limited documentation, while replacing a management company or essential maintenance contractor may require a comprehensive transition program.
 
-### 6.16.15 Essential Service Continuity
+### 10.16.15 Essential Service Continuity
 
 The association should maintain essential services throughout vendor transitions.
 
@@ -10306,7 +10306,7 @@ Temporary arrangements should receive appropriate financial and operational auth
 
 The association should avoid becoming unnecessarily dependent upon the departing contractor's willingness to continue services beyond its contractual obligations.
 
-### 6.16.16 Successor Vendor Procurement
+### 10.16.16 Successor Vendor Procurement
 
 Replacement vendor selection should follow the procurement and vendor evaluation procedures established in Sections 6.5 and 6.6.
 
@@ -10334,7 +10334,7 @@ If the previous agreement resulted in frequent supplemental charges, unclear ser
 
 **Replacing a contractor without correcting the underlying management deficiencies may simply transfer the same problems to a new vendor.**
 
-### 6.16.17 Prevention of Duplicate Contractual Expenditures
+### 10.16.17 Prevention of Duplicate Contractual Expenditures
 
 Vendor transitions may create temporary periods during which existing and successor contractors possess overlapping contractual obligations.
 
@@ -10357,7 +10357,7 @@ However, overlapping services should have a documented operational purpose, defi
 
 The association should not pay two contractors for the same operational responsibility merely because transition activities were inadequately coordinated.
 
-### 6.16.18 Outstanding Work Order Reconciliation
+### 10.16.18 Outstanding Work Order Reconciliation
 
 Before the departing vendor concludes services, the association should review all active and outstanding work orders associated with the agreement.
 
@@ -10380,7 +10380,7 @@ Each outstanding maintenance obligation should receive a documented disposition 
 
 The association should maintain continuity of work order identification numbers and historical records when assignments change.
 
-### 6.16.19 Final Service Verification
+### 10.16.19 Final Service Verification
 
 The association should independently verify the departing contractor's final services before concluding the operational portion of the vendor relationship.
 
@@ -10403,7 +10403,7 @@ Completion of the final scheduled service does not necessarily establish that al
 
 The association should document any exceptions requiring continuing administrative, financial, insurance, or legal review.
 
-### 6.16.20 Final Invoice and Accounts Payable Reconciliation
+### 10.16.20 Final Invoice and Accounts Payable Reconciliation
 
 Vendor termination should include a comprehensive reconciliation of outstanding invoices, contractual charges, payments, credits, and other financial obligations.
 
@@ -10432,7 +10432,7 @@ Termination should not be used as justification for withholding payment for prop
 
 Similarly, issuance of a final payment should not automatically be interpreted as resolving unrelated outstanding claims.
 
-### 6.16.21 Transition Cost and Financial Impact Analysis
+### 10.16.21 Transition Cost and Financial Impact Analysis
 
 The association should evaluate the complete financial impact of replacing a significant vendor.
 
@@ -10471,7 +10471,7 @@ Actual financial analysis should account for changes in service scope, internal 
 
 The association should evaluate both the immediate transition impact and the long-term financial sustainability of the replacement arrangement.
 
-### 6.16.22 Recovery of Association Property
+### 10.16.22 Recovery of Association Property
 
 Departing contractors may possess association-owned equipment, documents, keys, access devices, materials, records, or other resources necessary for continuing operations.
 
@@ -10496,7 +10496,7 @@ The association should distinguish association-owned property from equipment, so
 
 Recovery documentation should identify the property returned, its condition, the date of return, and any unresolved discrepancies.
 
-### 6.16.23 Administrative Credentials and Access Control
+### 10.16.23 Administrative Credentials and Access Control
 
 Vendor termination should include a coordinated review of physical and digital access permissions.
 
@@ -10529,7 +10529,7 @@ Financial and administrative credentials should be transferred through secure pr
 
 Where appropriate, the association should rotate passwords, recovery credentials, security tokens, and other shared access mechanisms following the transition.
 
-### 6.16.24 Transfer of Association Records
+### 10.16.24 Transfer of Association Records
 
 The departing contractor should deliver association records according to applicable contractual obligations, governing documents, and legal requirements.
 
@@ -10567,7 +10567,7 @@ Where available and contractually required, structured data exports should prese
 
 A collection of disconnected files may not provide sufficient operational continuity if essential transaction histories, metadata, or relationships are missing.
 
-### 6.16.25 Records Transfer Verification
+### 10.16.25 Records Transfer Verification
 
 Receipt of electronic files does not independently establish that the records transfer is complete.
 
@@ -10597,7 +10597,7 @@ Acknowledgment of records receipt should be distinguished from formal confirmati
 
 **The association should accept a records transfer based on verified completeness and usability, not simply the number of files received.**
 
-### 6.16.26 Continuing Property Damage and Insurance Claims
+### 10.16.26 Continuing Property Damage and Insurance Claims
 
 Termination of a vendor agreement does not necessarily extinguish obligations involving previously reported property damage, insurance claims, defective workmanship, or other unresolved incidents.
 
@@ -10625,7 +10625,7 @@ Contract termination should not be treated as an administrative mechanism for av
 
 Affected homeowners should receive appropriate information concerning continuing investigation, insurance coordination, and restoration activities.
 
-### 6.16.27 Warranty and Continuing Contractual Obligations
+### 10.16.27 Warranty and Continuing Contractual Obligations
 
 Certain contractual obligations may remain effective after termination, expiration, or completion of services.
 
@@ -10652,7 +10652,7 @@ Continuing obligations should be monitored until their applicable expiration, sa
 
 Vendor inactivity should not result in the disappearance of warranty deadlines or outstanding financial recovery opportunities.
 
-### 6.16.28 Outstanding Disputes and Legal Preservation
+### 10.16.28 Outstanding Disputes and Legal Preservation
 
 Vendor termination may occur while contractual disputes, financial disagreements, insurance claims, or property damage investigations remain unresolved.
 
@@ -10685,7 +10685,7 @@ Where material disputes exist, the association should coordinate with qualified 
 
 Termination decisions should not unintentionally waive existing claims, release contractual rights, or interfere with applicable insurance recovery rights.
 
-### 6.16.29 Homeowner Communication During Vendor Transitions
+### 10.16.29 Homeowner Communication During Vendor Transitions
 
 Homeowners should receive appropriate information concerning vendor transitions that materially affect association services, maintenance schedules, financial commitments, or communication procedures.
 
@@ -10710,7 +10710,7 @@ Homeowners should not receive unsupported allegations concerning the departing c
 
 However, confidentiality should not be used to unnecessarily conceal material financial consequences, authorized contract decisions, or information homeowners are otherwise entitled to receive.
 
-### 6.16.30 Successor Vendor Orientation
+### 10.16.30 Successor Vendor Orientation
 
 The association should provide successor contractors with sufficient operational information to perform their authorized responsibilities effectively.
 
@@ -10741,7 +10741,7 @@ Confidential homeowner records, unrelated financial information, privileged comm
 
 The association should verify that the successor understands its contractual responsibilities before routine services commence.
 
-### 6.16.31 Initial Successor Performance Verification
+### 10.16.31 Initial Successor Performance Verification
 
 Following the commencement of replacement services, the association should conduct an initial performance review to verify that the transition is functioning as intended.
 
@@ -10764,7 +10764,7 @@ Initial performance concerns should be addressed promptly before they develop in
 
 The association should not wait until the first annual vendor evaluation to determine whether the replacement arrangement is functioning properly.
 
-### 6.16.32 Vendor Transition Register
+### 10.16.32 Vendor Transition Register
 
 The association should maintain a centralized Vendor Transition Register documenting the status of significant termination and replacement activities.
 
@@ -10796,7 +10796,7 @@ The register should distinguish completion of the operational transition from re
 
 A vendor transition may be operationally complete while certain outstanding matters remain active.
 
-### 6.16.33 Final Vendor Evaluation
+### 10.16.33 Final Vendor Evaluation
 
 Following termination, the association should prepare a Final Vendor Evaluation summarizing the contractor's overall performance and the circumstances surrounding the conclusion of the relationship.
 
@@ -10829,7 +10829,7 @@ The association should avoid treating every terminated contractor as permanently
 
 Future eligibility should be evaluated according to current qualifications, relevant historical performance, documented corrective measures, and established procurement requirements.
 
-### 6.16.34 Vendor Transition Performance Indicators
+### 10.16.34 Vendor Transition Performance Indicators
 
 The association may establish measurable indicators to evaluate the effectiveness of its vendor termination and transition procedures.
 
@@ -10853,7 +10853,7 @@ Performance indicators should be interpreted according to contract complexity, t
 
 The association should avoid performance targets that encourage premature transition closure or abandonment of legitimate outstanding obligations.
 
-### 6.16.35 Digital Vendor Transition Management
+### 10.16.35 Digital Vendor Transition Management
 
 Vendor termination and transition records should be maintained within a centralized, association-controlled digital system connected to the Contract Register, Vendor Register, Work Order Register, Asset Register, and financial records.
 
@@ -10885,7 +10885,7 @@ The association should preserve complete vendor histories rather than deleting c
 
 Inactive vendor records should remain available to authorized individuals according to applicable retention and confidentiality requirements.
 
-### 6.16.36 Artificial Intelligence and Vendor Transition Support
+### 10.16.36 Artificial Intelligence and Vendor Transition Support
 
 Artificial intelligence may assist authorized association representatives in organizing transition activities, retrieving contractual provisions, identifying outstanding obligations, and analyzing historical vendor performance.
 
@@ -10923,7 +10923,7 @@ Artificial intelligence should not independently:
 
 Artificial intelligence should support transition coordination without independently exercising contractual, financial, or governance authority.
 
-### 6.16.37 Vendor Termination Preparation Checklist
+### 10.16.37 Vendor Termination Preparation Checklist
 
 Before authorizing termination or nonrenewal of a significant vendor agreement, the association should complete an appropriate preparation review.
 
@@ -10983,7 +10983,7 @@ Before authorizing termination or nonrenewal of a significant vendor agreement, 
 
 ☐ Establish a Vendor Transition Plan
 
-### 6.16.38 Vendor Transition Execution Checklist
+### 10.16.38 Vendor Transition Execution Checklist
 
 Following authorization and issuance of the termination notice, the association should coordinate the transition through documented activities.
 
@@ -11051,7 +11051,7 @@ Following authorization and issuance of the termination notice, the association 
 
 ☐ Maintain visibility of continuing financial and legal matters
 
-### 6.16.39 Final Vendor Closeout Checklist
+### 10.16.39 Final Vendor Closeout Checklist
 
 The association should conduct a formal vendor closeout review after the operational transition has been completed.
 
@@ -11111,7 +11111,7 @@ Operational closeout should not eliminate continuing responsibility for unresolv
 
 Those matters should remain assigned and actively monitored until appropriately resolved.
 
-### 6.16.40 Vendor Termination and Transition Summary
+### 10.16.40 Vendor Termination and Transition Summary
 
 Effective vendor termination and transition require more than ending a contractual relationship. They require a coordinated process that protects the association's financial interests, preserves essential services, maintains access to operational information, and ensures that outstanding responsibilities are not abandoned.
 
@@ -11142,7 +11142,7 @@ The objective is not simply to replace one contractor with another. It is to pre
 
 **No contractor, management company, technology provider, or individual administrator should become indispensable to the continued operation of the association. A well-managed association must retain the authority, information, financial controls, and operational capabilities necessary to change service providers while preserving its obligations to homeowners.**
 
-## 6.17 Annual Property and Vendor Review
+## 10.17 Annual Property and Vendor Review
 
 The Annual Property and Vendor Review provides a structured opportunity for the association to evaluate the effectiveness of its property management program, contracted services, maintenance expenditures, asset preservation practices, and operational controls.
 
@@ -11152,7 +11152,7 @@ The annual review should occur sufficiently in advance of operating budget appro
 
 The objective is to establish an annual cycle of operational assessment, financial planning, corrective action, and continuous improvement that supports long-term property preservation and predictable homeowner assessments.
 
-### 6.17.1 Annual Review Objectives
+### 10.17.1 Annual Review Objectives
 
 The Annual Property and Vendor Review should evaluate the following areas:
 
@@ -11169,7 +11169,7 @@ The Annual Property and Vendor Review should evaluate the following areas:
 
 The annual review should examine both successful operational practices and areas requiring improvement.
 
-### 6.17.2 Annual Property Management Cycle
+### 10.17.2 Annual Property Management Cycle
 
 Property and vendor management should operate as a continuous annual cycle rather than a series of disconnected administrative activities.
 
@@ -11189,7 +11189,7 @@ The results of each annual review should become inputs into the subsequent year'
 
 This cycle allows the association to build upon documented experience rather than repeatedly responding to the same operational problems.
 
-### 6.17.3 Annual Review Schedule
+### 10.17.3 Annual Review Schedule
 
 The association should establish an annual review schedule aligned with seasonal maintenance requirements, contractual notice periods, financial planning, and reserve study updates.
 
@@ -11212,7 +11212,7 @@ Contract renewal and termination deadlines should take precedence over generaliz
 
 The association should not delay action on significant maintenance deficiencies or safety concerns merely because the next scheduled annual review has not occurred.
 
-### 6.17.4 Annual Property Inventory and Responsibility Verification
+### 10.17.4 Annual Property Inventory and Responsibility Verification
 
 The association should review the Property Inventory and Asset Register established in Section 6.3 to verify that its records accurately represent existing property conditions and maintenance responsibilities.
 
@@ -11237,7 +11237,7 @@ Changes to the Asset Register should reflect verified information rather than un
 
 A change in contractor practices does not independently establish a change in the association's legal maintenance responsibilities.
 
-### 6.17.5 Annual Property Condition Assessment
+### 10.17.5 Annual Property Condition Assessment
 
 The association should conduct a structured inspection of common property and other assets falling within its maintenance responsibilities.
 
@@ -11266,7 +11266,7 @@ Where specialized knowledge is necessary, the association should obtain assessme
 
 Annual inspections should supplement, rather than replace, ongoing maintenance observations and any required professional inspections.
 
-### 6.17.6 Asset Condition Classification
+### 10.17.6 Asset Condition Classification
 
 The annual property assessment should utilize the standardized condition rating system established in Section 6.3.
 
@@ -11287,7 +11287,7 @@ A property component may appear visually acceptable while approaching the end of
 
 Replacement decisions should not be based exclusively on asset age or appearance.
 
-### 6.17.7 Annual Asset Condition Report
+### 10.17.7 Annual Asset Condition Report
 
 The association should prepare an Annual Asset Condition Report summarizing significant property conditions and anticipated maintenance requirements.
 
@@ -11322,7 +11322,7 @@ These examples are illustrative and do not represent an assessment of a particul
 
 The Annual Asset Condition Report should support both immediate maintenance planning and long-term reserve funding decisions.
 
-### 6.17.8 Preventive Maintenance Program Evaluation
+### 10.17.8 Preventive Maintenance Program Evaluation
 
 The association should evaluate the effectiveness of its preventive maintenance program established in Section 6.4.
 
@@ -11345,7 +11345,7 @@ The association should evaluate whether certain maintenance activities can be mo
 
 Preventive maintenance schedules should reflect actual asset conditions and operational needs rather than remain unchanged solely because similar activities were performed in previous years.
 
-### 6.17.9 Deferred Maintenance Review
+### 10.17.9 Deferred Maintenance Review
 
 Deferred maintenance represents necessary maintenance, repair, or replacement activities that have been postponed.
 
@@ -11377,7 +11377,7 @@ Deferred maintenance should not disappear from operational reports merely becaus
 
 **Postponing a maintenance expenditure does not necessarily eliminate the maintenance obligation.**
 
-### 6.17.10 Annual Vendor Qualification Review
+### 10.17.10 Annual Vendor Qualification Review
 
 The association should verify that active contractors continue to satisfy established qualification, licensing, insurance, and contractual requirements.
 
@@ -11400,7 +11400,7 @@ Insurance verification should not rely solely on certificates that have expired 
 
 Material deficiencies should be communicated to the contractor and addressed according to the applicable agreement before affected services continue where appropriate.
 
-### 6.17.11 Annual Vendor Performance Evaluation
+### 10.17.11 Annual Vendor Performance Evaluation
 
 The association should conduct an annual evaluation of significant vendors using the performance monitoring framework established in Section 6.12.
 
@@ -11425,7 +11425,7 @@ The association should also evaluate its own performance concerning timely payme
 
 Vendor evaluations should distinguish confirmed deficiencies from unresolved allegations and conditions outside the contractor's reasonable control.
 
-### 6.17.12 Annual Vendor Performance Summary
+### 10.17.12 Annual Vendor Performance Summary
 
 The association may prepare a consolidated Vendor Performance Summary to support contract renewal, competitive procurement, and operational improvement decisions.
 
@@ -11444,7 +11444,7 @@ Performance scores should support informed decision-making but should not indepe
 
 Significant property damage, safety concerns, insurance deficiencies, or material contractual violations may require intervention regardless of a vendor's overall score.
 
-### 6.17.13 Annual Contract Review
+### 10.17.13 Annual Contract Review
 
 Every significant active contract should receive an annual review to determine whether it continues to support the association's operational requirements and financial objectives.
 
@@ -11472,7 +11472,7 @@ Annual contract review should not automatically result in contract termination o
 
 Reliable contractors providing satisfactory services at reasonable prices may represent significant operational value. However, continued retention should remain a deliberate and documented decision.
 
-### 6.17.14 Competitive Rebidding and Market Evaluation
+### 10.17.14 Competitive Rebidding and Market Evaluation
 
 Periodic competitive procurement allows the association to determine whether existing contractual arrangements remain financially and operationally competitive.
 
@@ -11497,7 +11497,7 @@ A lower contract price may reflect reduced services, different insurance protect
 
 The objective is to obtain appropriate overall value rather than simply select the lowest available bid.
 
-### 6.17.15 Annual Maintenance Expenditure Review
+### 10.17.15 Annual Maintenance Expenditure Review
 
 The association should reconcile actual maintenance expenditures against approved budgets, contractual commitments, outstanding accounts payable, and authorized supplemental services.
 
@@ -11524,7 +11524,7 @@ The association should not interpret delayed vendor payments as maintenance savi
 
 Similarly, unusually large payment batches should be evaluated against the associated service periods before conclusions are drawn concerning cost increases.
 
-### 6.17.16 Budget Variance Analysis
+### 10.17.16 Budget Variance Analysis
 
 The association should evaluate material differences between approved maintenance budgets and actual maintenance expenditures.
 
@@ -11570,7 +11570,7 @@ The association should distinguish unfavorable financial performance from legiti
 
 A budget variance should initiate analysis rather than automatically establish misconduct or contractor nonperformance.
 
-### 6.17.17 Historical Maintenance Expenditure Analysis
+### 10.17.17 Historical Maintenance Expenditure Analysis
 
 The annual review should incorporate multiyear expenditure analysis to identify long-term cost trends and emerging financial pressures.
 
@@ -11603,7 +11603,7 @@ The association should identify whether expenditure increases are temporary, rec
 
 Historical financial analysis should provide a foundation for future budgeting rather than merely document past spending.
 
-### 6.17.18 Maintenance Cost per Homeowner
+### 10.17.18 Maintenance Cost per Homeowner
 
 The association may evaluate the financial impact of maintenance expenditures by calculating the average maintenance cost per association membership or unit.
 
@@ -11630,7 +11630,7 @@ Average per-home costs are analytical measures and do not independently establis
 
 Actual assessment allocations must remain consistent with the association's governing documents and applicable law.
 
-### 6.17.19 Duplicate Services and Operational Efficiency Review
+### 10.17.19 Duplicate Services and Operational Efficiency Review
 
 The association should evaluate whether existing maintenance arrangements contain duplicated responsibilities, unnecessary service activities, or avoidable administrative expenditures.
 
@@ -11654,7 +11654,7 @@ For example, retaining a qualified arborist to assess hazardous trees may be app
 
 However, the association should document the distinct responsibilities and avoid paying multiple contractors for the same authorized service.
 
-### 6.17.20 Review of New and Expanded Services
+### 10.17.20 Review of New and Expanded Services
 
 The annual review should identify services introduced or materially expanded during the preceding operating year.
 
@@ -11679,7 +11679,7 @@ Recurring expenditures should remain subject to periodic evaluation of their nec
 
 Where assessments are increasing or the association is experiencing material unfavorable operating variances, discretionary service expansion should receive additional scrutiny.
 
-### 6.17.21 Annual Homeowner Maintenance Review
+### 10.17.21 Annual Homeowner Maintenance Review
 
 Homeowner maintenance requests provide an important source of information concerning service quality, recurring property conditions, administrative responsiveness, and potential inconsistencies in maintenance practices.
 
@@ -11704,7 +11704,7 @@ Differences in outcomes should be supported by relevant differences in ownership
 
 Historical homeowner disagreements should not be used to justify inconsistent maintenance services or unequal application of established policies.
 
-### 6.17.22 Property Damage and Insurance Review
+### 10.17.22 Property Damage and Insurance Review
 
 The association should conduct an annual review of emergency incidents, property damage, insurance claims, and outstanding restoration obligations.
 
@@ -11727,7 +11727,7 @@ Unresolved property damage incidents should remain visible even when the respons
 
 The annual review should identify whether recurring incidents indicate broader deficiencies in procurement, supervision, maintenance planning, or property protection procedures.
 
-### 6.17.23 Resident Participation and Volunteer Program Review
+### 10.17.23 Resident Participation and Volunteer Program Review
 
 The association should evaluate the effectiveness and sustainability of resident participation and volunteer-supported operations established in Section 6.11.
 
@@ -11753,7 +11753,7 @@ The association should recognize the benefits of resident participation while en
 
 Volunteer participation should remain voluntary and should not affect homeowners' established membership rights, maintenance services, or assessment obligations.
 
-### 6.17.24 Environmental Stewardship Review
+### 10.17.24 Environmental Stewardship Review
 
 The annual property review should evaluate the environmental consequences of association maintenance activities and contractor practices.
 
@@ -11775,7 +11775,7 @@ Environmental recommendations should remain consistent with authorized property 
 
 Environmental stewardship should emphasize preservation and responsible maintenance rather than unnecessarily introducing new recurring services or expenditures.
 
-### 6.17.25 Digital Records and Institutional Knowledge Review
+### 10.17.25 Digital Records and Institutional Knowledge Review
 
 The association should verify that property management and vendor administration records remain complete, searchable, secure, and accessible to authorized successor boards.
 
@@ -11803,7 +11803,7 @@ The association should identify missing historical records and establish reasona
 
 Changes in management companies, contractors, board membership, or technology systems should not result in unnecessary loss of operational history.
 
-### 6.17.26 Annual Operational Risk Assessment
+### 10.17.26 Annual Operational Risk Assessment
 
 The annual review should identify risks that may affect property preservation, operational continuity, homeowner safety, financial sustainability, or contractual compliance.
 
@@ -11828,7 +11828,7 @@ Risks should be evaluated according to their likelihood, potential consequences,
 
 Significant risks should receive assigned administrative responsibility and documented follow-up.
 
-### 6.17.27 Integration with Operating Budget Development
+### 10.17.27 Integration with Operating Budget Development
 
 The Annual Property and Vendor Review should directly inform the subsequent year's operating budget.
 
@@ -11868,7 +11868,7 @@ Budget increases should identify their underlying causes, including contractual 
 
 **A sustainable operating budget begins with documented operational requirements, not predetermined assessment increases.**
 
-### 6.17.28 Integration with Reserve Planning
+### 10.17.28 Integration with Reserve Planning
 
 The annual property condition assessment should support the reserve planning requirements established in Chapter 5.
 
@@ -11893,7 +11893,7 @@ An annual operational condition assessment should supplement, not automatically 
 
 Material differences between actual asset conditions and existing reserve study assumptions should receive appropriate evaluation.
 
-### 6.17.29 Continuous Improvement Opportunities
+### 10.17.29 Continuous Improvement Opportunities
 
 The annual review should produce actionable recommendations rather than simply summarize historical performance.
 
@@ -11918,7 +11918,7 @@ Improvement recommendations should be evaluated according to their financial imp
 
 The association should avoid introducing unnecessary administrative complexity merely to demonstrate that improvements are being pursued.
 
-### 6.17.30 Annual Improvement Action Plan
+### 10.17.30 Annual Improvement Action Plan
 
 Significant findings from the annual review should be incorporated into a documented Annual Improvement Action Plan.
 
@@ -11954,7 +11954,7 @@ The association should periodically review implementation progress throughout th
 
 An improvement action should not be considered complete solely because a recommendation was approved. Completion should be supported by evidence that the approved measure was implemented and, where appropriate, demonstrated to be effective.
 
-### 6.17.31 Annual Property and Vendor Performance Dashboard
+### 10.17.31 Annual Property and Vendor Performance Dashboard
 
 The association may prepare a consolidated annual performance dashboard summarizing significant operational and financial indicators.
 
@@ -11985,7 +11985,7 @@ Measures should be selected according to the association's size, administrative 
 
 The association should avoid creating performance indicators that require substantial administrative effort without providing meaningful decision-making value.
 
-### 6.17.32 Board Review and Governance Decisions
+### 10.17.32 Board Review and Governance Decisions
 
 The Annual Property and Vendor Review should be presented to the board with sufficient supporting information to facilitate informed governance decisions.
 
@@ -12011,7 +12011,7 @@ Material decisions should be preserved within appropriate meeting minutes, board
 
 The annual review should not independently authorize expenditures or contractual commitments without the required governance approval.
 
-### 6.17.33 Homeowner Annual Property Management Report
+### 10.17.33 Homeowner Annual Property Management Report
 
 Homeowners should receive an understandable summary of the association's annual property management activities, contracted services, financial performance, and anticipated maintenance requirements.
 
@@ -12038,7 +12038,7 @@ Confidential homeowner information, privileged legal communications, sensitive i
 
 Homeowners should be able to understand how their assessments support property preservation and why significant changes in future expenditures may be necessary.
 
-### 6.17.34 Artificial Intelligence and Annual Operational Analysis
+### 10.17.34 Artificial Intelligence and Annual Operational Analysis
 
 Artificial intelligence may assist authorized association representatives in consolidating operational records, analyzing financial trends, identifying recurring maintenance deficiencies, and preparing annual reports.
 
@@ -12064,7 +12064,7 @@ Authorized individuals should independently verify generated findings, financial
 
 Artificial intelligence should not independently approve budgets, authorize expenditures, renew contracts, determine legal maintenance responsibilities, or establish binding reserve funding decisions.
 
-### 6.17.35 Annual Property and Vendor Review Checklist
+### 10.17.35 Annual Property and Vendor Review Checklist
 
 The following checklist establishes a consolidated annual review framework for property management, vendor administration, financial oversight, and continuous improvement.
 
@@ -12262,7 +12262,7 @@ The following checklist establishes a consolidated annual review framework for p
 
 ☐ Preserve the completed annual review and supporting documentation
 
-### 6.17.36 Annual Property and Vendor Review Deliverables
+### 10.17.36 Annual Property and Vendor Review Deliverables
 
 The annual review should produce documented outputs that can be used throughout the subsequent operating year.
 
@@ -12290,7 +12290,7 @@ Smaller associations may consolidate the information into a single annual report
 
 Administrative requirements should remain proportionate to the association's size, complexity, financial resources, and operational needs.
 
-### 6.17.37 Annual Property and Vendor Review Summary
+### 10.17.37 Annual Property and Vendor Review Summary
 
 Effective property and vendor management requires a recurring process of assessment, planning, execution, verification, and improvement.
 
@@ -12326,7 +12326,7 @@ Continuous improvement should become an institutional responsibility rather than
 
 **The annual review closes the operational management cycle and establishes the foundation for the next. Every year should leave the association with better records, clearer responsibilities, more informed financial decisions, stronger contractual controls, and a more sustainable plan for preserving the community's shared assets.**
 
-## 6.18 Minnesota Legal and Governance Considerations
+## 10.18 Minnesota Legal and Governance Considerations
 
 Property and vendor management activities must operate within the legal authority established by applicable Minnesota law, the association's governing documents, properly adopted policies, and authorized contractual agreements.
 
@@ -12338,7 +12338,7 @@ Self-management does not expand or diminish the association's underlying legal a
 
 The objective is to establish a property management framework that combines operational effectiveness with lawful authority, financial accountability, consistent treatment, property rights protection, and responsible governance.
 
-### 6.18.1 Hierarchy of Legal and Governance Authority
+### 10.18.1 Hierarchy of Legal and Governance Authority
 
 Association decisions should be evaluated according to the applicable hierarchy of legal and governance authority.
 
@@ -12361,7 +12361,7 @@ An operating policy cannot independently override a recorded declaration or appl
 
 Similarly, a vendor contract cannot independently grant the association property rights or governance authority that it does not otherwise possess.
 
-### 6.18.2 Applicability of Minnesota Common Interest Community Law
+### 10.18.2 Applicability of Minnesota Common Interest Community Law
 
 Minnesota Statutes Chapter 515B, commonly known as the Minnesota Common Interest Ownership Act (MCIOA), establishes a legal framework governing qualifying common interest communities.
 
@@ -12383,7 +12383,7 @@ Minnesota Statutes § 515B.1-102 provides an important starting point for evalua
 
 The association should not assume that every provision of Chapter 515B applies identically to every Minnesota homeowners association.
 
-### 6.18.3 Minnesota Statutory Reference Framework
+### 10.18.3 Minnesota Statutory Reference Framework
 
 The following Minnesota statutes provide starting points for evaluating property management, vendor administration, financial authority, homeowner rights, and governance responsibilities.
 
@@ -12408,7 +12408,7 @@ These references are not exhaustive and do not establish that every listed provi
 
 Additional Minnesota statutes, federal requirements, municipal ordinances, administrative regulations, and judicial decisions may affect particular property management activities.
 
-### 6.18.4 Association Powers and Limitations
+### 10.18.4 Association Powers and Limitations
 
 Minnesota Statutes § 515B.3-102 provides an important reference for evaluating the powers of associations subject to the applicable provisions of Chapter 515B.
 
@@ -12432,7 +12432,7 @@ For example, general authority to enter into landscaping contracts does not nece
 
 **The authority to purchase a service is not necessarily the authority to perform that service on another person's property.**
 
-### 6.18.5 Board Authority and Delegated Responsibilities
+### 10.18.5 Board Authority and Delegated Responsibilities
 
 Minnesota Statutes § 515B.3-103 and applicable corporate governance provisions should be reviewed when establishing the authority and responsibilities of the board and its officers.
 
@@ -12458,7 +12458,7 @@ A management company, contractor, committee, individual director, or artificial 
 
 The association should document significant delegations through appropriate resolutions, contracts, committee charters, or operating policies.
 
-### 6.18.6 Property Ownership and Maintenance Responsibility
+### 10.18.6 Property Ownership and Maintenance Responsibility
 
 Minnesota Statutes § 515B.3-107 provides an important statutory reference concerning upkeep of common interest communities where applicable.
 
@@ -12486,7 +12486,7 @@ Similarly, an association may possess responsibility for maintaining a driveway 
 
 The Property Responsibility Matrix established in Section 6.2 should document these distinctions.
 
-### 6.18.7 Maintenance Versus Material Property Alteration
+### 10.18.7 Maintenance Versus Material Property Alteration
 
 The association should distinguish ordinary maintenance from activities that materially change, remove, replace, or permanently alter property.
 
@@ -12511,7 +12511,7 @@ The association should obtain appropriate clarification when the governing docum
 
 **Maintenance responsibility should not be interpreted more broadly than the authority actually established by governing documents and applicable law.**
 
-### 6.18.8 Changes to Established Maintenance Responsibilities
+### 10.18.8 Changes to Established Maintenance Responsibilities
 
 Changes to established maintenance responsibilities may create significant financial, contractual, and property rights implications.
 
@@ -12543,7 +12543,7 @@ An association should not assume that including a new service in the operating b
 
 Likewise, discontinuing a previously funded service does not necessarily eliminate an established maintenance obligation.
 
-### 6.18.9 Homeowner Property Rights
+### 10.18.9 Homeowner Property Rights
 
 Homeowners retain applicable property, contractual, statutory, and membership rights within the association's governing framework.
 
@@ -12570,7 +12570,7 @@ Homeowner objections should be evaluated according to applicable authority and d
 
 Where property rights or maintenance authority remain uncertain, significant nonemergency alterations should ordinarily be postponed pending appropriate clarification.
 
-### 6.18.10 Architectural Approvals and Continuing Property Rights
+### 10.18.10 Architectural Approvals and Continuing Property Rights
 
 Previously approved architectural improvements should receive appropriate consideration when the association administers property maintenance and contractor activities.
 
@@ -12595,7 +12595,7 @@ Similarly, a newly adopted operating preference should not automatically be trea
 
 Where the association believes an approval must be modified, revoked, or otherwise addressed, it should follow applicable governance and legal procedures.
 
-### 6.18.11 Standards of Conduct for Directors
+### 10.18.11 Standards of Conduct for Directors
 
 Minnesota Statutes § 317A.251 establishes standards of conduct for directors of corporations subject to the applicable provisions of Chapter 317A.
 
@@ -12624,7 +12624,7 @@ A maintenance project may experience unexpected difficulties despite reasonable 
 
 Conversely, a financially successful outcome does not necessarily establish that the underlying approval process complied with applicable governance requirements.
 
-### 6.18.12 Director Conflicts of Interest
+### 10.18.12 Director Conflicts of Interest
 
 Minnesota Statutes § 317A.255 provides an important statutory reference concerning director conflicts of interest for corporations subject to its applicable provisions.
 
@@ -12659,7 +12659,7 @@ Similarly, disclosure alone does not necessarily establish that every applicable
 
 Detailed procurement and conflict-of-interest controls are addressed in Section 6.6 and Chapter 10.
 
-### 6.18.13 Vendor Contracts and Association Authority
+### 10.18.13 Vendor Contracts and Association Authority
 
 Vendor contracts should operate within the authority established by applicable law, governing documents, and properly authorized association decisions.
 
@@ -12688,7 +12688,7 @@ The association should also recognize that contractual obligations and internal 
 
 Questions involving unauthorized execution, disputed authority, or contractual enforceability should receive legal review where warranted.
 
-### 6.18.14 Financial Authority and Common Expenses
+### 10.18.14 Financial Authority and Common Expenses
 
 Property management expenditures should comply with applicable assessment authority, governing documents, approved budgets, and financial administration policies.
 
@@ -12715,7 +12715,7 @@ Likewise, an individually incurred property expense should not automatically be 
 
 Financial administration requirements are addressed in Chapter 4, with reserve funding and banking controls addressed in Chapter 5.
 
-### 6.18.15 Assessment Increases and Service Expansion
+### 10.18.15 Assessment Increases and Service Expansion
 
 The association should evaluate the relationship between proposed service changes and their long-term effect on homeowner assessments.
 
@@ -12740,7 +12740,7 @@ Where assessment increases require homeowner approval, the association should no
 
 The association should distinguish necessary expenditures from discretionary service expansion, particularly during periods of financial instability.
 
-### 6.18.16 Insurance and Risk Management Requirements
+### 10.18.16 Insurance and Risk Management Requirements
 
 Minnesota Statutes § 515B.3-113 provides a starting point for evaluating insurance requirements applicable to qualifying common interest communities.
 
@@ -12769,7 +12769,7 @@ Likewise, a Certificate of Insurance does not guarantee that every potential los
 
 The association should evaluate insurance requirements before assigning hazardous maintenance activities, engaging specialized contractors, establishing volunteer programs, or assuming new operational responsibilities.
 
-### 6.18.17 Contractor Licensing and Regulatory Compliance
+### 10.18.17 Contractor Licensing and Regulatory Compliance
 
 Certain maintenance, construction, repair, and professional activities may be subject to Minnesota licensing, certification, permit, inspection, or registration requirements.
 
@@ -12796,7 +12796,7 @@ Conversely, a professional certification does not necessarily substitute for an 
 
 Qualified professional assistance should be obtained when regulatory requirements are uncertain.
 
-### 6.18.18 Association Records and Homeowner Inspection Rights
+### 10.18.18 Association Records and Homeowner Inspection Rights
 
 Minnesota Statutes § 515B.3-118 provides an important reference concerning association records and applicable inspection requirements.
 
@@ -12838,7 +12838,7 @@ A digital records classification does not independently determine whether disclo
 
 Detailed records management practices are addressed in Section 6.15 and Chapter 9.
 
-### 6.18.19 Transparency and Confidentiality
+### 10.18.19 Transparency and Confidentiality
 
 Transparency and confidentiality are complementary governance responsibilities.
 
@@ -12865,7 +12865,7 @@ The association should avoid blanket confidentiality classifications that unnece
 
 **Confidentiality protects legitimate interests. It should not become a substitute for financial and operational accountability.**
 
-### 6.18.20 Consistent Treatment and Historical Decisions
+### 10.18.20 Consistent Treatment and Historical Decisions
 
 The association should administer maintenance services, property responsibilities, architectural requirements, and contractor activities consistently.
 
@@ -12894,7 +12894,7 @@ Where material uncertainty exists, the association should obtain appropriate leg
 
 A change in operating policy should be properly authorized, documented, and communicated rather than selectively applied to individual homeowners.
 
-### 6.18.21 Federal Fair Housing and Accessibility Considerations
+### 10.18.21 Federal Fair Housing and Accessibility Considerations
 
 Property and vendor management activities may be affected by applicable federal and state fair housing requirements.
 
@@ -12921,7 +12921,7 @@ Accessibility requirements may vary depending upon the facility, legal framework
 
 Qualified legal guidance should be obtained where applicability is uncertain.
 
-### 6.18.22 Environmental and Chemical Management Requirements
+### 10.18.22 Environmental and Chemical Management Requirements
 
 Landscaping, snow removal, drainage, irrigation, and other property maintenance activities may be subject to applicable environmental requirements.
 
@@ -12948,7 +12948,7 @@ Contractors should receive written instructions identifying authorized products,
 
 Environmental policies should distinguish between legally required restrictions and discretionary standards voluntarily adopted by the association.
 
-### 6.18.23 Unauthorized Damage to Trees and Shrubs
+### 10.18.23 Unauthorized Damage to Trees and Shrubs
 
 Established trees, shrubs, and other vegetation may represent significant property interests with environmental, functional, historical, and financial value.
 
@@ -12980,7 +12980,7 @@ Qualified legal counsel should evaluate applicable remedies and potential respon
 
 The association should not assume that its authority to maintain vegetation automatically eliminates potential liability arising from unauthorized destruction.
 
-### 6.18.24 Emergency Authority and Legal Limitations
+### 10.18.24 Emergency Authority and Legal Limitations
 
 Emergency circumstances may require expedited operational decisions to protect life, safety, property, and essential infrastructure.
 
@@ -13005,7 +13005,7 @@ The association should not use emergency authority to justify foreseeable mainte
 
 Detailed emergency management procedures are addressed in Section 6.14.
 
-### 6.18.25 Board Decisions and Required Approval Procedures
+### 10.18.25 Board Decisions and Required Approval Procedures
 
 Significant property management and vendor decisions should be approved through the governance procedures applicable to the association.
 
@@ -13030,7 +13030,7 @@ Informal agreement among individual directors should not automatically be treate
 
 Applicable meeting requirements should be reviewed under Minnesota Statutes § 515B.3-108 and other relevant authority.
 
-### 6.18.26 Legal and Governance Authority Matrix
+### 10.18.26 Legal and Governance Authority Matrix
 
 The association should maintain a Legal and Governance Authority Matrix connecting significant operational activities to their supporting legal and governing document provisions.
 
@@ -13057,7 +13057,7 @@ General statutory references should not substitute for analysis of the particula
 
 The matrix should be updated when governing documents, statutes, or adopted operating policies change.
 
-### 6.18.27 Legal Compliance and Governance Register
+### 10.18.27 Legal Compliance and Governance Register
 
 The association may maintain a centralized Legal Compliance and Governance Register documenting significant operational requirements.
 
@@ -13085,7 +13085,7 @@ The register should focus on requirements relevant to the association's actual o
 
 Maintaining a list of statutes without establishing applicability does not independently demonstrate legal compliance.
 
-### 6.18.28 Legislative Changes and Effective Dates
+### 10.18.28 Legislative Changes and Effective Dates
 
 Minnesota law may change through legislative amendments, judicial decisions, administrative regulations, and other legal developments.
 
@@ -13123,7 +13123,7 @@ When reviewing legislative changes, the association should identify:
 
 The association should preserve documentation establishing which statutory version was relied upon when significant decisions were made.
 
-### 6.18.29 Professional Legal Review
+### 10.18.29 Professional Legal Review
 
 The association should obtain qualified legal guidance when significant questions arise concerning statutory applicability, property rights, contractual authority, governance procedures, or potential liability.
 
@@ -13152,7 +13152,7 @@ Professional advice based on incomplete information may not adequately address t
 
 Legal guidance should support lawful and informed governance rather than substitute for the board's responsibility to administer association operations.
 
-### 6.18.30 Artificial Intelligence and Legal Decision Support
+### 10.18.30 Artificial Intelligence and Legal Decision Support
 
 Artificial intelligence may assist authorized association representatives in retrieving statutes, organizing governing documents, identifying potentially relevant contractual provisions, and locating historical association decisions.
 
@@ -13195,7 +13195,7 @@ AI-assisted legal research should provide source citations, applicable dates, an
 
 **Artificial intelligence may help locate legal authority, but it does not create legal authority.**
 
-### 6.18.31 Annual Legal and Governance Compliance Review
+### 10.18.31 Annual Legal and Governance Compliance Review
 
 The association should conduct an annual review of legal and governance requirements affecting property and vendor management.
 
@@ -13303,7 +13303,7 @@ The association should conduct an annual review of legal and governance requirem
 
 The annual compliance review should be coordinated with the Annual Property and Vendor Review established in Section 6.17 and the broader legal compliance framework established in Chapter 10.
 
-### 6.18.32 Minnesota Statutory References and Further Reading
+### 10.18.32 Minnesota Statutory References and Further Reading
 
 The following references provide direct access to official Minnesota statutory sources maintained by the Minnesota Office of the Revisor of Statutes.
 
@@ -13455,7 +13455,7 @@ Professional guidance and industry recommendations should be distinguished from 
 
 All statutory references, section titles, effective dates, applicability determinations, and regulatory requirements should be verified before formal publication or implementation.
 
-### 6.18.33 Minnesota Legal and Governance Considerations Summary
+### 10.18.33 Minnesota Legal and Governance Considerations Summary
 
 Effective property and vendor management requires more than operational competence and financial efficiency. It requires the association to exercise its responsibilities within a clearly established legal and governance framework.
 
@@ -13486,7 +13486,7 @@ The objective is to establish an operating environment in which property managem
 
 **The association is a steward of shared responsibilities, not an unrestricted authority over private property. Every significant exercise of association power should have an identifiable legal foundation, a legitimate operational purpose, appropriate authorization, and a documented record demonstrating accountability to its members.**
 
-## 6.19 Recommended Operating Policies
+## 10.19 Recommended Operating Policies
 
 Written operating policies establish the administrative foundation through which a homeowners association translates its legal authority, governance responsibilities, financial controls, and property maintenance obligations into consistent operational practices.
 
@@ -13498,7 +13498,7 @@ The objective is to establish a standardized operating framework that supports c
 
 Operating policies should remain proportionate to the association's size, financial resources, operational complexity, and administrative capabilities.
 
-### 6.19.1 Operating Policy Principles
+### 10.19.1 Operating Policy Principles
 
 The association should establish its operating policies around the following principles:
 
@@ -13516,7 +13516,7 @@ The association should establish its operating policies around the following pri
 
 Operating policies should establish predictable administrative practices without unnecessarily restricting reasonable judgment within properly delegated authority.
 
-### 6.19.2 Governing Documents, Policies, and Procedures
+### 10.19.2 Governing Documents, Policies, and Procedures
 
 The association should distinguish between governing authority, operating policies, administrative procedures, and individual operational instructions.
 
@@ -13540,7 +13540,7 @@ These documents serve different purposes and should remain appropriately connect
 
 An operating policy cannot independently amend the declaration, expand statutory authority, or create obligations exceeding the board's established powers.
 
-### 6.19.3 Standard Operating Policy Structure
+### 10.19.3 Standard Operating Policy Structure
 
 Every significant operating policy should follow a standardized structure that allows homeowners, directors, administrators, contractors, and successor boards to understand its purpose and requirements.
 
@@ -13570,7 +13570,7 @@ Every significant operating policy should follow a standardized structure that a
 
 Policies should be written clearly enough that a newly elected director can understand the requirements without relying exclusively on explanations from previous board members.
 
-### 6.19.4 Recommended Property and Vendor Management Policy Register
+### 10.19.4 Recommended Property and Vendor Management Policy Register
 
 The association should maintain a centralized Operating Policy Register identifying policies applicable to property and vendor management.
 
@@ -13611,7 +13611,7 @@ The association does not necessarily need to adopt twenty-six separate documents
 
 The objective is complete operational coverage rather than an unnecessarily large policy library.
 
-### 6.19.5 Property Ownership and Maintenance Responsibility Policy
+### 10.19.5 Property Ownership and Maintenance Responsibility Policy
 
 The Property Ownership and Maintenance Responsibility Policy should establish the procedures used to determine whether maintenance activities fall within association, homeowner, contractor, municipal, or other responsibilities.
 
@@ -13639,7 +13639,7 @@ The policy should address:
 
 The policy should distinguish maintenance responsibility from ownership, removal authority, financial responsibility, and legal liability.
 
-### 6.19.6 Property Inventory and Inspection Policy
+### 10.19.6 Property Inventory and Inspection Policy
 
 The Property Inventory and Inspection Policy should establish consistent methods for identifying, documenting, inspecting, and evaluating association-maintained property.
 
@@ -13667,7 +13667,7 @@ The policy should address:
 
 The association should maintain sufficient property information to support maintenance planning and prevent successor boards from having to reconstruct the condition or location of significant assets.
 
-### 6.19.7 Preventive and Deferred Maintenance Policy
+### 10.19.7 Preventive and Deferred Maintenance Policy
 
 The Preventive and Deferred Maintenance Policy should establish procedures for maintaining property before significant deterioration or failure occurs.
 
@@ -13697,7 +13697,7 @@ Deferred maintenance obligations should remain visible until appropriately resol
 
 The policy should prevent short-term expenditure reductions from obscuring necessary future maintenance obligations.
 
-### 6.19.8 Procurement and Competitive Bidding Policy
+### 10.19.8 Procurement and Competitive Bidding Policy
 
 The Procurement and Competitive Bidding Policy should establish consistent procedures for purchasing goods and services using association funds.
 
@@ -13731,7 +13731,7 @@ Purchasing thresholds should generally consider the total anticipated contractua
 
 Purchases should not be divided into smaller transactions to circumvent competitive procurement or approval requirements.
 
-### 6.19.9 Vendor Qualification and Conflict-of-Interest Policy
+### 10.19.9 Vendor Qualification and Conflict-of-Interest Policy
 
 The Vendor Qualification and Conflict-of-Interest Policy should establish procedures for evaluating contractor suitability and protecting association decisions from improper financial or personal influence.
 
@@ -13762,7 +13762,7 @@ The policy should address:
 
 The association should evaluate contractors according to objective qualifications and documented operational value rather than personal relationships or disagreements.
 
-### 6.19.10 Contract Administration Policy
+### 10.19.10 Contract Administration Policy
 
 The Contract Administration Policy should establish procedures for managing contractual relationships from execution through final completion or termination.
 
@@ -13797,7 +13797,7 @@ The association should maintain visibility into contractual obligations througho
 
 A signed agreement should never become an unattended administrative record until its expiration date.
 
-### 6.19.11 Landscaping and Grounds Maintenance Policy
+### 10.19.11 Landscaping and Grounds Maintenance Policy
 
 The Landscaping and Grounds Maintenance Policy should establish operational requirements for preserving association-maintained grounds and authorized landscaping.
 
@@ -13828,7 +13828,7 @@ The policy should address:
 
 Landscaping activities should remain within established maintenance responsibilities and authorized contractual boundaries.
 
-### 6.19.12 Homeowner Landscaping and Property Protection Policy
+### 10.19.12 Homeowner Landscaping and Property Protection Policy
 
 The Homeowner Landscaping and Property Protection Policy should establish safeguards against unauthorized removal, damage, or alteration of homeowner-owned property and approved improvements.
 
@@ -13860,7 +13860,7 @@ Contractors should not independently determine whether established homeowner lan
 
 The policy should require specific review of the authority supporting any permanent alteration.
 
-### 6.19.13 Environmental Maintenance Policy
+### 10.19.13 Environmental Maintenance Policy
 
 The Environmental Maintenance Policy should establish standards for responsible landscaping, winter maintenance, water usage, and protection of natural resources.
 
@@ -13896,7 +13896,7 @@ Any adopted restrictions should be communicated to contractors and incorporated 
 
 Environmental stewardship should balance resident safety, property preservation, regulatory compliance, and financial sustainability.
 
-### 6.19.14 Snow and Ice Management Policy
+### 10.19.14 Snow and Ice Management Policy
 
 The Snow and Ice Management Policy should establish standardized winter maintenance requirements appropriate to the association's property configuration and seasonal conditions.
 
@@ -13928,7 +13928,7 @@ The policy should address:
 
 Winter maintenance policies should establish clear contractual expectations without implying that every surface can remain continuously free of snow or ice.
 
-### 6.19.15 Maintenance Request and Work Order Policy
+### 10.19.15 Maintenance Request and Work Order Policy
 
 The Maintenance Request and Work Order Policy should establish consistent procedures for receiving, evaluating, assigning, verifying, and resolving homeowner maintenance requests.
 
@@ -13961,7 +13961,7 @@ The policy should address:
 
 Homeowner maintenance requests should receive a documented disposition regardless of whether the requested work is approved, denied, deferred, or determined to fall outside association responsibility.
 
-### 6.19.16 Resident Participation and Volunteer Labor Policy
+### 10.19.16 Resident Participation and Volunteer Labor Policy
 
 The Resident Participation and Volunteer Labor Policy should establish conditions under which homeowners may contribute labor, professional expertise, materials, equipment, or administrative assistance.
 
@@ -13995,7 +13995,7 @@ The policy should address:
 
 Participation should remain voluntary and should not create preferential maintenance services, assessment exceptions, additional voting rights, or other unauthorized membership privileges.
 
-### 6.19.17 Community-Funded Improvement Project Policy
+### 10.19.17 Community-Funded Improvement Project Policy
 
 The Community-Funded Improvement Project Policy should establish procedures for evaluating and administering projects supported through voluntary homeowner contributions.
 
@@ -14032,7 +14032,7 @@ The policy should address:
 
 Voluntary funding should not be interpreted as eliminating applicable governance, property, regulatory, insurance, or long-term financial requirements.
 
-### 6.19.18 Vendor Performance Monitoring Policy
+### 10.19.18 Vendor Performance Monitoring Policy
 
 The Vendor Performance Monitoring Policy should establish consistent methods for evaluating contractor reliability, workmanship, contractual compliance, and financial performance.
 
@@ -14062,7 +14062,7 @@ The policy should address:
 
 Vendor evaluation should include reciprocal accountability by examining whether the association has fulfilled its own contractual responsibilities.
 
-### 6.19.19 Purchasing and Spending Authority Policy
+### 10.19.19 Purchasing and Spending Authority Policy
 
 The Purchasing and Spending Authority Policy should establish the financial limits within which officers, directors, administrators, committees, and other authorized individuals may commit association funds.
 
@@ -14093,7 +14093,7 @@ The policy should address:
 
 The policy should distinguish authorization to purchase goods or services from authorization to approve invoices or release association funds.
 
-### 6.19.20 Invoice Verification and Payment Authorization Policy
+### 10.19.20 Invoice Verification and Payment Authorization Policy
 
 The Invoice Verification and Payment Authorization Policy should establish internal controls protecting association funds while ensuring legitimate contractual obligations are paid accurately and on time.
 
@@ -14127,7 +14127,7 @@ The policy should address:
 
 The policy should protect against unauthorized expenditures without creating unnecessary payment delays or concealing outstanding financial obligations.
 
-### 6.19.21 Emergency Maintenance and Spending Policy
+### 10.19.21 Emergency Maintenance and Spending Policy
 
 The Emergency Maintenance and Spending Policy should establish expedited operational procedures for circumstances requiring immediate protective action.
 
@@ -14159,7 +14159,7 @@ Emergency authority should remain limited to reasonably necessary protective mea
 
 The existence of an emergency should not automatically authorize unrelated improvements or unrestricted financial commitments.
 
-### 6.19.22 Property Damage and Incident Reporting Policy
+### 10.19.22 Property Damage and Incident Reporting Policy
 
 The Property Damage and Incident Reporting Policy should establish procedures for documenting, investigating, and addressing damage associated with association operations, contractor activities, infrastructure failures, or other incidents.
 
@@ -14193,7 +14193,7 @@ The policy should distinguish acknowledgment of a reported incident from an admi
 
 Unresolved property damage incidents should remain visible regardless of changes in contractors, management companies, or board membership.
 
-### 6.19.23 Contractor Insurance and Financial Recovery Policy
+### 10.19.23 Contractor Insurance and Financial Recovery Policy
 
 The Contractor Insurance and Financial Recovery Policy should establish procedures for verifying insurance protections and administering potential recoveries associated with contractor-caused losses.
 
@@ -14224,7 +14224,7 @@ The policy should address:
 
 The association should obtain appropriate insurance or legal guidance before determining coverage, allocating disputed costs, or authorizing material settlements.
 
-### 6.19.24 Digital Records and Institutional Knowledge Policy
+### 10.19.24 Digital Records and Institutional Knowledge Policy
 
 The Digital Records and Institutional Knowledge Policy should establish requirements for preserving, organizing, retrieving, and transferring association operational records.
 
@@ -14257,7 +14257,7 @@ The policy should address:
 
 Association records should remain accessible to authorized individuals independently of any particular director, management company, contractor, or technology provider.
 
-### 6.19.25 Records Access, Confidentiality, and Redaction Policy
+### 10.19.25 Records Access, Confidentiality, and Redaction Policy
 
 The Records Access, Confidentiality, and Redaction Policy should establish procedures that support lawful homeowner records inspection while protecting legitimately restricted information.
 
@@ -14293,7 +14293,7 @@ Where legally permissible, restricted records should remain identifiable through
 
 Access restrictions should be supported by applicable authority rather than personal or administrative preference.
 
-### 6.19.26 Artificial Intelligence and Operational Decision Support Policy
+### 10.19.26 Artificial Intelligence and Operational Decision Support Policy
 
 The Artificial Intelligence and Operational Decision Support Policy should establish acceptable uses of AI within association operations.
 
@@ -14328,7 +14328,7 @@ Artificial intelligence should not independently exercise contractual, financial
 
 The association should ensure that AI-generated information remains traceable to original source records and subject to appropriate human verification.
 
-### 6.19.27 Vendor Termination and Transition Policy
+### 10.19.27 Vendor Termination and Transition Policy
 
 The Vendor Termination and Transition Policy should establish procedures for concluding vendor relationships while preserving essential services, contractual rights, financial accountability, and association records.
 
@@ -14364,7 +14364,7 @@ The policy should address:
 
 Contractual termination should not automatically eliminate unresolved property damage claims, financial recoveries, continuing warranties, or other surviving obligations.
 
-### 6.19.28 Annual Property and Vendor Review Policy
+### 10.19.28 Annual Property and Vendor Review Policy
 
 The Annual Property and Vendor Review Policy should establish the association's recurring operational assessment and continuous improvement process.
 
@@ -14399,7 +14399,7 @@ The policy should address:
 
 The annual review should produce actionable maintenance, financial, contractual, and operational recommendations for the subsequent operating year.
 
-### 6.19.29 Legal Authority and Regulatory Compliance Policy
+### 10.19.29 Legal Authority and Regulatory Compliance Policy
 
 The Legal Authority and Regulatory Compliance Policy should establish procedures for evaluating the legal and governance authority supporting significant association activities.
 
@@ -14432,7 +14432,7 @@ The policy should address:
 
 The policy should distinguish statutory requirements from discretionary operating practices and should identify circumstances requiring qualified professional review.
 
-### 6.19.30 Homeowner Maintenance Communication Policy
+### 10.19.30 Homeowner Maintenance Communication Policy
 
 The Homeowner Maintenance Communication Policy should establish consistent communication practices concerning property maintenance, vendor activities, service interruptions, emergency conditions, and maintenance requests.
 
@@ -14466,7 +14466,7 @@ Homeowner communication should remain factual, respectful, timely, and consisten
 
 Detailed homeowner service and communication procedures are addressed in Chapter 7.
 
-### 6.19.31 Responsibility Assignment Matrix
+### 10.19.31 Responsibility Assignment Matrix
 
 The association should maintain a Responsibility Assignment Matrix identifying the roles responsible for administering significant operating policies.
 
@@ -14502,7 +14502,7 @@ However, combining administrative responsibilities should not eliminate independ
 
 A RACI designation does not independently establish legal authority or override formally adopted banking and purchasing controls.
 
-### 6.19.32 Approval Authority Matrix
+### 10.19.32 Approval Authority Matrix
 
 The association should maintain an Approval Authority Matrix distinguishing routine administrative decisions from matters requiring formal governance authorization.
 
@@ -14528,7 +14528,7 @@ The association should establish actual financial thresholds and approval requir
 
 Administrative delegation should identify the limitations of the delegated authority.
 
-### 6.19.33 Policy Development and Approval Lifecycle
+### 10.19.33 Policy Development and Approval Lifecycle
 
 Operating policies should progress through a documented development, approval, implementation, and review lifecycle.
 
@@ -14553,7 +14553,7 @@ A policy should not be treated as effective solely because it has been drafted, 
 
 The association should verify that required adoption, notice, consultation, and effective-date requirements have been satisfied.
 
-### 6.19.34 Policy Adoption and Homeowner Notification
+### 10.19.34 Policy Adoption and Homeowner Notification
 
 Operating policies affecting homeowners should be communicated through appropriate association channels.
 
@@ -14578,7 +14578,7 @@ Applicable policy adoption and homeowner notification requirements should be ver
 
 The association should preserve the final approved policy, approval record, effective date, and evidence of required notification.
 
-### 6.19.35 Policy Exceptions and Administrative Discretion
+### 10.19.35 Policy Exceptions and Administrative Discretion
 
 Operating policies should provide a reasonable mechanism for addressing unusual circumstances without encouraging arbitrary or inconsistent treatment.
 
@@ -14606,7 +14606,7 @@ However, recurring requests for similar exceptions may indicate that the existin
 
 An exception cannot authorize conduct prohibited by applicable law or governing documents.
 
-### 6.19.36 Policy Review Frequency
+### 10.19.36 Policy Review Frequency
 
 Operating policies should receive periodic review to ensure they remain relevant, effective, legally appropriate, and financially sustainable.
 
@@ -14633,7 +14633,7 @@ These intervals are illustrative administrative recommendations.
 
 Actual review frequencies should reflect applicable requirements, operational risks, contractual commitments, and the association's administrative capabilities.
 
-### 6.19.37 Policy Version Control and Revision History
+### 10.19.37 Policy Version Control and Revision History
 
 Every significant operating policy should maintain a documented revision history.
 
@@ -14664,7 +14664,7 @@ Superseded policies should remain available as historical records according to a
 
 The association should be able to determine which policy version was effective when a particular historical decision was made.
 
-### 6.19.38 Policy Compliance and Required Evidence
+### 10.19.38 Policy Compliance and Required Evidence
 
 An operating policy should establish not only what individuals are expected to do but also how compliance can be demonstrated.
 
@@ -14692,7 +14692,7 @@ The association should avoid relying exclusively on statements that a policy was
 
 Documentation should remain proportionate to the significance, financial value, and risk of the activity.
 
-### 6.19.39 Policy Noncompliance and Corrective Action
+### 10.19.39 Policy Noncompliance and Corrective Action
 
 When an operating policy is not followed, the association should evaluate the circumstances and determine an appropriate corrective response.
 
@@ -14718,7 +14718,7 @@ Corrective actions should remain consistent with applicable governing authority,
 
 The association should not invent penalties or disciplinary measures after an incident occurs.
 
-### 6.19.40 Policy Accessibility and Homeowner Transparency
+### 10.19.40 Policy Accessibility and Homeowner Transparency
 
 Approved policies affecting homeowners should be reasonably accessible through the association's designated records and communication systems.
 
@@ -14747,7 +14747,7 @@ The summary should not replace or materially misrepresent the approved policy.
 
 **Homeowners should be able to understand the rules and procedures governing their association without having to rely on informal explanations from individual board members.**
 
-### 6.19.41 Policy Training and Administrative Implementation
+### 10.19.41 Policy Training and Administrative Implementation
 
 Written policies provide limited operational value unless the individuals responsible for administering them understand their requirements.
 
@@ -14773,7 +14773,7 @@ The association should preserve appropriate training materials and orientation r
 
 A new board member should not be expected to independently reconstruct the association's administrative practices.
 
-### 6.19.42 Policy Integration and Prevention of Redundancy
+### 10.19.42 Policy Integration and Prevention of Redundancy
 
 Operating policies should function as an integrated governance system rather than as independent documents containing conflicting requirements.
 
@@ -14801,7 +14801,7 @@ The association should maintain a single authoritative source for each significa
 
 Duplicated policy language may create confusion when one document is updated but another retains superseded requirements.
 
-### 6.19.43 Policy Management and Digital Administration
+### 10.19.43 Policy Management and Digital Administration
 
 The association should maintain operating policies within a centralized, association-controlled digital environment.
 
@@ -14832,7 +14832,7 @@ The association should be able to identify its current policies and retrieve his
 
 Policy documentation should remain accessible throughout changes in board membership and management arrangements.
 
-### 6.19.44 Artificial Intelligence and Policy Administration
+### 10.19.44 Artificial Intelligence and Policy Administration
 
 Artificial intelligence may assist authorized association representatives with developing, organizing, retrieving, comparing, and evaluating operating policies.
 
@@ -14859,7 +14859,7 @@ The system should clearly distinguish approved policies from drafts, recommendat
 
 An AI-generated interpretation should not override the authoritative policy or the association's established approval procedures.
 
-### 6.19.45 Policy Implementation Roadmap
+### 10.19.45 Policy Implementation Roadmap
 
 A self-managed association may implement recommended operating policies progressively according to financial exposure, operational risk, and administrative priorities.
 
@@ -14879,7 +14879,7 @@ The association should prioritize controls addressing significant existing risks
 
 Policies necessary to satisfy existing legal or contractual obligations should not be postponed merely because they appear in a later implementation phase.
 
-### 6.19.46 Minimum Operating Policy Framework for Small Associations
+### 10.19.46 Minimum Operating Policy Framework for Small Associations
 
 Smaller associations may consolidate the recommended policies into a limited number of comprehensive operational documents.
 
@@ -14901,7 +14901,7 @@ The association should determine the appropriate level of documentation based on
 
 **The effectiveness of an operating policy framework is determined by the quality of its implementation, not the number of policies adopted.**
 
-### 6.19.47 Operating Policy Register
+### 10.19.47 Operating Policy Register
 
 The association should maintain a centralized Operating Policy Register documenting the current status of all adopted policies.
 
@@ -14930,7 +14930,7 @@ The register should identify policies that have been approved but not fully impl
 
 Formal adoption alone does not establish effective operational compliance.
 
-### 6.19.48 Operating Policy Performance Indicators
+### 10.19.48 Operating Policy Performance Indicators
 
 The association may establish measurable indicators to evaluate the effectiveness of its operating policy framework.
 
@@ -14956,7 +14956,7 @@ Where no applicable activities exist during a review period, the corresponding i
 
 The association should avoid measuring policy effectiveness solely by the absence of reported violations because inadequate monitoring may prevent deficiencies from being identified.
 
-### 6.19.49 Annual Operating Policy Review Checklist
+### 10.19.49 Annual Operating Policy Review Checklist
 
 The association should conduct an annual review of its property and vendor management operating policies.
 
@@ -15110,7 +15110,7 @@ The association should conduct an annual review of its property and vendor manag
 
 ☐ Present significant findings and recommendations to the board
 
-### 6.19.50 Operating Policy Summary
+### 10.19.50 Operating Policy Summary
 
 Written operating policies transform association governance from a collection of individual preferences and informal practices into a standardized, accountable, and sustainable operating system.
 
@@ -15143,7 +15143,7 @@ The objective is to establish an institutional operating system in which the ass
 
 **Governing documents establish authority. Operating policies establish expectations. Procedures establish how responsibilities are performed. Records demonstrate what occurred. Together, these elements create an accountable operating system that allows the association to remain effective regardless of who serves on its board.**
 
-## 6.20 Chapter Summary
+## 10.20 Chapter Summary
 
 Effective property and vendor management requires more than maintaining common property, hiring contractors, responding to homeowner requests, and paying invoices. It requires an integrated operating system that connects legal authority, property stewardship, preventive maintenance, competitive procurement, contractual accountability, financial controls, and institutional knowledge.
 

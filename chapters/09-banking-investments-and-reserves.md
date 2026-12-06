@@ -1,16 +1,16 @@
-# Chapter 5: Banking, Investments, and Reserves
+# Chapter 9: Banking, Investments, and Reserves
 
 Cash Management, Reserve Planning, and Investment Oversight
 
 Chapter purpose: Establish a responsible, transparent, and sustainable system for managing association cash, maintaining adequate reserves, protecting financial assets, and overseeing investments.
 
-## 5.1 Introduction
+## 9.1 Introduction
 
 A homeowners association is responsible for protecting and managing money collected from its members. These funds are association assets, not the personal assets of directors, officers, or management personnel. Responsible stewardship requires collecting assessments, paying authorized expenses, maintaining operating cash, funding future expenditures, safeguarding financial records, and adopting a conservative investment strategy.
 
 Self-managed associations must directly oversee functions often delegated to management companies. Their financial system should be organized around protection, transparency, liquidity, accountability, and long-term sustainability. The goal is not to maximize returns; it is to fulfill present and future obligations without avoidable burdens on homeowners.
 
-## **5.2 Ownership and Control of Association Funds**
+## **9.2 Ownership and Control of Association Funds**
 
 All money collected, accumulated, or earned by the association constitutes an asset of the association, subject to applicable legal and financial restrictions. Directors, officers, management companies, employees, and contractors act as stewards of these assets and do not acquire personal ownership or unrestricted authority over them.
 
@@ -18,7 +18,7 @@ Association bank and investment accounts should be established under the associa
 
 Although a management company may administer financial transactions through authorized arrangements, the association should retain ownership, financial visibility, access to records, and the ability to assume direct control of its assets without unnecessary disruption.
 
-### **5.2.1 Association Financial Independence**
+### **9.2.1 Association Financial Independence**
 
 The association should maintain sufficient institutional control over its financial assets to continue operating independently of any individual director, officer, employee, or management company.
 
@@ -38,7 +38,7 @@ Financial independence requires that:
 
 The association should not enter into banking or management arrangements that unnecessarily restrict its ability to access, transfer, or administer its own financial assets.
 
-### **5.2.2 Board and Officer Responsibilities**
+### **9.2.2 Board and Officer Responsibilities**
 
 Financial stewardship is a collective responsibility of the board. Individual officers may perform designated financial functions, but the delegation of these responsibilities does not eliminate the board’s obligation to provide appropriate oversight.
 
@@ -53,7 +53,7 @@ Financial stewardship is a collective responsibility of the board. Individual of
 
 No officer possesses unrestricted financial authority solely by virtue of holding an elected position. Financial authority must originate from applicable law, the governing documents, adopted policies, or properly approved board resolutions.
 
-### **5.2.3 Banking Authority Resolution**
+### **9.2.3 Banking Authority Resolution**
 
 The board should adopt and maintain a formal banking authority resolution establishing who may administer association financial accounts and under what conditions.
 
@@ -81,7 +81,7 @@ The resolution should identify:
 
 Banking authority should be reviewed annually and whenever changes occur in board membership, officer assignments, administrative personnel, or management arrangements.
 
-### **5.2.4 Separation of Ownership, Authority, and Administration**
+### **9.2.4 Separation of Ownership, Authority, and Administration**
 
 An effective financial governance structure distinguishes between ownership, decision-making authority, administrative execution, and independent oversight.
 
@@ -113,7 +113,7 @@ Independent review, reporting, and accountability apply throughout the structure
 
 This separation prevents administrative convenience from becoming unrestricted financial authority. Individuals may perform multiple functions in smaller associations, provided that appropriate independent review and authorization controls remain in place.
 
-### **5.2.5 Financial Accountability and Continuity**
+### **9.2.5 Financial Accountability and Continuity**
 
 The association’s financial system must remain functional regardless of changes in leadership, personnel, or service providers. Banking relationships, investment records, financial authorizations, and account information should be maintained as institutional records rather than personal knowledge.
 
@@ -124,7 +124,7 @@ Departing directors, officers, employees, and management companies should prompt
 Directors and officers are entrusted with the association’s financial resources for the duration of their authorized service. Their responsibility is to preserve those resources and leave a financial system that their successors can independently administer, understand, and verify.
 
 
-## **5.3 Establishing the Banking Structure**
+## **9.3 Establishing the Banking Structure**
 
 An association’s banking structure should reflect its financial obligations, operational requirements, and long-term funding objectives. A properly organized banking system distinguishes between money available for ordinary operations, funds accumulated for future capital expenditures, and resources designated for specific purposes.
 
@@ -132,7 +132,7 @@ The objective is to establish a banking structure that provides financial visibi
 
 The number and type of accounts should reflect the association’s size, financial complexity, liquidity requirements, and internal control capabilities.
 
-### **5.3.1 Operating Accounts**
+### **9.3.1 Operating Accounts**
 
 Operating accounts serve as the primary financial mechanism for conducting the association’s day-to-day business. Regular homeowner assessments and other unrestricted operating revenue are deposited and allocated according to the approved annual budget and accounting procedures.
 
@@ -158,7 +158,7 @@ Maintaining an operating balance equivalent to two to three months of ordinary o
 
 Excess operating cash may be placed in an interest-bearing account, provided that sufficient liquidity remains available to satisfy anticipated obligations.
 
-### **5.3.2 Reserve Accounts**
+### **9.3.2 Reserve Accounts**
 
 Reserve accounts hold funds accumulated for the anticipated repair, restoration, and replacement of assets for which the association has financial responsibility.
 
@@ -186,7 +186,7 @@ Reserve accounts may include savings accounts, insured deposit products, certifi
 
 The availability and maturity of reserve investments should correspond to anticipated capital expenditures identified through the association’s reserve study and long-term financial planning.
 
-### **5.3.3 Designated and Restricted Funds**
+### **9.3.3 Designated and Restricted Funds**
 
 An association may establish additional accounts or separately tracked financial balances for specific purposes beyond ordinary operations and capital replacement.
 
@@ -206,7 +206,7 @@ A board-designated fund should be distinguished from a legally or contractually 
 
 Not every designated fund requires a separate bank account. Where permitted, accounting systems may maintain distinct fund balances within a shared financial account, provided that ownership, restrictions, and available balances remain independently identifiable.
 
-### **5.3.4 Recommended Banking Architecture**
+### **9.3.4 Recommended Banking Architecture**
 
 A self-managed association should establish a banking architecture that separates financial resources according to their intended use and anticipated availability.
 
@@ -252,7 +252,7 @@ This architecture represents the classification of association funds rather than
 
 Regardless of the number of financial institutions or accounts used, all financial activity should be incorporated into a unified accounting and reporting system.
 
-### **5.3.5 Transfers Between Financial Accounts**
+### **9.3.5 Transfers Between Financial Accounts**
 
 Transfers between association accounts should be treated as controlled financial transactions rather than informal administrative activities.
 
@@ -264,7 +264,7 @@ Routine transfers conducted under an approved budget or investment policy may be
 
 Internal account transfers should not be incorrectly reported as association income or operating expenditures.
 
-### **5.3.6 Banking Simplification and Efficiency**
+### **9.3.6 Banking Simplification and Efficiency**
 
 The association should periodically evaluate its banking structure to determine whether each account continues to serve a legitimate financial or operational purpose.
 
@@ -277,7 +277,7 @@ The preferred banking structure is the simplest arrangement that adequately sati
 **Every dollar held by the association should have an identifiable balance, a documented purpose, an established level of financial authority, and a clear accounting record.**
 
 
-## **5.4 Selecting Financial Institutions**
+## **9.4 Selecting Financial Institutions**
 
 The selection of financial institutions is an important component of association financial governance. Banking relationships should be established through an objective evaluation of financial security, institutional stability, administrative capabilities, liquidity, cost, and investment opportunities.
 
@@ -285,7 +285,7 @@ The association should select financial institutions that support its operationa
 
 The primary objective is to protect association assets while maintaining efficient financial administration, reasonable investment returns, and uninterrupted access to funds.
 
-### **5.4.1 Financial Institution Selection Criteria**
+### **9.4.1 Financial Institution Selection Criteria**
 
 The board should evaluate prospective financial institutions using consistent and documented criteria.
 
@@ -306,7 +306,7 @@ The board should evaluate prospective financial institutions using consistent an
 
 Financial institutions should be evaluated based on their overall suitability rather than a single characteristic, such as interest rates, promotional incentives, or banking fees.
 
-### **5.4.2 Types of Financial Institutions**
+### **9.4.2 Types of Financial Institutions**
 
 An association may maintain financial relationships with multiple institutions depending on its operational, investment, and reserve funding requirements.
 
@@ -324,7 +324,7 @@ The association is not required to maintain all financial assets within a single
 
 However, maintaining multiple financial relationships should provide a demonstrable benefit sufficient to justify the additional administrative and reconciliation requirements.
 
-### **5.4.3 Federal Deposit Insurance**
+### **9.4.3 Federal Deposit Insurance**
 
 Federal deposit insurance protects eligible deposits against the failure of an insured financial institution, subject to applicable coverage limits and ownership classifications.
 
@@ -402,7 +402,7 @@ Although Treasury securities provide strong credit protection, their market valu
 
 Deposit insurance and government-backed securities represent different forms of financial protection and should not be treated as interchangeable.
 
-### **5.4.4 Insured Cash Management Services**
+### **9.4.4 Insured Cash Management Services**
 
 Associations maintaining substantial reserve balances may benefit from insured deposit placement services that distribute eligible funds across multiple participating financial institutions.
 
@@ -421,7 +421,7 @@ Before participating, the association should evaluate program fees, withdrawal r
 
 Coverage should be independently confirmed rather than assumed based solely on the advertised program capacity.
 
-### **5.4.5 Banking Costs and Financial Efficiency**
+### **9.4.5 Banking Costs and Financial Efficiency**
 
 Banking services represent an operational expense and should be evaluated in the same manner as other association services.
 
@@ -451,7 +451,7 @@ A financial institution offering nominally free checking may impose other transa
 
 The board should evaluate the net financial benefit of each banking relationship after considering both direct expenses and potential lost investment income.
 
-### **5.4.6 Financial Institution Diversification**
+### **9.4.6 Financial Institution Diversification**
 
 Maintaining all association assets within a single financial institution may create unnecessary concentration risk.
 
@@ -470,7 +470,7 @@ Diversification should be proportional to the association’s financial assets a
 
 The objective is not to maximize the number of financial institutions but to avoid unnecessary financial exposure and operational dependency.
 
-### **5.4.7 Competitive Banking Review**
+### **9.4.7 Competitive Banking Review**
 
 The association should conduct a documented competitive review of its banking relationships at least once every three years as a recommended governance practice.
 
@@ -498,7 +498,7 @@ The review process should include:
 
 Existing financial institutions should be permitted to compete for continued association business. A competitive review does not necessarily require changing institutions when existing arrangements remain financially and operationally advantageous.
 
-### **5.4.8 Conflicts of Interest and Personal Financial Benefits**
+### **9.4.8 Conflicts of Interest and Personal Financial Benefits**
 
 Financial institutions should be selected exclusively in the interests of the association.
 
@@ -508,7 +508,7 @@ Association banking relationships should not be established or maintained for th
 
 Any interest income, cash rewards, rebates, or financial incentives generated through the use of association assets should accrue to the association and be appropriately recorded.
 
-### **5.4.9 Financial Institution Register**
+### **9.4.9 Financial Institution Register**
 
 The association should maintain a centralized register of all approved financial institutions and associated accounts.
 
@@ -534,7 +534,7 @@ The register should be reviewed annually and updated whenever financial institut
 **The association’s banking relationships should be established for the benefit of the association as a permanent institution, not for the convenience or personal benefit of those temporarily responsible for its administration.**
 
 
-## **5.5 Cash Management**
+## **9.5 Cash Management**
 
 Cash management is the process of forecasting, monitoring, allocating, and controlling the association’s available financial resources to ensure that obligations are satisfied when they become due. Effective cash management requires more than maintaining a positive bank balance; it requires understanding when money will be received, when expenditures will occur, and what financial commitments already exist.
 
@@ -542,7 +542,7 @@ The association should maintain sufficient liquidity to support uninterrupted op
 
 The objective is to maintain financial stability while ensuring that association funds are neither unnecessarily idle nor prematurely committed.
 
-### **5.5.1 Cash Management Principles**
+### **9.5.1 Cash Management Principles**
 
 The association should establish its cash management practices around the following principles:
 
@@ -562,7 +562,7 @@ The association should establish its cash management practices around the follow
 
 Cash management decisions should consider both the association’s immediate obligations and its long-term financial responsibilities.
 
-### **5.5.2 Rolling Twelve-Month Cash Flow Forecast**
+### **9.5.2 Rolling Twelve-Month Cash Flow Forecast**
 
 The treasurer should maintain a rolling twelve-month cash flow forecast that identifies anticipated receipts, expenditures, financial commitments, and available balances.
 
@@ -587,7 +587,7 @@ The forecast should be updated monthly and whenever material financial circumsta
 
 The forecast should always extend twelve months into the future rather than ending at the conclusion of the current fiscal year.
 
-### **5.5.3 Budgeting Versus Cash Flow Management**
+### **9.5.3 Budgeting Versus Cash Flow Management**
 
 Although budgeting and cash management are closely related, they serve different financial purposes.
 
@@ -608,7 +608,7 @@ Conversely, an association may maintain substantial cash balances while operatin
 
 Both financial tools are necessary to determine the association’s actual financial condition.
 
-### **5.5.4 Understanding Available Cash**
+### **9.5.4 Understanding Available Cash**
 
 The balance reported by a financial institution does not necessarily represent money available for discretionary spending.
 
@@ -657,7 +657,7 @@ In this hypothetical example, although the association maintains $150,000 in cas
 
 Financial decisions should therefore be based on available and projected cash rather than total bank balances.
 
-### **5.5.5 Minimum Operating Liquidity Requirements**
+### **9.5.5 Minimum Operating Liquidity Requirements**
 
 The board should establish a minimum operating liquidity policy defining the amount of accessible cash necessary to maintain uninterrupted operations.
 
@@ -681,7 +681,7 @@ Reserve funds and other restricted financial resources should not be included wh
 
 Falling below the established liquidity target should trigger a documented financial review and corrective action rather than an automatic transfer from reserve accounts.
 
-### **5.5.6 Seasonal Cash Flow Management**
+### **9.5.6 Seasonal Cash Flow Management**
 
 Associations frequently experience predictable fluctuations in cash requirements throughout the year. These fluctuations are particularly important in Minnesota, where landscaping, snow removal, property maintenance, and insurance expenses may follow different seasonal payment schedules.
 
@@ -707,7 +707,7 @@ The timing of expenditures should be incorporated into the association’s cash 
 
 A predictable seasonal increase in expenses should not be treated as an unexpected financial emergency.
 
-### **5.5.7 Accounts Payable and Payment Scheduling**
+### **9.5.7 Accounts Payable and Payment Scheduling**
 
 Cash management requires the timely payment of legitimate financial obligations. Delaying vendor payments may temporarily increase reported cash balances while concealing the association’s actual financial commitments.
 
@@ -735,7 +735,7 @@ Where financially advantageous, the association may negotiate consistent monthly
 
 Vendor payment scheduling should support financial stability without compromising contractual compliance or professional relationships.
 
-### **5.5.8 Assessment Collection and Cash Flow Reliability**
+### **9.5.8 Assessment Collection and Cash Flow Reliability**
 
 Regular homeowner assessments generally represent the association’s primary source of operating revenue. Reliable collection procedures are therefore essential to effective cash management.
 
@@ -747,7 +747,7 @@ The cash flow forecast should incorporate reasonable collection assumptions base
 
 Collection procedures should remain consistent with applicable law, governing documents, and the association’s adopted collection policy.
 
-### **5.5.9 Management of Excess Operating Cash**
+### **9.5.9 Management of Excess Operating Cash**
 
 Operating cash exceeding established liquidity requirements may be maintained in appropriate interest-bearing financial products.
 
@@ -767,7 +767,7 @@ These arrangements are illustrative rather than mandatory. Actual allocations sh
 
 Operating cash should not be committed to long-term investments solely to obtain a higher interest rate.
 
-### **5.5.10 Cash Flow Deficiencies and Corrective Action**
+### **9.5.10 Cash Flow Deficiencies and Corrective Action**
 
 A projected cash deficiency occurs when anticipated available financial resources are insufficient to satisfy expected obligations or maintain established minimum liquidity requirements.
 
@@ -791,7 +791,7 @@ Reserve transfers, borrowing, special assessments, and assessment increases shou
 
 Any corrective action involving restricted funds or additional homeowner obligations must comply with applicable authorization requirements.
 
-### **5.5.11 Cash Management Performance Indicators**
+### **9.5.11 Cash Management Performance Indicators**
 
 The treasurer should incorporate cash management performance indicators into monthly financial reporting to help the board identify emerging financial risks.
 
@@ -857,7 +857,7 @@ This simplified calculation excludes extraordinary expenditures and additional c
 
 This measurement provides a useful standardized indicator but should not replace a comprehensive cash flow forecast. Average daily expenditures may not adequately reflect seasonal obligations or extraordinary payments.
 
-### **5.5.12 Cash Management and Financial Sustainability**
+### **9.5.12 Cash Management and Financial Sustainability**
 
 Effective cash management requires the association to anticipate financial obligations rather than merely react to them. Maintaining substantial bank balances does not necessarily demonstrate financial health if those balances are committed, restricted, or accumulated through delayed payments.
 
@@ -868,7 +868,7 @@ The board should evaluate financial performance based on its ability to satisfy 
 **Cash management is not measured by how much money the association possesses today, but by its ability to meet its obligations tomorrow without compromising its financial responsibilities in the future.**
 
 
-## **5.6 Internal Banking Controls**
+## **9.6 Internal Banking Controls**
 
 Internal banking controls establish the procedures, authorization requirements, and oversight mechanisms necessary to protect association funds from unauthorized expenditures, administrative errors, fraud, and financial misconduct.
 
@@ -878,7 +878,7 @@ Internal controls are not intended to discourage volunteer participation or impl
 
 The fundamental principle of internal banking control is that no individual should possess unrestricted authority to initiate, authorize, execute, record, and reconcile a financial transaction without independent oversight.
 
-### **5.6.1 Separation of Financial Duties**
+### **9.6.1 Separation of Financial Duties**
 
 Separation of duties distributes financial responsibilities among multiple individuals to reduce the likelihood of unauthorized activity, administrative errors, and conflicts of interest.
 
@@ -899,7 +899,7 @@ The association should distinguish between requesting an expenditure, verifying 
 
 In smaller associations, limited personnel may require individuals to perform multiple financial functions. When complete separation of duties is impractical, compensating controls should be established, including independent statement reviews, transaction notifications, dual authorization, and documented monthly financial oversight.
 
-### **5.6.2 Financial Transaction Authorization**
+### **9.6.2 Financial Transaction Authorization**
 
 Every association expenditure should have a legitimate operational purpose, an identifiable source of authorization, sufficient available funding, and appropriate supporting documentation.
 
@@ -921,7 +921,7 @@ Inclusion within an approved budget does not eliminate the requirement to verify
 
 Similarly, authorization to execute a banking transaction does not independently authorize an individual to commit the association to an expenditure.
 
-### **5.6.3 Payment Approval Thresholds**
+### **9.6.3 Payment Approval Thresholds**
 
 The board should establish financial approval thresholds that balance administrative efficiency with appropriate financial oversight.
 
@@ -950,7 +950,7 @@ Previously approved contractual payments should not require repetitive board res
 
 Artificially dividing purchases, invoices, or contractual commitments to circumvent authorization thresholds should be prohibited.
 
-### **5.6.4 Dual Authorization and Banking Signatories**
+### **9.6.4 Dual Authorization and Banking Signatories**
 
 Dual authorization requires the participation of two independently authorized individuals in approving or executing designated financial transactions.
 
@@ -994,7 +994,7 @@ Whenever available, dual authorization should be enforced through the financial 
 
 A policy requiring two signatures provides limited protection when a financial institution permits either individual to independently execute the transaction.
 
-### **5.6.5 Electronic Banking Access and Security**
+### **9.6.5 Electronic Banking Access and Security**
 
 Electronic banking systems provide substantial administrative efficiency but introduce financial and cybersecurity risks that must be appropriately managed.
 
@@ -1015,7 +1015,7 @@ Electronic banking security requirements should include individual user credenti
 
 Shared usernames, passwords, authentication devices, and verification codes should be prohibited.
 
-### **5.6.6 Checks, ACH Payments, and Wire Transfers**
+### **9.6.6 Checks, ACH Payments, and Wire Transfers**
 
 The association should establish standardized procedures for each authorized payment method.
 
@@ -1035,7 +1035,7 @@ Changes to vendor banking instructions should be independently verified using pr
 
 Where available, the association should consider fraud prevention services such as positive pay, ACH debit filters, and configurable transaction limits.
 
-### **5.6.7 Association Credit Cards and Purchasing Controls**
+### **9.6.7 Association Credit Cards and Purchasing Controls**
 
 Association credit cards may provide a convenient mechanism for purchasing approved supplies, technology services, administrative resources, and other legitimate operational necessities.
 
@@ -1069,7 +1069,7 @@ Any financial rewards generated through association-owned credit card accounts s
 
 Credit card balances should ordinarily be paid in full by their due dates to avoid unnecessary interest charges and financing expenses.
 
-### **5.6.8 Reimbursements and Conflicts of Interest**
+### **9.6.8 Reimbursements and Conflicts of Interest**
 
 Directors, officers, employees, and authorized volunteers may occasionally incur legitimate expenses on behalf of the association.
 
@@ -1097,7 +1097,7 @@ This differs from routinely directing association expenditures through personal 
 
 Legitimate reimbursements should not be unnecessarily restricted when they provide demonstrable operational benefits to the association.
 
-### **5.6.9 Transaction Monitoring and Notifications**
+### **9.6.9 Transaction Monitoring and Notifications**
 
 The association should establish proactive transaction monitoring procedures rather than relying exclusively on monthly financial statements to identify unauthorized activity.
 
@@ -1119,7 +1119,7 @@ Transaction notifications should be distributed to more than one authorized indi
 
 An individual executing a financial transaction should not be the only individual receiving notification of that transaction.
 
-### **5.6.10 Monthly Bank Reconciliation**
+### **9.6.10 Monthly Bank Reconciliation**
 
 Every association bank account, investment account, and credit card account should undergo monthly reconciliation.
 
@@ -1169,7 +1169,7 @@ Unexplained reconciliation differences should not be eliminated through unsuppor
 
 All adjustments should identify their underlying financial cause and include sufficient documentation to support independent verification.
 
-### **5.6.11 Financial Exceptions and Corrective Action**
+### **9.6.11 Financial Exceptions and Corrective Action**
 
 An internal banking control system should establish procedures for identifying, documenting, investigating, and resolving deviations from approved financial policies.
 
@@ -1191,7 +1191,7 @@ The appropriate response should reflect the nature, severity, frequency, and fin
 
 Emergency expenditures should follow a previously approved emergency authorization procedure. When advance authorization is impractical, the expenditure should be promptly documented, reported, and independently reviewed.
 
-### **5.6.12 Financial Audit Trail and Documentation**
+### **9.6.12 Financial Audit Trail and Documentation**
 
 Every financial transaction should produce a permanent and independently verifiable audit trail.
 
@@ -1235,7 +1235,7 @@ Financial records should be maintained in the association’s centralized digita
 
 Transaction records should not exist exclusively within personal email accounts, privately maintained spreadsheets, individual computers, or a management company’s proprietary system.
 
-### **5.6.13 Prohibited Banking Practices**
+### **9.6.13 Prohibited Banking Practices**
 
 The association should expressly prohibit financial practices that undermine transparency, accountability, or established internal controls.
 
@@ -1271,7 +1271,7 @@ Prohibited practices should include:
 
 Suspected violations should be investigated objectively, with appropriate documentation, procedural fairness, and corrective action.
 
-### **5.6.14 Banking Access During Leadership Transitions**
+### **9.6.14 Banking Access During Leadership Transitions**
 
 Changes in board membership, officer assignments, administrative personnel, or management arrangements should trigger an immediate review of banking access and financial authority.
 
@@ -1283,7 +1283,7 @@ Departing representatives should not retain financial access solely because thei
 
 The association should retain institutional control throughout the transition process without relying on the continued cooperation of a former director, employee, or management company.
 
-### **5.6.15 Internal Control Effectiveness**
+### **9.6.15 Internal Control Effectiveness**
 
 Internal banking controls should be evaluated periodically to determine whether they remain appropriate for the association’s financial size, operational complexity, technological capabilities, and exposure to financial risk.
 
@@ -1309,7 +1309,7 @@ When deficiencies are identified, the board should determine whether existing po
 **An effective internal banking control system protects association funds without unnecessarily obstructing legitimate operations. Its purpose is to establish an environment in which financial decisions are authorized, expenditures are justified, transactions are independently verifiable, and no individual operates beyond reasonable institutional oversight.**
 
 
-## **5.7 Reserve Planning**
+## **9.7 Reserve Planning**
 
 Reserve planning is the systematic process of identifying, evaluating, and funding the association’s future major repair and replacement obligations. Whereas the annual operating budget supports current services and routine maintenance, reserve planning addresses the gradual deterioration of property and infrastructure over extended periods.
 
@@ -1319,7 +1319,7 @@ Inadequate reserve planning may result in emergency special assessments, increas
 
 The objective is to establish a financially sustainable system that anticipates major expenditures and accumulates sufficient resources before those expenditures become necessary.
 
-### **5.7.1 Purpose of Reserve Funds**
+### **9.7.1 Purpose of Reserve Funds**
 
 Reserve funds represent accumulated financial resources intended to satisfy anticipated long-term repair and replacement obligations.
 
@@ -1336,7 +1336,7 @@ The appropriate funding source for emergency expenditures and capital improvemen
 
 Reserve funds should not automatically become available for discretionary projects merely because sufficient money has accumulated.
 
-### **5.7.2 Intergenerational Financial Responsibility**
+### **9.7.2 Intergenerational Financial Responsibility**
 
 One of the primary objectives of reserve planning is to establish financial fairness between current and future homeowners.
 
@@ -1362,7 +1362,7 @@ Underfunding reserves may temporarily reduce assessments for current homeowners 
 
 Reserve funding should therefore be based on identifiable financial obligations rather than arbitrary accumulation targets.
 
-### **5.7.3 Association Maintenance Responsibility**
+### **9.7.3 Association Maintenance Responsibility**
 
 Before including an asset within the reserve study, the association should determine whether it possesses the legal or contractual responsibility to maintain, repair, or replace that asset.
 
@@ -1387,7 +1387,7 @@ Expanding association maintenance responsibilities may create permanent financia
 
 The reserve study should reflect authorized responsibilities rather than independently establish new ones.
 
-### **5.7.4 Reserve Component Inventory**
+### **9.7.4 Reserve Component Inventory**
 
 The association should maintain a comprehensive inventory of major components for which it has established repair or replacement responsibility.
 
@@ -1413,7 +1413,7 @@ Each reserve component should have an identifiable record containing sufficient 
 
 The component inventory should be maintained as part of the association’s institutional records and updated whenever assets are added, removed, repaired, replaced, or materially altered.
 
-### **5.7.5 Reserve Study Methodology**
+### **9.7.5 Reserve Study Methodology**
 
 A reserve study combines physical asset evaluation with long-term financial analysis to determine the association’s anticipated capital expenditures and recommended funding requirements.
 
@@ -1451,7 +1451,7 @@ Annual contributions, investment strategy, and capital replacement schedule
 
 A reserve study provides financial and technical recommendations. The board remains responsible for evaluating those recommendations and adopting an appropriate funding plan consistent with applicable requirements.
 
-### **5.7.6 Reserve Planning Horizon**
+### **9.7.6 Reserve Planning Horizon**
 
 Reserve planning should extend sufficiently far into the future to identify major anticipated expenditures and potential funding deficiencies.
 
@@ -1467,7 +1467,7 @@ A thirty-year planning horizon is a commonly used approach for evaluating long-t
 
 The planning horizon should advance annually so the association maintains a continuous view of future financial obligations.
 
-### **5.7.7 Reserve Funding Approaches**
+### **9.7.7 Reserve Funding Approaches**
 
 Different reserve funding approaches establish different levels of financial security, homeowner contribution requirements, and exposure to unexpected expenditures.
 
@@ -1503,7 +1503,7 @@ Where statutory minimums or prescribed funding methods apply, the association mu
 
 Compliance with a statutory minimum does not necessarily establish that reserve balances are sufficient to satisfy the association’s actual long-term financial obligations.
 
-### **5.7.8 Comparison of Reserve Funding Strategies**
+### **9.7.8 Comparison of Reserve Funding Strategies**
 
 | Funding approach  | Financial protection                 | Contribution requirements           | Financial flexibility            |
 | ----------------- | ------------------------------------ | ----------------------------------- | -------------------------------- |
@@ -1526,7 +1526,7 @@ The appropriate funding strategy should reflect the association’s property con
 
 A funding strategy should not be selected solely because it produces the lowest immediate homeowner assessments.
 
-### **5.7.9 Reserve Funding Percentage**
+### **9.7.9 Reserve Funding Percentage**
 
 The reserve funding percentage provides a standardized measurement of accumulated reserve balances relative to the calculated fully funded balance.
 
@@ -1566,7 +1566,7 @@ These classifications are general planning indicators rather than statutory requ
 
 A high funding percentage does not eliminate the need to evaluate upcoming expenditures, investment liquidity, asset condition, and the accuracy of reserve study assumptions.
 
-### **5.7.10 Inflation and Replacement Cost Forecasting**
+### **9.7.10 Inflation and Replacement Cost Forecasting**
 
 Reserve planning must account for changes in the future cost of construction, materials, labor, equipment, transportation, and professional services.
 
@@ -1615,7 +1615,7 @@ Construction inflation may differ substantially from general consumer inflation.
 
 Investment earnings may partially offset inflation, but anticipated returns should not be treated as guaranteed financial resources.
 
-### **5.7.11 Preventive Maintenance and Asset Lifecycle Management**
+### **9.7.11 Preventive Maintenance and Asset Lifecycle Management**
 
 Reserve planning should be integrated with preventive maintenance and property management activities.
 
@@ -1634,7 +1634,7 @@ Preventive maintenance should not be confused with indefinite postponement of ne
 
 Deferring replacement is financially beneficial only when supported by an appropriate condition assessment and when continued operation does not create unreasonable safety, property, or financial risks.
 
-### **5.7.12 Reserve Study Review and Update Requirements**
+### **9.7.12 Reserve Study Review and Update Requirements**
 
 The reserve study should be treated as an active financial planning instrument rather than a static document prepared periodically and subsequently archived.
 
@@ -1655,7 +1655,7 @@ A comprehensive professional reserve study at least every five years may serve a
 
 Annual internal updates should not substitute indefinitely for qualified professional condition assessments.
 
-### **5.7.13 Reserve Planning and Investment Coordination**
+### **9.7.13 Reserve Planning and Investment Coordination**
 
 Reserve planning and investment management should operate as integrated financial functions.
 
@@ -1674,7 +1674,7 @@ Automatic renewal of certificates of deposit or other investments should be subj
 
 A financially adequate reserve balance provides limited operational protection when the money is unavailable at the time an expenditure becomes necessary.
 
-### **5.7.14 Reserve Funding Risk and Scenario Analysis**
+### **9.7.14 Reserve Funding Risk and Scenario Analysis**
 
 Reserve planning necessarily involves uncertainty. Actual expenditures may differ from projected amounts because of inflation, deteriorating asset conditions, unexpected failures, investment performance, or changes in association responsibilities.
 
@@ -1695,7 +1695,7 @@ At a minimum, the reserve funding plan should consider a baseline scenario, a fa
 
 The board should understand how changes in assumptions affect annual reserve contributions, investment allocations, future cash balances, and the potential need for additional homeowner assessments.
 
-### **5.7.15 Reserve Planning and Homeowner Transparency**
+### **9.7.15 Reserve Planning and Homeowner Transparency**
 
 Homeowners should receive understandable information regarding the association’s reserve position and long-term financial obligations.
 
@@ -1723,7 +1723,7 @@ Homeowners should be able to understand not only how much money the association 
 
 Reserve transparency helps establish confidence that homeowner assessments are based on identifiable financial responsibilities rather than arbitrary financial targets.
 
-### **5.7.16 Reserve Planning Performance Indicators**
+### **9.7.16 Reserve Planning Performance Indicators**
 
 The association should establish measurable indicators to evaluate the effectiveness of its reserve planning activities.
 
@@ -1744,7 +1744,7 @@ The association should establish measurable indicators to evaluate the effective
 
 These indicators should support informed financial decisions rather than encourage the board to maximize reserve balances without regard to actual financial requirements.
 
-### **5.7.17 Reserve Planning and Long-Term Financial Sustainability**
+### **9.7.17 Reserve Planning and Long-Term Financial Sustainability**
 
 Effective reserve planning establishes a connection between the physical condition of association property and the financial resources necessary to preserve it.
 
@@ -1757,7 +1757,7 @@ The association’s financial objective should be to reduce dependence on emerge
 **Reserve funds are not accumulated wealth without purpose. They represent the financial preparation necessary to fulfill obligations created through the ownership, use, and gradual deterioration of association-maintained property.**
 
 
-## **5.8 Calculating Reserve Requirements**
+## **9.8 Calculating Reserve Requirements**
 
 Calculating reserve requirements converts the association’s anticipated physical maintenance and replacement obligations into measurable financial contributions. Whereas the reserve study identifies what must be repaired or replaced and when those expenditures are expected to occur, reserve calculations determine how much money must be accumulated to satisfy those obligations.
 
@@ -1767,7 +1767,7 @@ Reserve contributions should not be determined solely by historical contribution
 
 The objective is to establish predictable and financially sustainable reserve contributions that minimize dependence on emergency special assessments, borrowing, and deferred maintenance.
 
-### **5.8.1 Fundamental Reserve Calculation Variables**
+### **9.8.1 Fundamental Reserve Calculation Variables**
 
 Each component included in the reserve study should have sufficient physical and financial information to calculate its anticipated funding requirements.
 
@@ -1786,7 +1786,7 @@ Each component included in the reserve study should have sufficient physical and
 
 These variables should be supported by available financial records, professional evaluations, historical expenditures, contractor estimates, and documented planning assumptions.
 
-### **5.8.2 Simplified Component Funding Method**
+### **9.8.2 Simplified Component Funding Method**
 
 The simplified component funding method calculates the annual contribution necessary to accumulate sufficient money before an individual component reaches the end of its remaining useful life.
 
@@ -1829,7 +1829,7 @@ Projected balance in year 10
 
 Although this calculation provides a useful starting point, it does not account for inflation, investment earnings, unexpected deterioration, interim repairs, or changes in replacement schedules.
 
-### **5.8.3 Calculating the Fully Funded Balance**
+### **9.8.3 Calculating the Fully Funded Balance**
 
 The fully funded balance represents the calculated value of the useful life already consumed by a reserve component.
 
@@ -1865,7 +1865,7 @@ Using the pavement replacement example:
 
 Component useful life consumed
 
-**50%**
+**90%**
 
 Actual funding relative to fully funded balance
 
@@ -1883,7 +1883,7 @@ The current funding deficiency of $20,000 should not be confused with the remain
 
 The first measures the shortfall against accumulated component deterioration, while the second measures the additional money required to complete the future replacement under the simplified assumptions.
 
-### **5.8.4 Accounting for Construction Inflation**
+### **9.8.4 Accounting for Construction Inflation**
 
 Replacement costs generally change over time due to increases in labor, materials, equipment, transportation, and professional service expenses.
 
@@ -1919,7 +1919,7 @@ Construction inflation may differ substantially from general consumer inflation.
 
 Historical replacement costs should not remain unchanged in the reserve study when available evidence indicates that future expenditures will be materially higher.
 
-### **5.8.5 Accounting for Investment Earnings**
+### **9.8.5 Accounting for Investment Earnings**
 
 Investment earnings can reduce the amount homeowners must contribute toward future capital expenditures. However, anticipated investment income should be based on conservative assumptions consistent with the association’s investment policy.
 
@@ -1947,7 +1947,7 @@ Investment return assumptions should account for applicable investment fees, tax
 
 The association should not adopt speculative investments or assume unusually high investment returns for the purpose of reducing required homeowner contributions.
 
-### **5.8.6 Interactive Reserve Contribution Model**
+### **9.8.6 Interactive Reserve Contribution Model**
 
 The following model demonstrates how replacement costs, existing reserve balances, construction inflation, investment earnings, and the number of participating homes affect reserve contribution requirements.
 
@@ -2009,7 +2009,7 @@ Assumes constant inflation, constant net investment returns, end-of-year contrib
 
 This model illustrates the financial relationship between replacement costs and investment earnings. It should not substitute for a comprehensive reserve study incorporating multiple assets and expenditure schedules.
 
-### **5.8.7 Multi-Component Reserve Funding**
+### **9.8.7 Multi-Component Reserve Funding**
 
 An association typically maintains multiple components with different replacement costs, useful lives, and anticipated expenditure dates.
 
@@ -2050,7 +2050,7 @@ The actual association contribution may differ when inflation, investment income
 
 The component inventory must include only assets for which the association has an established financial responsibility.
 
-### **5.8.8 Component Funding Versus Pooled Funding**
+### **9.8.8 Component Funding Versus Pooled Funding**
 
 Reserve studies may calculate contribution requirements using individual component funding or pooled cash flow methodologies.
 
@@ -2081,7 +2081,7 @@ Pooled funding should not be used to conceal inadequate reserve contributions or
 
 Both methods require accurate component inventories, reliable replacement cost estimates, and periodic financial review.
 
-### **5.8.9 Long-Term Reserve Cash Flow Projection**
+### **9.8.9 Long-Term Reserve Cash Flow Projection**
 
 A comprehensive reserve funding model should project reserve balances annually over the established planning horizon.
 
@@ -2137,7 +2137,7 @@ A declining reserve balance does not necessarily indicate financial mismanagemen
 
 The relevant question is whether the remaining balance and projected future contributions are sufficient to support subsequent obligations.
 
-### **5.8.10 Reserve Contributions and Homeowner Assessments**
+### **9.8.10 Reserve Contributions and Homeowner Assessments**
 
 Reserve contributions should be incorporated into the annual assessment calculation as a planned financial requirement rather than treated as a discretionary allocation of operating surpluses.
 
@@ -2198,7 +2198,7 @@ Investment income restricted to reserve purposes should be incorporated into the
 
 The association should avoid double-counting investment income or using restricted revenue to artificially reduce the calculated assessment requirement.
 
-### **5.8.11 Reserve Funding Sensitivity Analysis**
+### **9.8.11 Reserve Funding Sensitivity Analysis**
 
 Long-term reserve calculations depend on assumptions that may change substantially over time.
 
@@ -2242,7 +2242,7 @@ The association should evaluate whether its proposed reserve contributions remai
 
 A funding plan that succeeds only when investment returns remain high and construction inflation remains low may expose homeowners to unnecessary financial risk.
 
-### **5.8.12 Reserve Funding Deficiencies and Corrective Action**
+### **9.8.12 Reserve Funding Deficiencies and Corrective Action**
 
 When reserve calculations identify insufficient funding, the board should establish a documented corrective action plan.
 
@@ -2263,7 +2263,7 @@ The association should not artificially extend estimated component useful lives,
 
 Financial projections should accurately represent the association’s anticipated obligations, even when those projections identify difficult financial circumstances.
 
-### **5.8.13 Annual Reserve Calculation Review**
+### **9.8.13 Annual Reserve Calculation Review**
 
 Reserve contribution requirements should be recalculated during each annual budget preparation cycle.
 
@@ -2297,7 +2297,7 @@ Material changes should be documented and incorporated into the reserve funding 
 
 The board should preserve previous funding projections to evaluate forecast accuracy and understand how financial assumptions have changed over time.
 
-### **5.8.14 Reserve Calculation Documentation**
+### **9.8.14 Reserve Calculation Documentation**
 
 All reserve calculations should be reproducible and independently verifiable.
 
@@ -2321,7 +2321,7 @@ Reserve calculations should not exist exclusively within a management company’
 
 Successor directors should be able to independently reconstruct the association’s reserve funding requirements using the preserved institutional records.
 
-### **5.8.15 Reserve Calculations and Financial Sustainability**
+### **9.8.15 Reserve Calculations and Financial Sustainability**
 
 Accurate reserve calculations establish the mathematical foundation of long-term association financial sustainability.
 
@@ -2332,7 +2332,7 @@ Reserve contributions should reflect physical asset deterioration, realistic rep
 **Every dollar contributed to reserves should correspond to a documented financial obligation, an identifiable funding objective, or a justified contingency. Likewise, every known capital replacement obligation should have an established funding strategy.**
 
 
-## **5.9 Investment Policy**
+## **9.9 Investment Policy**
 
 An association’s investment policy establishes the principles, limitations, authorization requirements, and oversight procedures governing the investment of association funds. Its purpose is to preserve financial assets, maintain adequate liquidity, and generate reasonable investment income without exposing homeowners to unnecessary financial risk.
 
@@ -2342,7 +2342,7 @@ The board should adopt a formal Investment Policy Statement (IPS) before committ
 
 The objective of association investment management is not to maximize returns but to maximize financial sustainability within an acceptable level of risk.
 
-### **5.9.1 Investment Objectives and Priorities**
+### **9.9.1 Investment Objectives and Priorities**
 
 Association investment decisions should follow three primary objectives, established in descending order of importance.
 
@@ -2362,7 +2362,7 @@ Investment opportunities offering higher returns should not receive preferential
 
 Investment income is a financial benefit of responsible stewardship rather than the primary purpose of maintaining association reserves.
 
-### **5.9.2 Investment Policy Statement**
+### **9.9.2 Investment Policy Statement**
 
 The Investment Policy Statement should serve as the association’s governing framework for investment activities.
 
@@ -2389,7 +2389,7 @@ The Investment Policy Statement should be formally adopted by the board and main
 
 Individual directors, officers, administrators, and investment service providers should operate within the authority established by the policy.
 
-### **5.9.3 Investment Fiduciary Responsibilities**
+### **9.9.3 Investment Fiduciary Responsibilities**
 
 Directors and officers responsible for association investments should exercise reasonable care, diligence, and judgment when administering financial assets.
 
@@ -2417,7 +2417,7 @@ The board should not authorize an investment solely because it has historically 
 
 Delegating investment administration to a financial institution or professional advisor does not eliminate the board’s responsibility to provide appropriate oversight.
 
-### **5.9.4 Permitted Investment Instruments**
+### **9.9.4 Permitted Investment Instruments**
 
 The association should establish a defined list of permitted investment instruments consistent with its financial objectives and applicable legal requirements.
 
@@ -2437,7 +2437,7 @@ The inclusion of a financial instrument within the permitted investment list doe
 
 Each investment should be evaluated against current liquidity requirements, anticipated expenditure schedules, applicable restrictions, and the association’s adopted financial policies.
 
-### **5.9.5 Investment Instrument Comparison**
+### **9.9.5 Investment Instrument Comparison**
 
 Different conservative investment instruments provide different combinations of principal protection, accessibility, income, and administrative complexity.
 
@@ -2477,7 +2477,7 @@ Money market deposit accounts should not be confused with money market mutual fu
 
 The association should evaluate the underlying financial instrument rather than rely exclusively on its commercial product name.
 
-### **5.9.6 Restricted and Prohibited Investments**
+### **9.9.6 Restricted and Prohibited Investments**
 
 Association investments should remain conservative and consistent with the financial responsibilities established through the governing documents and reserve funding plan.
 
@@ -2504,7 +2504,7 @@ Additional restrictions may be established based on applicable law, governing do
 
 A financial product should not be considered appropriate merely because it is offered by a reputable financial institution.
 
-### **5.9.7 Investment Risk Management**
+### **9.9.7 Investment Risk Management**
 
 Although conservative financial instruments generally provide greater principal protection than speculative investments, no investment strategy eliminates every form of financial risk.
 
@@ -2526,7 +2526,7 @@ Investment risk should be evaluated collectively rather than exclusively at the 
 
 A portfolio consisting entirely of conservative investments may still create significant liquidity risk if all investments mature after anticipated financial obligations become due.
 
-### **5.9.8 Investment Diversification and Concentration Limits**
+### **9.9.8 Investment Diversification and Concentration Limits**
 
 The association should establish investment concentration limits to reduce unnecessary dependency on individual financial institutions, maturity dates, and investment arrangements.
 
@@ -2548,7 +2548,7 @@ The association should periodically evaluate its total exposure across all finan
 
 Diversification does not necessarily require maintaining numerous separate banking relationships. Insured deposit placement services and maturity-diversified Treasury securities may provide appropriate financial protection without unnecessarily increasing administrative complexity.
 
-### **5.9.9 Investment Allocation by Financial Purpose**
+### **9.9.9 Investment Allocation by Financial Purpose**
 
 Investment allocations should reflect the purpose of the underlying funds and the anticipated date on which those funds will be required.
 
@@ -2610,7 +2610,7 @@ Investment allocations should be determined by the reserve study and cash flow f
 
 An association anticipating substantial capital expenditures during the next twelve months may require a considerably larger allocation to liquid financial instruments.
 
-### **5.9.10 Investment Yield and Net Financial Benefit**
+### **9.9.10 Investment Yield and Net Financial Benefit**
 
 Investment opportunities should be evaluated based on their net financial benefit rather than their advertised interest rates.
 
@@ -2645,7 +2645,7 @@ Although Investment B advertises a higher interest rate, Investment A provides a
 
 The board should compare investments using equivalent holding periods, consistent yield conventions, and comparable levels of financial protection.
 
-### **5.9.11 Investment Income and Purchasing Power**
+### **9.9.11 Investment Income and Purchasing Power**
 
 Preserving the nominal value of association reserves does not necessarily preserve their purchasing power.
 
@@ -2711,7 +2711,7 @@ Assumes constant annual rates, compounded earnings, and no additional contributi
 
 Negative inflation-adjusted returns do not necessarily justify accepting greater investment risk. Instead, the association should incorporate realistic inflation assumptions into its reserve contribution calculations.
 
-### **5.9.12 Investment Authorization and Execution**
+### **9.9.12 Investment Authorization and Execution**
 
 Investment transactions should follow the internal banking controls established in Section 5.6.
 
@@ -2755,7 +2755,7 @@ Routine investment transactions conducted within an approved investment schedule
 
 No individual should independently commit substantial association funds to a new investment strategy without appropriate institutional authorization.
 
-### **5.9.13 Investment Evaluation and Due Diligence**
+### **9.9.13 Investment Evaluation and Due Diligence**
 
 Before purchasing or renewing an investment, the association should document an evaluation of its financial suitability.
 
@@ -2778,7 +2778,7 @@ The evaluation should address the following questions:
 
 Investments that cannot be adequately understood, documented, valued, or independently verified should not be approved.
 
-### **5.9.14 Investment Maturities and Automatic Renewal**
+### **9.9.14 Investment Maturities and Automatic Renewal**
 
 Investment maturity dates represent important financial decision points rather than routine administrative events.
 
@@ -2814,7 +2814,7 @@ A higher renewal interest rate should not take precedence over the association�
 
 Detailed investment laddering and maturity scheduling are addressed in Section 5.10.
 
-### **5.9.15 Allocation of Investment Income**
+### **9.9.15 Allocation of Investment Income**
 
 Investment earnings constitute association financial income and should be recorded, reconciled, and allocated according to applicable law, governing documents, funding restrictions, and approved financial policies.
 
@@ -2836,7 +2836,7 @@ However, investment earnings required to maintain adequate reserve funding shoul
 
 The association should establish a consistent income allocation methodology rather than determining the treatment of investment earnings independently for each reporting period.
 
-### **5.9.16 Investment Performance Evaluation**
+### **9.9.16 Investment Performance Evaluation**
 
 Investment performance should be measured against the association’s established financial objectives rather than the performance of speculative investment markets.
 
@@ -2894,7 +2894,7 @@ Even relatively small differences in investment yields may produce meaningful fi
 
 Nevertheless, additional investment income should never justify compromising principal protection, liquidity, or established financial controls.
 
-### **5.9.17 Investment Register and Documentation**
+### **9.9.17 Investment Register and Documentation**
 
 The association should maintain a centralized investment register identifying all investment holdings and associated financial commitments.
 
@@ -2923,7 +2923,7 @@ The investment register should be reconciled against financial institution state
 
 Investment records should remain accessible to authorized association representatives and transferable during changes in leadership, financial institutions, or management arrangements.
 
-### **5.9.18 Investment Reporting and Homeowner Transparency**
+### **9.9.18 Investment Reporting and Homeowner Transparency**
 
 The treasurer should provide investment reports to the full board at least quarterly and whenever material financial changes occur.
 
@@ -2949,7 +2949,7 @@ Sensitive banking credentials, account security information, and other protected
 
 Investment transparency should enable homeowners to understand how their financial contributions are being protected and administered without compromising financial security.
 
-### **5.9.19 Investment Conflicts of Interest**
+### **9.9.19 Investment Conflicts of Interest**
 
 Directors, officers, financial administrators, management companies, and investment advisors should disclose any financial or professional relationships that could influence investment recommendations.
 
@@ -2961,7 +2961,7 @@ The board should evaluate whether proposed investment arrangements primarily ben
 
 Investment recommendations involving potential conflicts should receive independent review and appropriate authorization under the association’s conflict-of-interest policy.
 
-### **5.9.20 Investment Policy Review and Compliance**
+### **9.9.20 Investment Policy Review and Compliance**
 
 The Investment Policy Statement should be reviewed annually and whenever material financial or operational circumstances change.
 
@@ -2980,7 +2980,7 @@ An investment policy should remain sufficiently flexible to accommodate changing
 
 Policy amendments should be formally documented and should not be adopted solely to justify an otherwise inappropriate investment opportunity.
 
-### **5.9.21 Investment Performance Indicators**
+### **9.9.21 Investment Performance Indicators**
 
 The association should establish measurable indicators to evaluate the effectiveness of its investment management practices.
 
@@ -3002,7 +3002,7 @@ The association should establish measurable indicators to evaluate the effective
 
 Performance indicators should encourage responsible financial stewardship rather than create pressure to maximize investment returns at the expense of financial security.
 
-### **5.9.22 Investment Management and Financial Sustainability**
+### **9.9.22 Investment Management and Financial Sustainability**
 
 Responsible investment management allows an association to generate financial value from accumulated resources without departing from its primary responsibility to preserve property, maintain services, and satisfy future financial obligations.
 
@@ -3015,7 +3015,7 @@ The association should establish an investment strategy that remains financially
 **Association reserves should be invested as entrusted capital, not speculative capital. Every investment decision should protect the homeowner contributions already accumulated, preserve access to funds when required, and generate reasonable financial benefits without transferring unnecessary risk to current or future homeowners.**
 
 
-## **5.10 Treasury Bills and Investment Ladders**
+## **9.10 Treasury Bills and Investment Ladders**
 
 United States Treasury securities provide associations with a conservative investment alternative for financial resources that are not immediately required for operating or capital replacement expenditures. Treasury bills, in particular, allow associations to generate investment income while maintaining relatively short and predictable investment periods.
 
@@ -3025,7 +3025,7 @@ Investment laddering should support the capital preservation, liquidity, and inv
 
 The objective is to establish a predictable investment cycle that protects association assets, generates reasonable income, and ensures financial resources become available before anticipated expenditures occur.
 
-### **5.10.1 Understanding United States Treasury Securities**
+### **9.10.1 Understanding United States Treasury Securities**
 
 United States Treasury securities are debt obligations issued by the federal government to finance government operations. Investors purchasing Treasury securities effectively lend money to the federal government in exchange for repayment under established investment terms.
 
@@ -3043,7 +3043,7 @@ The association should prioritize financial instruments that correspond to its a
 
 For most small and medium-sized associations, Treasury bills may provide an appropriate balance between principal protection, investment income, and predictable maturity dates.
 
-### **5.10.2 Understanding Treasury Bills**
+### **9.10.2 Understanding Treasury Bills**
 
 Treasury bills are short-term government securities generally purchased for less than their face value and redeemed at their full face value upon maturity.
 
@@ -3077,7 +3077,7 @@ Treasury bills generally do not distribute periodic interest payments. Instead, 
 
 This predictable maturity structure makes Treasury bills useful for financial resources associated with identifiable future expenditures.
 
-### **5.10.3 Treasury Bill Maturity Options**
+### **9.10.3 Treasury Bill Maturity Options**
 
 Treasury bills are issued with various short-term maturity periods, allowing associations to coordinate investments with financial requirements.
 
@@ -3093,7 +3093,7 @@ Treasury bills are issued with various short-term maturity periods, allowing ass
 
 Not every maturity period is appropriate for every association. The selection should reflect cash flow forecasts, anticipated capital expenditures, prevailing investment terms, and administrative capabilities.
 
-### **5.10.4 Treasury Bills Versus Certificates of Deposit**
+### **9.10.4 Treasury Bills Versus Certificates of Deposit**
 
 Treasury bills and certificates of deposit represent two conservative investment alternatives with different financial and administrative characteristics.
 
@@ -3114,7 +3114,7 @@ Treasury bills should not automatically replace certificates of deposit, insured
 
 The association should evaluate each investment opportunity according to net earnings, principal protection, liquidity, administrative requirements, and compatibility with its financial obligations.
 
-### **5.10.5 Understanding Investment Ladders**
+### **9.10.5 Understanding Investment Ladders**
 
 An investment ladder is a financial strategy that distributes investment principal across multiple maturity dates.
 
@@ -3150,7 +3150,7 @@ Investment laddering provides several potential advantages:
 
 An investment ladder reduces certain financial risks but does not eliminate investment risk entirely.
 
-### **5.10.6 Establishing an Association Investment Ladder**
+### **9.10.6 Establishing an Association Investment Ladder**
 
 The association should establish its investment ladder using the rolling cash flow forecast described in Section 5.5 and the reserve funding requirements established in Sections 5.7 and 5.8.
 
@@ -3182,7 +3182,7 @@ Approximately six months
 
 **$100,000**
 
-**52-week Treasury bills**
+**92-week Treasury bills**
 
 Approximately twelve months
 
@@ -3199,7 +3199,7 @@ The illustration excludes investment earnings and assumes matured funds are reta
 
 This arrangement allows the association to maintain immediate reserve liquidity while generating investment income from funds not required during the corresponding investment periods.
 
-### **5.10.7 Rolling Quarterly Investment Ladder**
+### **9.10.7 Rolling Quarterly Investment Ladder**
 
 A rolling quarterly investment ladder may be appropriate for associations seeking predictable access to investment principal throughout the year.
 
@@ -3232,7 +3232,7 @@ When the initial ladder becomes fully established, investments may be renewed in
 
 This creates a recurring financial review cycle rather than committing the entire investment portfolio to a single annual decision.
 
-### **5.10.8 Interactive Investment Ladder Model**
+### **9.10.8 Interactive Investment Ladder Model**
 
 The following model illustrates how an association may distribute reserve assets between immediately accessible deposits and staggered investment maturities.
 
@@ -3305,7 +3305,7 @@ Assumes stable yields and continuous investment or reinvestment throughout the y
 
 The model should be used to evaluate alternative investment structures rather than establish predetermined investment allocations.
 
-### **5.10.9 Coordinating Investment Maturities With Capital Expenditures**
+### **9.10.9 Coordinating Investment Maturities With Capital Expenditures**
 
 Investment maturity dates should be established based on anticipated financial obligations rather than exclusively on available interest rates.
 
@@ -3337,7 +3337,7 @@ Investment maturities should incorporate an appropriate administrative buffer ra
 
 Capital project delays may create temporary reinvestment opportunities, but the association should avoid committing those funds beyond the revised anticipated expenditure date.
 
-### **5.10.10 Purchasing Treasury Securities**
+### **9.10.10 Purchasing Treasury Securities**
 
 Associations may acquire United States Treasury securities through several authorized financial arrangements.
 
@@ -3364,7 +3364,7 @@ The convenience or reduced cost of direct investment should not take precedence 
 
 Official resource: [TreasuryDirect](https://www.treasurydirect.gov/?utm_source=chatgpt.com)
 
-### **5.10.11 Primary Market Versus Secondary Market Purchases**
+### **9.10.11 Primary Market Versus Secondary Market Purchases**
 
 Treasury securities may be acquired when initially issued or purchased from existing holders through the secondary market.
 
@@ -3379,7 +3379,7 @@ For example, an association seeking a Treasury security that matures in approxim
 
 Secondary-market purchases should account for acquisition price, remaining maturity, yield, transaction costs, settlement dates, and applicable interest treatment.
 
-### **5.10.12 Investment Maturity and Reinvestment Decisions**
+### **9.10.12 Investment Maturity and Reinvestment Decisions**
 
 Every investment maturity should trigger a documented financial decision.
 
@@ -3413,7 +3413,7 @@ Reinvestment decisions should consider updated capital expenditure projections, 
 
 The association should maintain control over the disposition of investment principal rather than allow renewal arrangements to determine financial strategy.
 
-### **5.10.13 Interest Rate and Reinvestment Risk**
+### **9.10.13 Interest Rate and Reinvestment Risk**
 
 Investment laddering reduces dependency on a single interest rate environment by distributing investment purchases and maturities across multiple periods.
 
@@ -3435,7 +3435,7 @@ The annual operating budget and reserve funding plan should not assume that favo
 
 The board should evaluate whether its financial strategy remains sustainable during periods of declining interest rates.
 
-### **5.10.14 Early Liquidation and Market Value Risk**
+### **9.10.14 Early Liquidation and Market Value Risk**
 
 Although United States Treasury securities provide strong credit protection, their market value may fluctuate before maturity.
 
@@ -3455,7 +3455,7 @@ Investment laddering should reduce the likelihood that the association must sell
 
 Early liquidation should require documented financial justification, appropriate authorization, evaluation of potential losses, and consideration of available alternatives.
 
-### **5.10.15 Investment Ladder Management During Leadership Transitions**
+### **9.10.15 Investment Ladder Management During Leadership Transitions**
 
 Leadership and management transitions create additional considerations for investment administration.
 
@@ -3485,7 +3485,7 @@ Once financial authority, account access, documentation, and liquidity requireme
 
 This approach reduces the risk of committing association funds to new investment periods while financial administration responsibilities are changing.
 
-### **5.10.16 Investment Ladder Register**
+### **9.10.16 Investment Ladder Register**
 
 The association should maintain a centralized investment ladder register as part of the investment records established in Section 5.9.
 
@@ -3511,7 +3511,7 @@ The association should maintain a centralized investment ladder register as part
 
 The investment ladder register should be reconciled monthly against investment confirmations, financial institution statements, and accounting records.
 
-### **5.10.17 Investment Ladder Administration Calendar**
+### **9.10.17 Investment Ladder Administration Calendar**
 
 The association should incorporate investment ladder administration into its recurring financial governance calendar.
 
@@ -3529,7 +3529,7 @@ The association may establish automated calendar reminders for investment maturi
 
 A recommended administrative practice is to initiate maturity reviews approximately thirty days before the scheduled maturity date, with sufficient time for authorization and execution.
 
-### **5.10.18 Investment Ladder Performance Indicators**
+### **9.10.18 Investment Ladder Performance Indicators**
 
 The association should establish measurable indicators to evaluate whether its investment ladder supports financial objectives.
 
@@ -3550,7 +3550,7 @@ The association should establish measurable indicators to evaluate whether its i
 
 These indicators should measure investment effectiveness without encouraging excessive risk-taking or unnecessary investment activity.
 
-### **5.10.19 Investment Laddering and Long-Term Financial Sustainability**
+### **9.10.19 Investment Laddering and Long-Term Financial Sustainability**
 
 An effective investment ladder transforms accumulated reserve funds into a structured and predictable financial resource.
 
@@ -3563,7 +3563,7 @@ Investment strategy must remain subordinate to the association’s underlying fi
 **The association should never invest money merely because it is available today. It should invest money according to when it will be needed tomorrow. A successful investment ladder protects principal, generates reasonable income, and ensures that financial resources become available before the obligations they were accumulated to satisfy.**
 
 
-## **5.11 Reserve Liquidity and Investment Allocation**
+## **9.11 Reserve Liquidity and Investment Allocation**
 
 Reserve liquidity refers to the association’s ability to access financial resources when major repair, replacement, or other authorized capital expenditures become necessary. Maintaining adequate reserve balances is only one component of financial preparedness; the association must also ensure those balances are accessible when required.
 
@@ -3573,7 +3573,7 @@ A financially sustainable association should maintain an appropriate balance bet
 
 The objective is to prevent both excessive idle cash and excessive investment commitments that restrict access to association funds.
 
-### **5.11.1 Principles of Reserve Liquidity**
+### **9.11.1 Principles of Reserve Liquidity**
 
 Reserve liquidity management should be guided by the following principles:
 
@@ -3593,7 +3593,7 @@ Reserve liquidity management should be guided by the following principles:
 
 The association should not sacrifice financial accessibility solely to obtain a higher investment yield.
 
-### **5.11.2 Reserve Liquidity Classifications**
+### **9.11.2 Reserve Liquidity Classifications**
 
 Reserve assets should be classified according to the anticipated timing of the financial obligations they are intended to satisfy.
 
@@ -3627,7 +3627,7 @@ These classifications represent recommended financial management categories rath
 
 Funds should transition between liquidity classifications as their associated expenditure dates approach.
 
-### **5.11.3 Investment Allocation by Liquidity Classification**
+### **9.11.3 Investment Allocation by Liquidity Classification**
 
 Each reserve liquidity classification should have an investment strategy appropriate to its anticipated expenditure horizon.
 
@@ -3647,7 +3647,7 @@ Conditional investments should only be considered when their maturity dates, wit
 
 All investments must comply with the Investment Policy Statement established in Section 5.9.
 
-### **5.11.4 Determining Minimum Reserve Liquidity**
+### **9.11.4 Determining Minimum Reserve Liquidity**
 
 The association should establish a minimum reserve liquidity requirement based on anticipated capital expenditures and reasonable contingencies.
 
@@ -3680,7 +3680,7 @@ Obligations should not be counted more than once when calculating liquidity requ
 
 The association may satisfy portions of its twelve-month liquidity requirement through investments that mature before the associated expenditures become due. However, emergency contingencies should remain sufficiently accessible without requiring premature investment liquidation.
 
-### **5.11.5 Illustrative Reserve Investment Allocation**
+### **9.11.5 Illustrative Reserve Investment Allocation**
 
 Consider a hypothetical association maintaining $500,000 in reserve assets.
 
@@ -3719,7 +3719,7 @@ This allocation is illustrative and should not be interpreted as a universal rec
 
 An association anticipating significant capital expenditures within the next twelve months may require substantially more immediate liquidity. Conversely, an association that has recently completed major component replacements may have greater flexibility to establish longer investment maturities.
 
-### **5.11.6 Reserve Investment Allocation Calculator**
+### **9.11.6 Reserve Investment Allocation Calculator**
 
 The following model demonstrates how different reserve allocations and hypothetical investment yields affect financial accessibility and annual investment income.
 
@@ -3787,7 +3787,7 @@ The association should determine its required liquidity allocation before evalua
 
 Investment yields should be treated as a secondary consideration rather than the basis for determining how much money remains accessible.
 
-### **5.11.7 Dynamic Reserve Allocation**
+### **9.11.7 Dynamic Reserve Allocation**
 
 Reserve investment allocations should change as financial obligations approach their anticipated expenditure dates.
 
@@ -3815,7 +3815,7 @@ This transition should ordinarily occur through scheduled investment maturities 
 
 Reserve liquidity classifications should therefore represent a continuously evolving financial structure rather than permanent investment categories.
 
-### **5.11.8 Reserve Expenditure and Liquidity Forecasting**
+### **9.11.8 Reserve Expenditure and Liquidity Forecasting**
 
 The association should integrate its reserve expenditure forecast with its investment maturity schedule.
 
@@ -3840,7 +3840,7 @@ The association should evaluate whether existing reserve balances, scheduled con
 
 The forecast should include contractual deposits and progress payments, not merely the anticipated completion dates of capital projects.
 
-### **5.11.9 Reserve Liquidity Coverage Ratio**
+### **9.11.9 Reserve Liquidity Coverage Ratio**
 
 The Reserve Liquidity Coverage Ratio (RLCR) is a proposed internal financial performance indicator that compares accessible reserve resources against anticipated near-term reserve obligations.
 
@@ -3880,7 +3880,7 @@ These classifications are proposed internal planning benchmarks, not established
 
 The board should evaluate liquidity coverage alongside the timing of individual expenditures and investment maturities.
 
-### **5.11.10 Balancing Liquidity and Investment Income**
+### **9.11.10 Balancing Liquidity and Investment Income**
 
 Maintaining all reserve assets in immediately accessible accounts may result in unnecessary foregone investment income. Conversely, committing excessive reserves to longer-term investments may expose the association to liquidity shortages and premature liquidation losses.
 
@@ -3905,7 +3905,7 @@ Longer-term investments do not always offer higher yields. Actual financial mark
 
 The preferred allocation is the one that satisfies the association’s financial obligations and risk requirements while generating competitive net investment income.
 
-### **5.11.11 Emergency Reserve Liquidity**
+### **9.11.11 Emergency Reserve Liquidity**
 
 Unexpected component failures may require significant financial resources before their originally anticipated replacement dates.
 
@@ -3928,7 +3928,7 @@ The board should evaluate whether an emergency expenditure is appropriately fund
 
 A financial emergency does not automatically authorize the use of restricted reserve funds for unrelated operating expenditures.
 
-### **5.11.12 Reserve Liquidity During Management Transitions**
+### **9.11.12 Reserve Liquidity During Management Transitions**
 
 Changes in management companies, financial institutions, or association leadership may temporarily increase the importance of accessible reserve assets.
 
@@ -3942,7 +3942,7 @@ Temporary reductions in investment income may be justified when necessary to pro
 
 Once the transition has been completed and financial access independently verified, the board may restore its normal investment allocation strategy.
 
-### **5.11.13 Investment Allocation Rebalancing**
+### **9.11.13 Investment Allocation Rebalancing**
 
 Investment allocation rebalancing is the process of adjusting financial holdings to reflect changes in reserve obligations, liquidity requirements, and approved financial objectives.
 
@@ -3965,7 +3965,7 @@ Rebalancing should generally occur through scheduled maturities, new reserve con
 
 The association should not incur avoidable withdrawal penalties or market losses merely to restore an arbitrary allocation percentage.
 
-### **5.11.14 Reserve Liquidity Stress Testing**
+### **9.11.14 Reserve Liquidity Stress Testing**
 
 The association should periodically evaluate whether its reserve investment allocation remains sufficient under adverse financial circumstances.
 
@@ -3993,7 +3993,7 @@ Stress testing should help the board determine whether additional contingency re
 
 The purpose is not to anticipate every possible emergency but to understand the association’s ability to absorb reasonably foreseeable financial disruptions.
 
-### **5.11.15 Reserve Liquidity Reporting**
+### **9.11.15 Reserve Liquidity Reporting**
 
 The treasurer should incorporate reserve liquidity and investment allocation information into regular financial reports.
 
@@ -4018,7 +4018,7 @@ Reserve liquidity should be reviewed monthly as part of financial reporting and 
 
 Material changes in capital expenditure forecasts or investment availability should be reported promptly.
 
-### **5.11.16 Reserve Liquidity Performance Indicators**
+### **9.11.16 Reserve Liquidity Performance Indicators**
 
 The association should establish measurable indicators to evaluate the effectiveness of reserve liquidity management.
 
@@ -4039,7 +4039,7 @@ The association should establish measurable indicators to evaluate the effective
 
 Performance indicators should support financial preparedness rather than encourage the association to minimize liquidity or maximize investment income independently of its obligations.
 
-### **5.11.17 Reserve Liquidity and Financial Sustainability**
+### **9.11.17 Reserve Liquidity and Financial Sustainability**
 
 Reserve funding, investment allocation, and liquidity management represent interconnected components of the association’s long-term financial strategy.
 
@@ -4086,7 +4086,7 @@ These financial functions should not be administered independently. Each should 
 **An association is not financially prepared merely because it possesses sufficient reserve assets. It is financially prepared when those assets are protected, appropriately allocated, and accessible at the time they are required to fulfill the obligations for which they were accumulated.**
 
 
-## **5.12 Investment Income and Homeowner Assessments**
+## **9.12 Investment Income and Homeowner Assessments**
 
 Investment income represents an opportunity for associations to generate additional financial resources from accumulated operating funds, reserve balances, and other authorized financial assets. When properly managed, investment earnings may contribute to long-term financial sustainability, offset inflation, reduce financial pressure on homeowners, and stabilize future assessment requirements.
 
@@ -4096,7 +4096,7 @@ However, investment income should not be considered a guaranteed revenue source 
 
 The objective is to reduce unnecessary dependence on homeowner assessments while preserving the financial resources required to fulfill the association’s existing and future obligations.
 
-### **5.12.1 Investment Income as Association Revenue**
+### **9.12.1 Investment Income as Association Revenue**
 
 All investment earnings generated through the use of association funds constitute association financial resources, subject to applicable legal restrictions and accounting requirements.
 
@@ -4116,7 +4116,7 @@ Investment earnings should be separately identifiable within the association’s
 
 This distinction allows the board and homeowners to evaluate how much revenue originates from direct homeowner contributions and how much is generated through responsible financial stewardship.
 
-### **5.12.2 Assessment Dependency**
+### **9.12.2 Assessment Dependency**
 
 Many associations rely almost exclusively on homeowner assessments to finance their operations and capital replacement obligations.
 
@@ -4162,7 +4162,7 @@ Reducing assessment dependency may improve financial flexibility. However, restr
 
 The Assessment Dependency Ratio is a proposed internal governance measurement rather than a statutory or standardized accounting requirement.
 
-### **5.12.3 Investment Income Potential**
+### **9.12.3 Investment Income Potential**
 
 Even modest investment yields may generate meaningful financial resources when applied to substantial association balances.
 
@@ -4189,7 +4189,7 @@ These calculations represent hypothetical gross annual earnings assuming constan
 
 Higher hypothetical returns should not be interpreted as justification for accepting greater investment risk.
 
-### **5.12.4 Investment Income and Individual Homeowner Contributions**
+### **9.12.4 Investment Income and Individual Homeowner Contributions**
 
 Investment income may represent a meaningful financial benefit when expressed as an equivalent contribution per homeowner.
 
@@ -4246,7 +4246,7 @@ Expressing investment income on a per-home basis allows homeowners to understand
 
 These amounts represent potential financial benefits rather than automatic assessment reductions or individual entitlements to association earnings.
 
-### **5.12.5 Allocation of Investment Income**
+### **9.12.5 Allocation of Investment Income**
 
 Investment income should be allocated according to the source of the invested principal, applicable financial restrictions, governing documents, and the association’s adopted financial policies.
 
@@ -4267,7 +4267,7 @@ The investment of restricted funds does not automatically eliminate the restrict
 
 Before redirecting reserve investment income toward operating expenses, the board should establish that such an allocation is legally permissible and will not compromise the association’s long-term reserve funding requirements.
 
-### **5.12.6 Investment Income Allocation Framework**
+### **9.12.6 Investment Income Allocation Framework**
 
 The association should establish a structured decision-making process for determining how investment earnings may be utilized.
 
@@ -4303,7 +4303,7 @@ Board authorization and consistent accounting treatment
 
 This framework ensures that investment earnings are evaluated according to their permitted use before being incorporated into operating budgets or assessment calculations.
 
-### **5.12.7 Investment Income as an Assessment Stabilization Mechanism**
+### **9.12.7 Investment Income as an Assessment Stabilization Mechanism**
 
 Investment income may help stabilize homeowner assessments by offsetting increases in operating costs, reducing required reserve contributions where appropriate, or improving the association’s financial position.
 
@@ -4353,7 +4353,7 @@ The association may alternatively retain existing assessment levels and use elig
 
 Investment income provides financial flexibility, but the appropriate use of that flexibility should reflect the association’s overall financial condition.
 
-### **5.12.8 Assessment Reduction Versus Assessment Stabilization**
+### **9.12.8 Assessment Reduction Versus Assessment Stabilization**
 
 Reducing assessments and stabilizing assessments represent different financial objectives.
 
@@ -4371,7 +4371,7 @@ Similarly, an association with adequately funded reserves and controlled operati
 
 The board should evaluate financial benefits over multiple years rather than pursue temporary assessment reductions that create future financial difficulties.
 
-### **5.12.9 Long-Term Assessment Stabilization**
+### **9.12.9 Long-Term Assessment Stabilization**
 
 Investment income may reduce the cumulative impact of increasing operating expenses and reserve funding requirements.
 
@@ -4399,7 +4399,7 @@ Although investment income reduces the amount homeowners must contribute in this
 
 Long-term assessment stabilization therefore requires both responsible revenue generation and disciplined expenditure management.
 
-### **5.12.10 Retaining and Compounding Investment Earnings**
+### **9.12.10 Retaining and Compounding Investment Earnings**
 
 When investment earnings are retained rather than distributed or applied toward current expenses, those earnings may generate additional investment income in subsequent periods.
 
@@ -4456,7 +4456,7 @@ Retaining investment earnings may improve long-term financial sustainability, pa
 
 However, compounding should remain subordinate to anticipated expenditure requirements. Reserve assets exist to fulfill documented financial obligations rather than accumulate wealth indefinitely without purpose.
 
-### **5.12.11 Preserving the Purchasing Power of Reserves**
+### **9.12.11 Preserving the Purchasing Power of Reserves**
 
 Investment earnings should be evaluated against the increasing cost of future capital expenditures.
 
@@ -4481,7 +4481,7 @@ The $5,000 difference does not independently establish surplus reserve earnings.
 
 The reserve funding model established in Section 5.8 should determine whether retaining or reallocating investment earnings is financially appropriate.
 
-### **5.12.12 Budgeting for Investment Income**
+### **9.12.12 Budgeting for Investment Income**
 
 The association should incorporate anticipated investment income into its annual financial planning using conservative and supportable assumptions.
 
@@ -4512,7 +4512,7 @@ The 75% recognition rate is an illustrative planning assumption, not an accounti
 
 This approach reduces the likelihood that declining investment returns will create an operating budget deficiency.
 
-### **5.12.13 Interest Rate Volatility and Revenue Dependency**
+### **9.12.13 Interest Rate Volatility and Revenue Dependency**
 
 Investment income fluctuates as financial market conditions change. An association generating substantial investment earnings during periods of elevated interest rates may experience significantly lower earnings when those rates decline.
 
@@ -4544,7 +4544,7 @@ If an association establishes recurring operating expenditures based on temporar
 
 Investment income should supplement a sustainable operating budget rather than conceal an underlying structural deficit.
 
-### **5.12.14 Accounting and Tax Treatment of Investment Income**
+### **9.12.14 Accounting and Tax Treatment of Investment Income**
 
 Investment income should be accurately recorded within the association’s financial accounting system and evaluated for applicable tax obligations.
 
@@ -4568,7 +4568,7 @@ Interest from direct United States Treasury obligations is generally exempt from
 
 The board should compare investment alternatives using net financial benefits rather than gross interest rates alone.
 
-### **5.12.15 Investment Income and Structural Operating Deficits**
+### **9.12.15 Investment Income and Structural Operating Deficits**
 
 Investment income should not be used to conceal recurring financial deficiencies resulting from inadequate budgeting, uncontrolled expenditures, or unauthorized financial commitments.
 
@@ -4592,7 +4592,7 @@ The board should separately evaluate operating performance before and after inve
 
 The association should not use favorable investment earnings as justification for introducing unnecessary recurring services, expanding contractual commitments, or postponing corrective financial action.
 
-### **5.12.16 Homeowner Assessment Offset Ratio**
+### **9.12.16 Homeowner Assessment Offset Ratio**
 
 The association may establish an Assessment Offset Ratio (AOR) to measure the portion of its total financial requirements satisfied through eligible net investment income.
 
@@ -4634,7 +4634,7 @@ This measurement allows the association to evaluate the financial contribution o
 
 The objective should not be to maximize the Assessment Offset Ratio through excessive risk-taking or unnecessary accumulation of homeowner funds.
 
-### **5.12.17 Investment Income and Financial Independence**
+### **9.12.17 Investment Income and Financial Independence**
 
 An association may establish a long-term financial objective of reducing its dependency on direct homeowner contributions through responsible investment management and other authorized revenue-generating activities.
 
@@ -4696,7 +4696,7 @@ Replacement reserves are intended to be spent as major components deteriorate an
 
 The same investment principal should not be counted simultaneously as fully available replacement reserves and permanent income-generating capital.
 
-### **5.12.18 Investment Income Reporting and Transparency**
+### **9.12.18 Investment Income Reporting and Transparency**
 
 The association should provide homeowners and the full board with understandable information regarding the financial benefits generated through investment activities.
 
@@ -4726,7 +4726,7 @@ Homeowners should be able to distinguish between income generated by association
 
 Reporting should not imply that all investment earnings are available for discretionary spending or assessment reductions.
 
-### **5.12.19 Investment Income Performance Indicators**
+### **9.12.19 Investment Income Performance Indicators**
 
 The association should establish measurable indicators to evaluate whether investment income contributes to its financial objectives.
 
@@ -4747,7 +4747,7 @@ The association should establish measurable indicators to evaluate whether inves
 
 Performance indicators should measure financial sustainability, not encourage the board to pursue investment returns at the expense of principal protection or appropriate reserve funding.
 
-### **5.12.20 Investment Income and Long-Term Financial Sustainability**
+### **9.12.20 Investment Income and Long-Term Financial Sustainability**
 
 Responsible investment management provides associations with an opportunity to generate financial value from resources already accumulated through homeowner contributions.
 
@@ -4762,7 +4762,7 @@ The ultimate objective is to preserve the association’s financial resources wh
 **Homeowner assessments should reflect the actual financial needs of the association after accounting for all sustainable and legally available revenue. Investment income should serve as a mechanism for financial stability and responsible stewardship, not as justification for increased spending, speculative investment, or inadequate reserve funding.**
 
 
-## **5.13 Reserve Funds Are Not an Operating Subsidy**
+## **9.13 Reserve Funds Are Not an Operating Subsidy**
 
 Reserve funds represent financial resources accumulated to satisfy the association’s anticipated long-term repair and replacement obligations. These funds serve a fundamentally different purpose from operating funds and should not be treated as an unrestricted source of supplemental operating revenue.
 
@@ -4772,7 +4772,7 @@ The association should maintain a clear distinction between operating expenditur
 
 The objective is to protect accumulated homeowner contributions, preserve long-term financial stability, and prevent current operating decisions from creating unfunded obligations for future homeowners.
 
-### **5.13.1 Preservation of Reserve Fund Integrity**
+### **9.13.1 Preservation of Reserve Fund Integrity**
 
 Reserve fund integrity requires the association to maintain the financial purpose for which reserve contributions were collected.
 
@@ -4791,7 +4791,7 @@ The classification of an expenditure should depend on its underlying purpose rat
 
 An unusually expensive operating expenditure does not automatically qualify as a reserve expenditure. Similarly, insufficient operating cash does not independently establish authority to withdraw reserve funds.
 
-### **5.13.2 Understanding Structural Operating Deficits**
+### **9.13.2 Understanding Structural Operating Deficits**
 
 A structural operating deficit occurs when recurring operating expenditures exceed sustainable operating revenue. Unlike a temporary cash flow deficiency caused by differences in payment timing, a structural deficit indicates an underlying imbalance within the association’s financial model.
 
@@ -4819,7 +4819,7 @@ Transferring money from reserve accounts does not eliminate a structural operati
 
 The underlying financial imbalance remains unresolved.
 
-### **5.13.3 The Financial Consequences of Reserve Subsidization**
+### **9.13.3 The Financial Consequences of Reserve Subsidization**
 
 Using reserve funds to finance recurring operating deficits gradually reduces the financial resources available for future capital replacement.
 
@@ -4861,7 +4861,7 @@ The association may appear financially stable during this period because vendors
 
 When major replacement expenditures become necessary, homeowners may be required to contribute additional money toward obligations they previously helped fund.
 
-### **5.13.4 Temporary Cash Flow Deficiencies Versus Structural Deficits**
+### **9.13.4 Temporary Cash Flow Deficiencies Versus Structural Deficits**
 
 The association should distinguish between temporary cash flow deficiencies and recurring operating deficits before considering any extraordinary financial action.
 
@@ -4881,7 +4881,7 @@ Conversely, an association that consistently spends more on landscaping, managem
 
 These circumstances require different corrective actions.
 
-### **5.13.5 Reserve Transfers and Interfund Borrowing**
+### **9.13.5 Reserve Transfers and Interfund Borrowing**
 
 Under exceptional circumstances, the association may consider a temporary transfer or interfund borrowing arrangement when legally permitted and appropriately authorized.
 
@@ -4913,7 +4913,7 @@ Recording a transaction as interfund borrowing does not independently establish 
 
 The association should prohibit informal reserve borrowing that lacks an identified repayment mechanism or depends exclusively on uncertain future operating surpluses.
 
-### **5.13.6 Reserve Transfer Authorization Framework**
+### **9.13.6 Reserve Transfer Authorization Framework**
 
 Any proposed transfer of reserve funds for purposes other than their established financial designation should undergo a formal evaluation process.
 
@@ -4949,7 +4949,7 @@ Monitor the deficiency, corrective actions, and any authorized restoration oblig
 
 The board should establish that reserve transfers represent an exceptional and justified financial action rather than a convenient alternative to addressing unfavorable operating performance.
 
-### **5.13.7 Reserve Restoration and Repayment Planning**
+### **9.13.7 Reserve Restoration and Repayment Planning**
 
 When a legally authorized temporary reserve transfer creates a restoration obligation, the association should establish a documented repayment plan.
 
@@ -5017,7 +5017,7 @@ Reserve restoration should not replace ordinary scheduled reserve contributions.
 
 The board should also consider whether foregone investment earnings or increased replacement costs create additional funding deficiencies.
 
-### **5.13.8 The Hidden Cost of Reserve Withdrawals**
+### **9.13.8 The Hidden Cost of Reserve Withdrawals**
 
 The financial consequences of unauthorized or inappropriate reserve withdrawals extend beyond the original principal transferred.
 
@@ -5044,7 +5044,7 @@ Restoring the original principal several years later may not fully restore the a
 
 The association should evaluate the total financial impact of reserve withdrawals rather than consider only the immediate transaction amount.
 
-### **5.13.9 Operating Budget Discipline and Reserve Protection**
+### **9.13.9 Operating Budget Discipline and Reserve Protection**
 
 Protecting reserves begins with establishing a sustainable operating budget.
 
@@ -5076,7 +5076,7 @@ An assessment increase intended to correct an existing operating deficit should 
 
 Reserve protection should operate as a fundamental constraint within the annual budgeting process rather than as a corrective measure implemented after financial resources have been depleted.
 
-### **5.13.10 Reserve Contributions Are Not Discretionary Surpluses**
+### **9.13.10 Reserve Contributions Are Not Discretionary Surpluses**
 
 The association should incorporate reserve contributions into its annual financial requirements as established funding obligations.
 
@@ -5100,7 +5100,7 @@ The financial consequences of failing to make scheduled reserve contributions ma
 
 The board should monitor both direct reserve withdrawals and deficiencies in scheduled reserve contributions.
 
-### **5.13.11 Reserve Subsidization and Financial Reporting**
+### **9.13.11 Reserve Subsidization and Financial Reporting**
 
 Financial reporting should accurately distinguish between operating performance, reserve funding activity, and interfund transactions.
 
@@ -5125,7 +5125,7 @@ Where interfund borrowing is legally permitted, the accounting treatment should 
 
 The financial statements should allow the board and homeowners to independently determine whether ordinary operations are being supported by reserve assets.
 
-### **5.13.12 Reserve Funding Corrective Action**
+### **9.13.12 Reserve Funding Corrective Action**
 
 When operating expenditures exceed sustainable revenue, the association should establish a corrective action plan addressing the underlying financial imbalance.
 
@@ -5148,7 +5148,7 @@ Nevertheless, necessary and properly authorized assessment adjustments should no
 
 The objective is to restore financial stability without compromising essential services or long-term capital replacement obligations.
 
-### **5.13.13 Reserve Protection Stress Testing**
+### **9.13.13 Reserve Protection Stress Testing**
 
 The association should evaluate the long-term financial consequences of recurring operating deficits under different financial scenarios.
 
@@ -5162,7 +5162,7 @@ Minimum reserve threshold ($)
 
 Projection period
 
-**5**__&#x20;years__
+**9**__&#x20;years__
 
 Remaining reserves
 
@@ -5194,7 +5194,7 @@ Stress testing should assist the board in understanding the urgency of financial
 
 An association should not wait until reserve balances approach depletion before addressing recurring operating deficiencies.
 
-### **5.13.14 Reserve Protection Policy**
+### **9.13.14 Reserve Protection Policy**
 
 The association should adopt a formal reserve protection policy establishing limitations on the use of accumulated replacement reserves.
 
@@ -5218,7 +5218,7 @@ The policy should remain consistent with the reserve funding plan, investment po
 
 The board should not amend reserve protection policies solely to accommodate an existing operating deficit or otherwise avoid established financial safeguards.
 
-### **5.13.15 Reserve Transfer Documentation**
+### **9.13.15 Reserve Transfer Documentation**
 
 Every extraordinary reserve transfer should be supported by sufficient documentation to allow independent verification of its purpose, authority, and financial consequences.
 
@@ -5244,7 +5244,7 @@ Supporting records should be maintained within the association’s centralized f
 
 Successor directors should be able to determine why reserve funds were transferred, whether the transaction was properly authorized, and what financial obligations remain outstanding.
 
-### **5.13.16 Homeowner Transparency and Financial Accountability**
+### **9.13.16 Homeowner Transparency and Financial Accountability**
 
 Homeowners should receive understandable information regarding material changes in reserve balances, extraordinary reserve withdrawals, and deficiencies in scheduled reserve contributions.
 
@@ -5258,7 +5258,7 @@ Financial transparency should enable homeowners to understand whether current as
 
 The board should avoid presenting accumulated reserve balances as evidence of financial stability without disclosing existing obligations, funding deficiencies, and outstanding restoration requirements.
 
-### **5.13.17 Minnesota Legal and Governance Considerations**
+### **9.13.17 Minnesota Legal and Governance Considerations**
 
 The use, administration, and funding of association replacement reserves may be subject to the Minnesota Common Interest Ownership Act, the Minnesota Nonprofit Corporation Act, the association’s governing documents, and other applicable requirements.
 
@@ -5279,7 +5279,7 @@ A board resolution, majority vote, or emergency designation does not independent
 
 Where uncertainty exists regarding reserve withdrawals, interfund borrowing, or restoration obligations, the association should obtain qualified legal and accounting guidance before proceeding.
 
-### **5.13.18 Reserve Protection Performance Indicators**
+### **9.13.18 Reserve Protection Performance Indicators**
 
 The association should establish measurable indicators to evaluate whether reserve funds remain protected against inappropriate operating subsidization.
 
@@ -5301,7 +5301,7 @@ The association should establish measurable indicators to evaluate whether reser
 
 Performance indicators should support early identification of financial deficiencies and provide the board with measurable evidence of its corrective actions.
 
-### **5.13.19 Reserve Protection and Intergenerational Financial Fairness**
+### **9.13.19 Reserve Protection and Intergenerational Financial Fairness**
 
 Reserve protection represents more than an accounting practice. It establishes a commitment to financial fairness between current and future homeowners.
 
@@ -5313,7 +5313,7 @@ The association should recognize that its accumulated reserves represent years o
 
 Financial decisions should preserve that purpose.
 
-### **5.13.20 Reserve Protection and Long-Term Financial Sustainability**
+### **9.13.20 Reserve Protection and Long-Term Financial Sustainability**
 
 A financially sustainable association maintains a clear distinction between operating revenue, replacement reserves, investment income, and other designated financial resources.
 
@@ -5348,7 +5348,7 @@ Reserve funds should remain available for the obligations they were accumulated 
 **Reserve funds are not an operating subsidy, a discretionary spending account, or a substitute for a sustainable budget. They represent financial commitments to the future preservation of association property. A balanced operating budget achieved by consuming replacement reserves is not genuine financial stability; it is the transfer of an unresolved financial obligation to the future.**
 
 
-## **5.14 Financial Oversight and Reporting**
+## **9.14 Financial Oversight and Reporting**
 
 Financial oversight is the systematic review of the association’s financial condition, operational performance, investment activities, reserve adequacy, and compliance with established financial policies. Effective oversight ensures that financial decisions remain consistent with approved budgets, governing documents, contractual obligations, and the association’s long-term objectives.
 
@@ -5358,7 +5358,7 @@ Although the treasurer may have primary responsibility for preparing and present
 
 The objective is to establish a transparent, measurable, and independently verifiable financial reporting system that supports informed decision-making, early identification of financial deficiencies, and institutional accountability.
 
-### **5.14.1 Principles of Financial Oversight**
+### **9.14.1 Principles of Financial Oversight**
 
 The association should establish its financial oversight practices around the following principles:
 
@@ -5380,7 +5380,7 @@ The association should establish its financial oversight practices around the fo
 
 Financial reporting should function as a management and governance tool rather than merely satisfy an administrative requirement.
 
-### **5.14.2 Collective Board Financial Responsibility**
+### **9.14.2 Collective Board Financial Responsibility**
 
 The preparation of financial statements may be delegated, but responsibility for financial oversight remains with the board.
 
@@ -5399,7 +5399,7 @@ Directors should have appropriate access to underlying financial information nec
 
 Receiving financial statements does not, by itself, constitute effective financial oversight. Directors should review the information, identify material discrepancies, ask reasonable questions, and ensure identified deficiencies receive appropriate attention.
 
-### **5.14.3 Standard Financial Reporting Package**
+### **9.14.3 Standard Financial Reporting Package**
 
 The association should establish a standardized monthly financial reporting package that provides a comprehensive view of its financial condition.
 
@@ -5423,7 +5423,7 @@ Each report should identify the reporting period, preparation date, accounting b
 
 Supporting documentation should remain available for independent review.
 
-### **5.14.4 Monthly Financial Reporting**
+### **9.14.4 Monthly Financial Reporting**
 
 Monthly financial reporting should provide sufficient information to evaluate the association’s financial performance before unfavorable trends become significant financial problems.
 
@@ -5451,7 +5451,7 @@ The monthly reporting package should be distributed sufficiently in advance of s
 
 A recommended administrative standard is to complete monthly financial reporting within fifteen calendar days following the availability of the necessary financial statements and supporting records.
 
-### **5.14.5 Executive Financial Dashboard**
+### **9.14.5 Executive Financial Dashboard**
 
 A standardized financial dashboard provides directors with a concise overview of the association’s financial condition without requiring them to independently interpret every accounting transaction.
 
@@ -5529,7 +5529,7 @@ Illustrative dashboard only. Figures do not represent an actual association fina
 
 A financial dashboard should not replace formal financial statements. Its purpose is to identify significant financial conditions requiring further examination.
 
-### **5.14.6 Budget Variance Analysis**
+### **9.14.6 Budget Variance Analysis**
 
 Budget variance analysis measures the difference between approved financial expectations and actual financial performance.
 
@@ -5577,7 +5577,7 @@ A favorable variance should also receive examination when it results from delaye
 
 Spending less than budgeted does not necessarily indicate improved financial performance.
 
-### **5.14.7 Financial Variance Classification**
+### **9.14.7 Financial Variance Classification**
 
 Not every financial variance represents a permanent change in financial performance. The association should classify variances according to their underlying causes.
 
@@ -5600,7 +5600,7 @@ For example, an annual insurance premium paid entirely during one month may crea
 
 Conversely, a permanent increase in the association’s monthly landscaping contract represents an ongoing financial commitment that should be incorporated into the annual financial forecast.
 
-### **5.14.8 Monthly and Cumulative Financial Performance**
+### **9.14.8 Monthly and Cumulative Financial Performance**
 
 Monthly financial performance should be evaluated alongside year-to-date performance and projected year-end results.
 
@@ -5636,7 +5636,7 @@ The financial reporting system should enable the board to identify cumulative de
 
 Actual monthly budgets should reflect anticipated seasonal expenditure patterns rather than automatically divide annual expenditures into twelve equal amounts.
 
-### **5.14.9 Financial Materiality and Corrective Action Thresholds**
+### **9.14.9 Financial Materiality and Corrective Action Thresholds**
 
 The association should establish financial materiality thresholds identifying circumstances requiring additional explanation, investigation, or corrective action.
 
@@ -5659,7 +5659,7 @@ These thresholds represent illustrative internal governance standards rather tha
 
 A materiality threshold should not be interpreted as authorization to exceed the approved budget or disregard financial controls.
 
-### **5.14.10 Forecasted Year-End Financial Performance**
+### **9.14.10 Forecasted Year-End Financial Performance**
 
 The board should receive a projected year-end financial report throughout the fiscal year.
 
@@ -5725,7 +5725,7 @@ Forecasting allows the association to respond to expected financial deficiencies
 
 Corrective financial action should not be postponed until the annual budget has been substantially exceeded.
 
-### **5.14.11 Accounts Receivable Oversight**
+### **9.14.11 Accounts Receivable Oversight**
 
 Accounts receivable reporting should identify financial resources owed to the association but not yet collected.
 
@@ -5746,7 +5746,7 @@ Homeowner-level financial information should remain restricted to individuals wi
 
 General homeowner reports should ordinarily present aggregate collection information rather than unnecessarily disclose individual financial circumstances.
 
-### **5.14.12 Accounts Payable and Outstanding Liabilities**
+### **9.14.12 Accounts Payable and Outstanding Liabilities**
 
 Accounts payable reporting should identify financial obligations incurred by the association that have not yet been paid.
 
@@ -5767,7 +5767,7 @@ The board should investigate significant overdue obligations, accumulated invoic
 
 The association should not interpret a temporarily increased cash balance resulting from delayed payments as evidence of improved financial performance.
 
-### **5.14.13 Reserve Fund Oversight**
+### **9.14.13 Reserve Fund Oversight**
 
 Reserve reporting should identify whether the association remains financially prepared to satisfy anticipated long-term capital replacement obligations.
 
@@ -5793,7 +5793,7 @@ A growing reserve balance does not necessarily indicate adequate funding, just a
 
 The reason for the change and its effect on future financial obligations must be understood.
 
-### **5.14.14 Quarterly Investment Portfolio Reporting**
+### **9.14.14 Quarterly Investment Portfolio Reporting**
 
 The treasurer should prepare a comprehensive investment portfolio report at least quarterly.
 
@@ -5848,7 +5848,7 @@ The complete investment report should additionally identify financial institutio
 
 Material changes in the investment portfolio should be reported promptly rather than deferred until the next quarterly reporting period.
 
-### **5.14.15 Financial Key Performance Indicators**
+### **9.14.15 Financial Key Performance Indicators**
 
 The association should establish a consistent set of financial key performance indicators (KPIs) to evaluate operational effectiveness and long-term financial sustainability.
 
@@ -5877,7 +5877,7 @@ Financial performance indicators should be calculated consistently across report
 
 The board should establish reasonable performance objectives without encouraging artificial manipulation of accounting classifications, payment timing, or financial assumptions.
 
-### **5.14.16 Financial Exception Reporting and Corrective Action**
+### **9.14.16 Financial Exception Reporting and Corrective Action**
 
 Financial reports should identify conditions requiring corrective action rather than simply present historical financial information.
 
@@ -5932,7 +5932,7 @@ Repeat each financial reporting cycle
 
 This continuous improvement approach transforms financial reporting from a retrospective accounting activity into an ongoing financial management process.
 
-### **5.14.17 Independent Financial Review**
+### **9.14.17 Independent Financial Review**
 
 Financial information should be subject to appropriate independent verification.
 
@@ -5955,7 +5955,7 @@ A formal audit also does not guarantee that every instance of fraud, misconduct,
 
 The appropriate level of independent financial review should reflect applicable legal requirements, governing documents, association size, financial complexity, identified risks, and historical control effectiveness.
 
-### **5.14.18 Annual Financial Governance Review**
+### **9.14.18 Annual Financial Governance Review**
 
 At the conclusion of each fiscal year, the association should conduct a comprehensive financial governance review.
 
@@ -5980,7 +5980,7 @@ At the conclusion of each fiscal year, the association should conduct a comprehe
 
 The annual review should inform the following year's operating budget, reserve funding plan, investment strategy, and financial governance objectives.
 
-### **5.14.19 Financial Reporting Calendar**
+### **9.14.19 Financial Reporting Calendar**
 
 The association should establish a recurring financial reporting calendar to ensure financial oversight occurs consistently throughout the year.
 
@@ -6005,7 +6005,7 @@ The reporting calendar should be maintained within the association’s instituti
 
 Financial reporting deadlines should remain consistent regardless of changes in board membership or administrative personnel.
 
-### **5.14.20 Financial Reporting and Homeowner Transparency**
+### **9.14.20 Financial Reporting and Homeowner Transparency**
 
 Homeowners should receive sufficient financial information to understand how their assessments are collected, administered, spent, and preserved.
 
@@ -6034,7 +6034,7 @@ The association should maintain a complete record inventory and provide an estab
 
 Detailed records access, retention, and information security procedures are addressed in Chapter 9 — Records, Technology, and AI.
 
-### **5.14.21 Financial Data Integrity and Institutional Records**
+### **9.14.21 Financial Data Integrity and Institutional Records**
 
 Financial information should be maintained as an institutional asset rather than the personal property or exclusive knowledge of individual directors, administrators, or management companies.
 
@@ -6050,7 +6050,7 @@ Material corrections should identify the original reporting period, corrected in
 
 This approach preserves institutional knowledge and allows successor directors to understand not only the association’s current financial condition but also how that condition developed over time.
 
-### **5.14.22 Financial Oversight and Minnesota Legal Considerations**
+### **9.14.22 Financial Oversight and Minnesota Legal Considerations**
 
 The association’s financial reporting and oversight responsibilities should remain consistent with applicable Minnesota law, governing documents, accounting requirements, and established fiduciary responsibilities.
 
@@ -6071,7 +6071,7 @@ The board should verify which statutory financial reporting, accounting, indepen
 
 Recommended governance practices established within this handbook may exceed minimum statutory requirements but should not conflict with applicable law or enforceable governing documents.
 
-### **5.14.23 Financial Oversight Performance Standards**
+### **9.14.23 Financial Oversight Performance Standards**
 
 The association should establish measurable standards for evaluating the effectiveness of its financial reporting and oversight system.
 
@@ -6096,7 +6096,7 @@ The association should establish measurable standards for evaluating the effecti
 
 Performance standards should support financial improvement rather than establish administrative measurements that have no meaningful connection to the association’s financial condition.
 
-### **5.14.24 Financial Oversight and Institutional Accountability**
+### **9.14.24 Financial Oversight and Institutional Accountability**
 
 Effective financial oversight establishes a continuous relationship between financial planning, operational execution, measurement, corrective action, and institutional learning.
 
@@ -6149,7 +6149,7 @@ Financial oversight should enable every director to independently answer five fu
 **Financial reporting is not complete when the numbers have been presented. It is complete when the information has been understood, material discrepancies have been investigated, necessary corrective actions have been established, and the resulting decisions can be independently verified.**
 
 
-## **5.15 Financial Transparency and Member Access**
+## **9.15 Financial Transparency and Member Access**
 
 Financial transparency is a fundamental component of responsible association governance. Homeowners provide the financial resources necessary to maintain association property, administer services, satisfy contractual obligations, and fund future capital expenditures. Consequently, homeowners have legitimate interests in understanding how those resources are collected, managed, invested, and expended.
 
@@ -6159,7 +6159,7 @@ Financial transparency should not depend on the discretion, willingness, or pers
 
 The objective is to establish an environment in which financial decisions are understandable, financial transactions are independently verifiable, and association records remain accessible throughout changes in leadership and management.
 
-### **5.15.1 Principles of Financial Transparency**
+### **9.15.1 Principles of Financial Transparency**
 
 The association should establish its financial transparency practices around the following principles:
 
@@ -6183,7 +6183,7 @@ The association should establish its financial transparency practices around the
 
 Transparency should be treated as an ordinary function of association administration rather than an exceptional accommodation provided upon request.
 
-### **5.15.2 Homeowner Financial Information Rights**
+### **9.15.2 Homeowner Financial Information Rights**
 
 Homeowners possess legitimate financial interests in the operation of their association. Although ownership does not necessarily establish unrestricted access to every financial record, homeowners should be able to obtain information sufficient to evaluate the association’s financial condition and governance practices.
 
@@ -6213,7 +6213,7 @@ Access to financial information should not depend on whether a homeowner support
 
 Reasonable questions concerning financial administration should be recognized as a legitimate component of homeowner participation and institutional accountability.
 
-### **5.15.3 Proactive Financial Disclosure**
+### **9.15.3 Proactive Financial Disclosure**
 
 The association should distinguish between financial information routinely made available to homeowners and records requiring individual requests or confidentiality review.
 
@@ -6242,7 +6242,7 @@ These publication frequencies represent recommended governance practices and sho
 
 The association should not require homeowners to repeatedly request routine financial information that can reasonably be distributed through a secure homeowner portal or centralized document repository.
 
-### **5.15.4 Financial Information Classification**
+### **9.15.4 Financial Information Classification**
 
 Financial transparency and information security are complementary responsibilities. The association should establish a classification system that protects confidential information without unnecessarily restricting legitimate homeowner access.
 
@@ -6276,7 +6276,7 @@ Information classification should be based on the contents of a record rather th
 
 An internal classification designation should not override a homeowner’s statutory right to inspect or obtain association records.
 
-### **5.15.5 Complete Financial Document Visibility**
+### **9.15.5 Complete Financial Document Visibility**
 
 The association should maintain a comprehensive inventory of financial records, including records that cannot be made immediately available because they contain restricted or confidential information.
 
@@ -6304,7 +6304,7 @@ The register should identify records without unnecessarily exposing confidential
 
 The governing principle is **maximum appropriate document visibility with controlled access to protected content.**
 
-### **5.15.6 Financial Records Access Matrix**
+### **9.15.6 Financial Records Access Matrix**
 
 The association should establish access permissions according to assigned responsibilities and applicable homeowner information rights.
 
@@ -6332,7 +6332,7 @@ Access permissions should follow the principle of least privilege while ensuring
 
 Board membership does not automatically require transaction execution privileges or access to another individual’s authentication credentials.
 
-### **5.15.7 Financial Records and Redaction**
+### **9.15.7 Financial Records and Redaction**
 
 Redaction is the controlled removal or concealment of protected information from a document before it is released to an authorized recipient.
 
@@ -6357,7 +6357,7 @@ Redaction should not ordinarily conceal legitimate financial information such as
 
 Where a document contains both accessible and restricted information, the association should evaluate whether the protected portions can be redacted while making the remaining information available.
 
-### **5.15.8 Financial Document Review and Release Process**
+### **9.15.8 Financial Document Review and Release Process**
 
 Restricted financial records should follow a standardized review and release process.
 
@@ -6399,7 +6399,7 @@ The original financial record should remain preserved in its unmodified form. Re
 
 Previously approved redacted documents may be made available for subsequent homeowner requests when the information remains current and disclosure continues to be appropriate.
 
-### **5.15.9 Financial Records Request Administration**
+### **9.15.9 Financial Records Request Administration**
 
 The association should establish a consistent administrative process for receiving, evaluating, and responding to homeowner financial records requests.
 
@@ -6427,7 +6427,7 @@ When additional clarification is necessary, the administrator should communicate
 
 Records access procedures should not be used to discourage legitimate financial inquiries or impose unnecessary administrative obstacles.
 
-### **5.15.10 Records Access Costs and Administrative Efficiency**
+### **9.15.10 Records Access Costs and Administrative Efficiency**
 
 The association should establish a records access process that minimizes unnecessary administrative expenses for both the association and homeowners.
 
@@ -6455,7 +6455,7 @@ Any charges should be transparent, consistently applied, supported by appropriat
 
 A more efficient records management system should reduce the cost of transparency rather than transfer the consequences of poor records administration to homeowners.
 
-### **5.15.11 Centralized Digital Financial Archive**
+### **9.15.11 Centralized Digital Financial Archive**
 
 The association should maintain a centralized digital financial archive containing the records necessary to administer, verify, and reconstruct its financial activities.
 
@@ -6525,7 +6525,7 @@ The archive may be organized further by fiscal year, reporting period, financial
 
 Records containing confidential information should remain subject to appropriate access controls even when stored within the same institutional archive.
 
-### **5.15.12 Financial Document Naming Standards**
+### **9.15.12 Financial Document Naming Standards**
 
 Standardized document naming improves searchability, administrative efficiency, historical analysis, and leadership continuity.
 
@@ -6552,7 +6552,7 @@ Document names should avoid unnecessary personal identifiers, full account numbe
 
 Standardized naming should complement, rather than replace, searchable document metadata.
 
-### **5.15.13 Financial Record Traceability**
+### **9.15.13 Financial Record Traceability**
 
 Financial transparency requires the ability to connect reported financial activity to its underlying documentation.
 
@@ -6596,7 +6596,7 @@ Each financial transaction should have a traceable identifier or other reliable 
 
 Financial reports should not become disconnected from the underlying financial evidence necessary to verify their accuracy.
 
-### **5.15.14 Original Records, Revision History, and Document Integrity**
+### **9.15.14 Original Records, Revision History, and Document Integrity**
 
 The association should preserve original financial records and maintain appropriate version control for documents subject to modification.
 
@@ -6618,7 +6618,7 @@ Where technically practical, the association may use document version history, i
 
 Record retention procedures should account for applicable legal requirements, tax obligations, contractual responsibilities, and litigation holds.
 
-### **5.15.15 Role-Based Access and Information Security**
+### **9.15.15 Role-Based Access and Information Security**
 
 Financial information should be protected through role-based access controls rather than indiscriminate restrictions on document availability.
 
@@ -6644,7 +6644,7 @@ Security controls should include individual credentials, multifactor authenticat
 
 Detailed information security and technology governance requirements are addressed in Chapter 9.
 
-### **5.15.16 Artificial Intelligence and Financial Information Access**
+### **9.15.16 Artificial Intelligence and Financial Information Access**
 
 Artificial intelligence may support financial transparency by helping homeowners locate documents, understand financial statements, identify historical expenditures, and navigate association policies.
 
@@ -6670,7 +6670,7 @@ Automated redaction should remain subject to appropriate human verification befo
 
 Artificial intelligence should not independently determine statutory disclosure rights, authorize financial transactions, modify original accounting records, or release confidential information without appropriate safeguards.
 
-### **5.15.17 Financial Transparency and Institutional Independence**
+### **9.15.17 Financial Transparency and Institutional Independence**
 
 Association financial records should not exist exclusively within an individual’s personal email account, privately maintained accounting system, personal computer, or management company’s proprietary platform.
 
@@ -6695,7 +6695,7 @@ Contracts with service providers should address record ownership, access rights,
 
 The termination of a service provider relationship should not prevent the association from accessing its historical financial records.
 
-### **5.15.18 Financial Information During Leadership and Management Transitions**
+### **9.15.18 Financial Information During Leadership and Management Transitions**
 
 Changes in board membership or management arrangements should not interrupt homeowner access to financial information.
 
@@ -6723,7 +6723,7 @@ Financial records should remain accessible regardless of disagreements between f
 
 A departing representative's continued cooperation should not be the sole mechanism through which the association can retrieve its own financial history.
 
-### **5.15.19 Homeowner Financial Communication**
+### **9.15.19 Homeowner Financial Communication**
 
 Financial transparency requires more than providing access to accounting documents. The association should communicate significant financial information in a manner that homeowners can reasonably understand.
 
@@ -6789,7 +6789,7 @@ Homeowner financial communications should identify significant changes in expend
 
 General financial summaries should supplement rather than replace access to underlying financial records.
 
-### **5.15.20 Financial Transparency and Procedural Fairness**
+### **9.15.20 Financial Transparency and Procedural Fairness**
 
 Financial records access policies should be administered consistently, objectively, and without retaliation.
 
@@ -6805,7 +6805,7 @@ Administrative disagreements should not automatically result in the suspension o
 
 Any restrictions on member access must remain consistent with applicable law and governing documents.
 
-### **5.15.21 Financial Transparency and Minnesota Legal Considerations**
+### **9.15.21 Financial Transparency and Minnesota Legal Considerations**
 
 Financial records access and retention requirements may arise under the Minnesota Common Interest Ownership Act, Minnesota Nonprofit Corporation Act, governing documents, and other applicable legal requirements.
 
@@ -6827,7 +6827,7 @@ Association policies may establish transparency practices exceeding minimum stat
 
 Where uncertainty exists regarding disclosure obligations, confidentiality, redaction, fees, or records retention, the association should obtain appropriate legal guidance.
 
-### **5.15.22 Financial Transparency Performance Indicators**
+### **9.15.22 Financial Transparency Performance Indicators**
 
 The association should establish measurable indicators to evaluate the accessibility, completeness, security, and reliability of its financial information.
 
@@ -6854,7 +6854,7 @@ These indicators should encourage administrative efficiency, meaningful transpar
 
 The association should periodically evaluate whether technology, document organization, or administrative procedures can improve financial accessibility.
 
-### **5.15.23 Financial Transparency as an Institutional Governance Principle**
+### **9.15.23 Financial Transparency as an Institutional Governance Principle**
 
 Financial transparency should be embedded throughout the association’s governance structure rather than administered as an isolated records management function.
 
@@ -6897,7 +6897,7 @@ The association should strive to establish a system in which homeowners do not n
 **Transparency does not require unrestricted access to every piece of information. It requires visibility into the existence of association records, meaningful access to information homeowners are entitled to receive, appropriate protection of confidential content, and the ability to independently verify how association resources are administered.**
 
 
-## **5.16 Fraud Prevention and Financial Misconduct**
+## **9.16 Fraud Prevention and Financial Misconduct**
 
 Fraud prevention is the systematic implementation of financial safeguards, administrative controls, independent verification, and institutional oversight designed to protect association assets against unauthorized activity, misrepresentation, theft, and financial misconduct.
 
@@ -6909,7 +6909,7 @@ Financial controls protect homeowners from financial losses while also protectin
 
 The objective is to prevent financial misconduct where possible, identify irregularities promptly, preserve relevant evidence, and establish fair and proportionate procedures for investigation and corrective action.
 
-### **5.16.1 Categories of Financial Misconduct**
+### **9.16.1 Categories of Financial Misconduct**
 
 Financial misconduct may occur through intentional wrongdoing, unauthorized financial activity, undisclosed conflicts of interest, or deliberate manipulation of financial information.
 
@@ -6934,7 +6934,7 @@ Not every financial policy violation constitutes fraud. Fraud generally involves
 
 The association should avoid making conclusions regarding misconduct before the relevant evidence has been examined.
 
-### **5.16.2 The Fraud Triangle**
+### **9.16.2 The Fraud Triangle**
 
 The Fraud Triangle is a commonly recognized fraud risk framework that identifies three conditions frequently associated with occupational fraud: pressure, opportunity, and rationalization.
 
@@ -6954,7 +6954,7 @@ Although the association cannot reasonably control every personal circumstance a
 
 The Fraud Triangle is a risk assessment framework, not a method for determining whether a particular individual has committed fraud.
 
-### **5.16.3 Financial Fraud Risk Assessment**
+### **9.16.3 Financial Fraud Risk Assessment**
 
 The board should periodically evaluate the association’s exposure to financial misconduct by examining financial processes, administrative responsibilities, banking arrangements, contractual relationships, and existing internal controls.
 
@@ -6975,7 +6975,7 @@ The board should periodically evaluate the association’s exposure to financial
 
 The fraud risk assessment should be reviewed annually and whenever significant changes occur in financial responsibilities, banking relationships, technology systems, or management arrangements.
 
-### **5.16.4 Financial Misconduct Warning Signs**
+### **9.16.4 Financial Misconduct Warning Signs**
 
 Financial irregularities may provide early indications that additional review is necessary.
 
@@ -7008,7 +7008,7 @@ Several warning signs may arise from ordinary administrative errors, inadequate 
 
 **A red flag establishes a reason to investigate, not a basis for declaring an individual guilty of misconduct.**
 
-### **5.16.5 Preventive and Detective Financial Controls**
+### **9.16.5 Preventive and Detective Financial Controls**
 
 Financial safeguards may be classified as preventive, detective, or corrective controls.
 
@@ -7036,7 +7036,7 @@ Preventive controls alone cannot eliminate every financial risk, while detective
 
 The detailed internal banking controls established in Section 5.6 should serve as the operational foundation for fraud prevention.
 
-### **5.16.6 Vendor Fraud and Procurement Integrity**
+### **9.16.6 Vendor Fraud and Procurement Integrity**
 
 Vendor relationships represent a significant area of financial exposure because associations frequently rely on external contractors for recurring services, maintenance, insurance, and capital expenditures.
 
@@ -7062,7 +7062,7 @@ A legitimate invoice does not necessarily establish that the underlying expendit
 
 Vendor relationships should be evaluated according to documented performance, financial value, contractual compliance, and the interests of the association.
 
-### **5.16.7 Conflicts of Interest and Related-Party Transactions**
+### **9.16.7 Conflicts of Interest and Related-Party Transactions**
 
 A conflict of interest occurs when an individual’s personal, professional, or financial interests may interfere with their responsibility to act in the interests of the association.
 
@@ -7088,7 +7088,7 @@ Individuals with material conflicts should disclose those conflicts and comply w
 
 Detailed conflict-of-interest governance procedures are addressed in Chapter 10 — Legal Compliance and Risk Management.
 
-### **5.16.8 Credit Card Rewards and Personal Financial Benefits**
+### **9.16.8 Credit Card Rewards and Personal Financial Benefits**
 
 Association purchasing arrangements should not be structured primarily to generate personal financial benefits for directors, officers, employees, or other individuals administering association expenditures.
 
@@ -7110,7 +7110,7 @@ For example, an authorized volunteer may reasonably purchase replacement materia
 
 The concern arises when association expenditures are repeatedly structured to create personal financial benefits rather than serve legitimate administrative needs.
 
-### **5.16.9 Financial Statement Manipulation and Concealment**
+### **9.16.9 Financial Statement Manipulation and Concealment**
 
 Financial reporting should accurately represent the association’s financial activities without intentionally obscuring unfavorable performance, outstanding obligations, or unauthorized expenditures.
 
@@ -7135,7 +7135,7 @@ The association should apply consistent accounting methods and distinguish betwe
 
 Material accounting corrections should be documented, independently reviewed where appropriate, and communicated to affected recipients.
 
-### **5.16.10 Independent Financial Verification**
+### **9.16.10 Independent Financial Verification**
 
 Independent verification is one of the most effective safeguards against financial misconduct.
 
@@ -7158,7 +7158,7 @@ Financial verification should not rely exclusively on reports prepared by the sa
 
 The association should preserve direct institutional access to financial information necessary for independent review.
 
-### **5.16.11 Financial Misconduct Reporting Procedures**
+### **9.16.11 Financial Misconduct Reporting Procedures**
 
 The association should establish a standardized mechanism through which homeowners, directors, employees, contractors, and volunteers may report suspected financial irregularities.
 
@@ -7174,7 +7174,7 @@ Individuals should not be subjected to retaliation merely for raising good-faith
 
 Knowingly false allegations, harassment, and unauthorized disclosure of protected information should be addressed separately through appropriate governance procedures.
 
-### **5.16.12 Financial Incident Response**
+### **9.16.12 Financial Incident Response**
 
 When suspected financial misconduct is identified, the association should respond through an established financial incident response process.
 
@@ -7198,7 +7198,7 @@ Restrict affected financial permissions and contact financial institutions where
 
 Secure original financial records, communications, statements, and audit logs.
 
-**5. Independent Investigation**
+**9. Independent Investigation**
 
 Assign qualified individuals without material conflicts of interest.
 
@@ -7220,7 +7220,7 @@ Protective measures should remain proportionate to the identified risk and consi
 
 Restricting financial transaction permissions during an investigation does not independently establish that misconduct occurred.
 
-### **5.16.13 Evidence Preservation and Financial Records Integrity**
+### **9.16.13 Evidence Preservation and Financial Records Integrity**
 
 When suspected financial misconduct is identified, relevant financial records should be preserved in their original form.
 
@@ -7250,7 +7250,7 @@ A litigation hold or other preservation instruction should suspend ordinary docu
 
 Evidence collection should remain within the association’s lawful access authority.
 
-### **5.16.14 Financial Investigation Procedures**
+### **9.16.14 Financial Investigation Procedures**
 
 Financial investigations should be conducted objectively, confidentially, and with appropriate independence from the individuals and activities under examination.
 
@@ -7274,7 +7274,7 @@ An individual whose conduct is under examination should not have exclusive autho
 
 Where the matter exceeds the board’s expertise or independence, the association should consider engaging qualified legal counsel, an independent accountant, a forensic accountant, or another appropriate professional.
 
-### **5.16.15 Financial Loss Assessment**
+### **9.16.15 Financial Loss Assessment**
 
 Financial misconduct may create consequences extending beyond the original unauthorized transaction.
 
@@ -7338,7 +7338,7 @@ Financial loss calculations should distinguish confirmed losses, estimated conse
 
 Potential recovery amounts should not be recorded as guaranteed financial resources without an appropriate accounting basis.
 
-### **5.16.16 Commercial Crime and Fidelity Insurance**
+### **9.16.16 Commercial Crime and Fidelity Insurance**
 
 Commercial crime insurance and fidelity coverage may provide financial protection against certain forms of theft, dishonesty, forgery, and unauthorized financial activity.
 
@@ -7361,7 +7361,7 @@ The association should not assume that volunteer directors, management company e
 
 Commercial crime coverage should be evaluated separately from Directors and Officers (D\&O) liability insurance.
 
-### **5.16.17 Commercial Crime Insurance Coverage Evaluation**
+### **9.16.17 Commercial Crime Insurance Coverage Evaluation**
 
 Insurance coverage should reflect the association’s potential financial exposure rather than merely satisfy a minimum purchasing requirement.
 
@@ -7402,7 +7402,7 @@ Federal deposit insurance protects eligible deposits against insured financial i
 
 Insurance should supplement, rather than replace, effective financial controls.
 
-### **5.16.18 Financial Recovery and Restitution**
+### **9.16.18 Financial Recovery and Restitution**
 
 When financial losses have been independently established, the association should evaluate appropriate recovery mechanisms.
 
@@ -7426,7 +7426,7 @@ The association should not pursue punitive measures merely to satisfy personal d
 
 Financial recovery should focus on restoring association assets, correcting documented deficiencies, and protecting the organization against future losses.
 
-### **5.16.19 Procedural Fairness and Protection Against Unsupported Allegations**
+### **9.16.19 Procedural Fairness and Protection Against Unsupported Allegations**
 
 Financial accountability requires both diligent investigation of legitimate concerns and appropriate protection against unsupported accusations.
 
@@ -7452,7 +7452,7 @@ Corrective actions should remain proportionate to the nature, severity, financia
 
 **Accountability and punishment are not interchangeable. The association’s primary responsibility is to establish facts, protect its resources, correct deficiencies, and prevent recurrence.**
 
-### **5.16.20 Financial Misconduct Incident Register**
+### **9.16.20 Financial Misconduct Incident Register**
 
 The association should maintain a secure financial incident register documenting reported irregularities, investigative activities, findings, corrective actions, and recovery efforts.
 
@@ -7480,7 +7480,7 @@ The incident register should remain appropriately restricted because preliminary
 
 General financial reporting may disclose material financial impacts and corrective actions without unnecessarily revealing protected investigative information.
 
-### **5.16.21 Fraud Prevention Training and Financial Awareness**
+### **9.16.21 Fraud Prevention Training and Financial Awareness**
 
 Directors, officers, administrative personnel, and authorized volunteers should receive appropriate financial control and fraud prevention training.
 
@@ -7504,7 +7504,7 @@ Training should occur during officer onboarding and periodically throughout an i
 
 The association should treat financial education as a preventive control that improves administrative competence and reduces avoidable financial errors.
 
-### **5.16.22 Fraud Prevention Performance Indicators**
+### **9.16.22 Fraud Prevention Performance Indicators**
 
 The association should establish measurable indicators to evaluate the effectiveness of its fraud prevention and financial oversight practices.
 
@@ -7533,7 +7533,7 @@ A target of zero reported incidents should not be used as a performance measure 
 
 An increase in reported concerns may reflect improved transparency and awareness rather than an actual increase in financial misconduct.
 
-### **5.16.23 Minnesota Legal and Governance Considerations**
+### **9.16.23 Minnesota Legal and Governance Considerations**
 
 Financial misconduct prevention, investigation, and recovery may involve requirements arising from Minnesota association law, nonprofit corporation law, criminal law, contractual obligations, insurance policies, and applicable federal requirements.
 
@@ -7557,7 +7557,7 @@ The board should obtain qualified legal advice when suspected misconduct raises 
 
 The board should also evaluate whether notification to financial institutions, insurers, regulatory authorities, or law enforcement is required or appropriate under the circumstances.
 
-### **5.16.24 Fraud Prevention as an Institutional Governance Principle**
+### **9.16.24 Fraud Prevention as an Institutional Governance Principle**
 
 Fraud prevention should operate as an integrated component of association governance rather than as an isolated financial investigation function.
 
@@ -7604,7 +7604,7 @@ Trust between neighbors is valuable, but institutional trust should be supported
 **The purpose of fraud prevention is not to create distrust among homeowners. It is to establish a financial governance system in which trust does not require the absence of verification, authority does not eliminate accountability, and responsibility for protecting association assets remains greater than the interests of any individual.**
 
 
-## **5.17 Continuity During Board Transitions**
+## **9.17 Continuity During Board Transitions**
 
 Financial continuity is the ability of the association to maintain uninterrupted control, administration, and oversight of its financial resources during changes in board membership, officer assignments, administrative personnel, or management arrangements.
 
@@ -7614,7 +7614,7 @@ An effective transition requires more than transferring bank account access or p
 
 The objective is to ensure that incoming directors can independently administer, understand, and verify the association’s financial condition without relying on the continued participation of departing representatives.
 
-### **5.17.1 Principles of Financial Continuity**
+### **9.17.1 Principles of Financial Continuity**
 
 The association should establish its financial continuity practices around the following principles:
 
@@ -7636,7 +7636,7 @@ The association should establish its financial continuity practices around the f
 
 Financial continuity should be maintained throughout the year rather than established only when a leadership transition becomes necessary.
 
-### **5.17.2 Financial Transition Responsibilities**
+### **9.17.2 Financial Transition Responsibilities**
 
 Financial transitions should involve both incoming and departing representatives, with collective oversight provided by the board.
 
@@ -7654,7 +7654,7 @@ Financial transitions should involve both incoming and departing representatives
 
 Departing representatives should provide reasonable assistance with transferring institutional knowledge. However, their continued availability should not be necessary for the association to perform essential financial functions.
 
-### **5.17.3 Financial Transition Events**
+### **9.17.3 Financial Transition Events**
 
 Financial continuity procedures should apply whenever changes occur that materially affect financial authority, administrative access, or institutional knowledge.
 
@@ -7675,7 +7675,7 @@ Financial continuity procedures should apply whenever changes occur that materia
 
 The scope of the transition review should reflect the responsibilities, authority, and financial exposure associated with the departing individual or service provider.
 
-### **5.17.4 Financial Transition Framework**
+### **9.17.4 Financial Transition Framework**
 
 The association should maintain a standardized financial transition process that can be implemented regardless of the circumstances surrounding a leadership change.
 
@@ -7697,7 +7697,7 @@ Transfer financial records, institutional knowledge, and administrative responsi
 
 Remove obsolete credentials and establish appropriate access controls.
 
-**5. Verify**
+**9. Verify**
 
 Independently confirm financial balances, liabilities, investments, and reporting integrity.
 
@@ -7719,7 +7719,7 @@ Verified assets, authorized access, preserved records, and continuing operations
 
 The transition should not be considered complete merely because incoming officers have been elected or banking signatures have been updated. Completion requires verification that financial responsibilities can be performed independently and that material deficiencies have been resolved or assigned for corrective action.
 
-### **5.17.5 Verification of Financial Assets**
+### **9.17.5 Verification of Financial Assets**
 
 Incoming directors should independently verify all association financial assets rather than rely exclusively on previously prepared financial reports.
 
@@ -7742,7 +7742,7 @@ Financial balances should be verified directly through financial institution sta
 
 A transition should not rely solely on spreadsheets, verbal assurances, or financial summaries prepared by departing representatives.
 
-### **5.17.6 Financial Transition Balance Verification**
+### **9.17.6 Financial Transition Balance Verification**
 
 The association should prepare a financial transition balance report identifying reported balances, independently verified balances, and unresolved differences.
 
@@ -7786,7 +7786,7 @@ Any discrepancy between reported and verified balances should be documented and 
 
 Incoming directors should not be required to acknowledge financial records as accurate when material differences remain unresolved.
 
-### **5.17.7 Banking Authority and Signatory Changes**
+### **9.17.7 Banking Authority and Signatory Changes**
 
 Changes in board membership and officer assignments should trigger an immediate review of banking authority.
 
@@ -7810,7 +7810,7 @@ Where transactions require dual authorization, the requirements established in S
 
 Incoming representatives should verify that updated authorization documents have been processed by the respective financial institutions rather than assume that submitting a board resolution automatically changes banking permissions.
 
-### **5.17.8 Revocation of Departing Representative Access**
+### **9.17.8 Revocation of Departing Representative Access**
 
 Departing directors, officers, employees, administrators, and management companies should relinquish financial access that is no longer necessary or authorized.
 
@@ -7837,7 +7837,7 @@ Administrative authority and membership rights represent distinct categories of 
 
 Former representatives requiring temporary assistance privileges should receive specifically authorized, narrowly defined, time-limited access subject to independent oversight.
 
-### **5.17.9 Transfer of Accounting Records**
+### **9.17.9 Transfer of Accounting Records**
 
 The association should maintain complete accounting records in formats that allow incoming directors and financial administrators to independently reconstruct historical financial activity.
 
@@ -7866,7 +7866,7 @@ Accounting records should include available historical transaction data and supp
 
 Where a management company or third-party accounting platform maintains association records, the transition should include usable data exports, document archives, and sufficient information to interpret the exported records.
 
-### **5.17.10 Verification of Outstanding Financial Obligations**
+### **9.17.10 Verification of Outstanding Financial Obligations**
 
 Financial transitions must address existing liabilities and contractual obligations in addition to available financial assets.
 
@@ -7902,7 +7902,7 @@ The incoming board should distinguish between liabilities already incurred and f
 
 Both categories affect financial planning, but they may require different accounting treatment.
 
-### **5.17.11 Continuity of Recurring Financial Transactions**
+### **9.17.11 Continuity of Recurring Financial Transactions**
 
 Recurring financial transactions should be reviewed during leadership transitions to prevent missed payments, duplicate payments, unauthorized renewals, or interrupted assessment collections.
 
@@ -7924,7 +7924,7 @@ Recurring transactions should not be automatically terminated merely because lea
 
 The association should first determine whether each transaction remains authorized, necessary, and consistent with existing contractual obligations.
 
-### **5.17.12 Investment Continuity and Maturity Management**
+### **9.17.12 Investment Continuity and Maturity Management**
 
 Investment assets require particular attention during financial transitions because withdrawal restrictions, maturity dates, automatic renewals, and custodial arrangements may affect the association’s ability to assume direct financial control.
 
@@ -7991,7 +7991,7 @@ This does not require premature liquidation of existing investments when ownersh
 
 Temporary preservation of liquidity may be more important than maximizing investment income during periods of administrative uncertainty.
 
-### **5.17.13 Institutional Financial Knowledge Transfer**
+### **9.17.13 Institutional Financial Knowledge Transfer**
 
 Financial records explain what occurred, but institutional knowledge explains how financial activities are administered, why particular decisions were made, and what responsibilities remain outstanding.
 
@@ -8014,7 +8014,7 @@ The association should maintain sufficient documentation to allow incoming direc
 
 Institutional knowledge should be maintained as an ongoing administrative responsibility rather than assembled exclusively when an officer announces their departure.
 
-### **5.17.14 Financial Standard Operating Procedures**
+### **9.17.14 Financial Standard Operating Procedures**
 
 The association should establish written Standard Operating Procedures (SOPs) for recurring financial activities.
 
@@ -8044,7 +8044,7 @@ The association should maintain financial procedures within its institutional kn
 
 Procedures should identify roles rather than individual names wherever practical so they remain applicable when personnel change.
 
-### **5.17.15 Emergency Financial Access and Administrative Redundancy**
+### **9.17.15 Emergency Financial Access and Administrative Redundancy**
 
 The association should establish emergency financial continuity procedures for circumstances in which a responsible officer becomes unexpectedly unavailable.
 
@@ -8076,7 +8076,7 @@ Emergency access should not automatically eliminate normal transaction authoriza
 
 Where extraordinary authority is necessary, it should be established through a documented emergency procedure consistent with applicable law and governing documents.
 
-### **5.17.16 Secure Credential and Access Recovery Management**
+### **9.17.16 Secure Credential and Access Recovery Management**
 
 Financial continuity requires secure access recovery mechanisms that do not compromise cybersecurity or individual accountability.
 
@@ -8101,7 +8101,7 @@ Financial institution-specific credentials should not be shared between authoriz
 
 Emergency recovery procedures should follow the financial institution’s approved account recovery and authorization mechanisms.
 
-### **5.17.17 Financial Continuity During Management Company Transitions**
+### **9.17.17 Financial Continuity During Management Company Transitions**
 
 A transition between professional management companies or from professional management to self-management requires a more comprehensive financial transfer than an ordinary officer reassignment.
 
@@ -8131,7 +8131,7 @@ Transactions initiated before the cutover date but completed afterward should be
 
 Detailed management company transition procedures are addressed in Chapter 3 — Transitioning to Self-Management.
 
-### **5.17.18 Financial Cutover and Closing Reconciliation**
+### **9.17.18 Financial Cutover and Closing Reconciliation**
 
 A financial cutover establishes the point at which administrative responsibility transfers from one authorized party to another.
 
@@ -8157,7 +8157,7 @@ Any necessary opening balance adjustments should be documented and independently
 
 The association should not treat a financial transition as an opportunity to eliminate unfavorable historical records, unresolved liabilities, or unexplained accounting discrepancies.
 
-### **5.17.19 Financial Transition Schedule**
+### **9.17.19 Financial Transition Schedule**
 
 The association should establish a transition schedule that identifies responsibilities before, during, and following anticipated changes in financial administration.
 
@@ -8193,7 +8193,7 @@ Unplanned leadership changes may require an accelerated transition schedule.
 
 The association should prioritize financial security, urgent obligations, and institutional access when a transition occurs without advance notice.
 
-### **5.17.20 Financial Transition Exceptions and Unresolved Deficiencies**
+### **9.17.20 Financial Transition Exceptions and Unresolved Deficiencies**
 
 Financial transitions may reveal historical accounting discrepancies, missing documentation, incomplete reconciliations, unauthorized transactions, disputed vendor obligations, or inadequate financial procedures.
 
@@ -8218,7 +8218,7 @@ Incoming directors should distinguish acknowledgment of receiving records from v
 
 A transition acknowledgment should not automatically release departing representatives or service providers from existing obligations or potential liability.
 
-### **5.17.21 Financial Transition Report and Formal Acknowledgment**
+### **9.17.21 Financial Transition Report and Formal Acknowledgment**
 
 The board should maintain a formal financial transition report documenting the transfer of authority, records, financial responsibilities, and independently verified balances.
 
@@ -8246,7 +8246,7 @@ The transition report should be maintained within the association’s permanent 
 
 Authentication credentials and other security-sensitive information should be maintained separately.
 
-### **5.17.22 Financial Continuity Testing**
+### **9.17.22 Financial Continuity Testing**
 
 Financial continuity procedures should be periodically tested to determine whether they remain effective.
 
@@ -8269,7 +8269,7 @@ Continuity testing should not require unnecessary financial transactions or comp
 
 An annual administrative continuity exercise may provide a practical method for identifying undocumented procedures, inaccessible records, and excessive dependency on individual representatives.
 
-### **5.17.23 Financial Continuity Performance Indicators**
+### **9.17.23 Financial Continuity Performance Indicators**
 
 The association should establish measurable indicators to evaluate its preparedness for changes in financial administration.
 
@@ -8296,7 +8296,7 @@ These indicators should measure actual operational preparedness rather than mere
 
 The association should evaluate whether incoming representatives can independently perform their responsibilities using established institutional resources.
 
-### **5.17.24 Financial Transition Checklist**
+### **9.17.24 Financial Transition Checklist**
 
 The following checklist provides a practical framework for implementing and verifying financial continuity during leadership changes.
 
@@ -8398,7 +8398,7 @@ Copy checklistReset
 
 Completion of the checklist should be supported by appropriate documentation rather than treated as a substitute for independent financial verification.
 
-### **5.17.25 Financial Continuity as an Institutional Governance Principle**
+### **9.17.25 Financial Continuity as an Institutional Governance Principle**
 
 Financial continuity establishes the association as a permanent institution rather than an organization dependent on the knowledge, availability, or cooperation of individual volunteers.
 
@@ -8441,7 +8441,7 @@ Financial governance should be designed to survive disagreements, elections, per
 **The measure of effective financial leadership is not whether the association can operate successfully while a particular individual remains responsible. It is whether the association can continue operating successfully after that individual departs. Financial authority is temporary, institutional knowledge must be preserved, and ownership of association financial resources remains with the association itself.**
 
 
-## **5.18 Role of Paid Administrative Personnel**
+## **9.18 Role of Paid Administrative Personnel**
 
 Self-management does not require directors to personally perform every administrative, accounting, financial, and operational responsibility of the association. A self-managed association may engage compensated employees, independent contractors, professional service providers, or authorized volunteers to perform specialized administrative functions while retaining direct institutional control over governance and financial decisions.
 
@@ -8451,7 +8451,7 @@ Administrative personnel should operate within clearly defined responsibilities,
 
 The objective is to establish an efficient administrative structure that reduces unnecessary management expenses, supports volunteer directors, preserves institutional knowledge, and maintains appropriate separation between administrative execution and governance authority.
 
-### **5.18.1 Administrative Delegation Versus Governance Authority**
+### **9.18.1 Administrative Delegation Versus Governance Authority**
 
 The board may delegate administrative responsibilities without relinquishing its collective responsibility for financial oversight and governance.
 
@@ -8474,7 +8474,7 @@ Administrative personnel may provide recommendations, technical expertise, and f
 
 The board should retain ultimate responsibility for financial decisions, subject to applicable homeowner approval requirements and governing documents.
 
-### **5.18.2 Administrative Personnel Within a Self-Managed Association**
+### **9.18.2 Administrative Personnel Within a Self-Managed Association**
 
 A self-managed association may distribute administrative responsibilities among several individuals or service providers rather than consolidate every function within a traditional management company.
 
@@ -8512,7 +8512,7 @@ This structure allows the association to obtain professional assistance where ne
 
 Self-management should be understood as **institutional independence supported by appropriate professional assistance**, rather than the elimination of all compensated administrative services.
 
-### **5.18.3 Categories of Administrative Personnel**
+### **9.18.3 Categories of Administrative Personnel**
 
 The association may establish different administrative relationships depending on workload, required expertise, financial resources, and operational complexity.
 
@@ -8533,7 +8533,7 @@ The association should select personnel arrangements based on actual operational
 
 Employee and independent contractor classifications must reflect applicable employment and tax requirements rather than merely the terminology selected by the association.
 
-### **5.18.4 Financial Administrative Responsibilities**
+### **9.18.4 Financial Administrative Responsibilities**
 
 Authorized administrative personnel may perform a broad range of financial functions under established board policies and appropriate supervision.
 
@@ -8558,7 +8558,7 @@ Authorized administrative personnel may perform a broad range of financial funct
 
 The specific responsibilities assigned to administrative personnel should be documented in a job description, service agreement, committee charter, or other formally authorized instrument.
 
-### **5.18.5 Separation of Administrative and Financial Authority**
+### **9.18.5 Separation of Administrative and Financial Authority**
 
 One of the most important safeguards in a self-managed association is the separation of financial transaction preparation, authorization, execution, and verification.
 
@@ -8594,7 +8594,7 @@ Administrative efficiency should not be achieved by allowing one individual to c
 
 Where staffing limitations prevent complete separation of responsibilities, the association should establish compensating controls, including independent board reviews, direct financial institution access, transaction alerts, and documented reconciliation approvals.
 
-### **5.18.6 Administrative Authority Matrix**
+### **9.18.6 Administrative Authority Matrix**
 
 The association should establish an administrative authority matrix identifying which activities personnel may perform independently, which require approval, and which remain outside their delegated authority.
 
@@ -8622,7 +8622,7 @@ Administrative permissions should be reviewed periodically and whenever personne
 
 Access to a financial system does not independently establish authority to exercise every function available within that system.
 
-### **5.18.7 Compensation for Administrative Services**
+### **9.18.7 Compensation for Administrative Services**
 
 The association may compensate qualified individuals for performing necessary administrative services when permitted by applicable law and governing documents.
 
@@ -8644,7 +8644,7 @@ Compensation arrangements should be transparent, documented, independently autho
 
 The association should avoid compensation structures that encourage unnecessary administrative activities, excessive transaction volume, inappropriate enforcement actions, or unnecessary financial expenditures.
 
-### **5.18.8 Evaluating Administrative Workload**
+### **9.18.8 Evaluating Administrative Workload**
 
 Before establishing a compensated administrative position, the association should estimate the workload associated with its recurring financial responsibilities.
 
@@ -8670,7 +8670,7 @@ Actual workload will depend on association size, transaction volume, technology 
 
 Technology and standardized procedures may reduce recurring administrative workloads without weakening financial controls.
 
-### **5.18.9 Administrative Compensation Calculator**
+### **9.18.9 Administrative Compensation Calculator**
 
 The association should evaluate the financial impact of compensated administrative services relative to its overall budget and homeowner assessment requirements.
 
@@ -8710,7 +8710,7 @@ Hypothetical compensation model. Actual payroll taxes, insurance, benefits, cont
 
 Compensation should be evaluated against the services actually provided rather than solely against the hourly rate requested by an individual.
 
-### **5.18.10 Professional Management Versus Compensated Self-Management**
+### **9.18.10 Professional Management Versus Compensated Self-Management**
 
 The association should periodically evaluate whether its administrative structure provides appropriate financial value.
 
@@ -8759,7 +8759,7 @@ The financial benefit of self-management should be evaluated alongside service q
 
 Eliminating a management company does not eliminate the work previously performed by that company. The association must establish an alternative mechanism for completing that work.
 
-### **5.18.11 Compensating Directors for Administrative Services**
+### **9.18.11 Compensating Directors for Administrative Services**
 
 A director may possess professional qualifications, technical expertise, or administrative capabilities that provide significant financial value to the association.
 
@@ -8784,7 +8784,7 @@ A director should not receive compensation merely by reclassifying ordinary gove
 
 Detailed director compensation, service agreements, ethical obligations, and accountability procedures are addressed in Chapter 11 — Board Compensation and Accountability.
 
-### **5.18.12 Independent Authorization of Director Compensation**
+### **9.18.12 Independent Authorization of Director Compensation**
 
 Compensation arrangements involving directors create potential conflicts of interest and therefore warrant additional safeguards.
 
@@ -8828,7 +8828,7 @@ The compensated director should not independently determine their compensation, 
 
 Where the governing documents prohibit compensation, ordinary board authorization cannot override that prohibition.
 
-### **5.18.13 Compensation and Volunteer Liability Protections**
+### **9.18.13 Compensation and Volunteer Liability Protections**
 
 Compensating a director may affect legal protections otherwise available to unpaid volunteers.
 
@@ -8852,7 +8852,7 @@ A director may elect to perform authorized services without compensation. Howeve
 
 Compensation should be evaluated according to its legal and insurance consequences rather than solely its financial affordability.
 
-### **5.18.14 Administrative Service Agreements**
+### **9.18.14 Administrative Service Agreements**
 
 Compensated administrative personnel should operate under a written employment arrangement, service agreement, or other appropriate contractual instrument.
 
@@ -8880,7 +8880,7 @@ Administrative service agreements should not grant exclusive ownership or contro
 
 The association should retain access to its information and the ability to replace administrative personnel without disrupting essential operations.
 
-### **5.18.15 Compensation Documentation and Payment Controls**
+### **9.18.15 Compensation Documentation and Payment Controls**
 
 Payments to administrative personnel should be supported by documentation appropriate to the compensation arrangement.
 
@@ -8903,7 +8903,7 @@ Administrative personnel should not approve their own invoices, reimbursements, 
 
 Compensation should reflect authorized services rather than an individual’s position, influence, or access to association funds.
 
-### **5.18.16 Expense Reimbursement Versus Compensation**
+### **9.18.16 Expense Reimbursement Versus Compensation**
 
 Expense reimbursement and compensation represent distinct financial activities.
 
@@ -8926,7 +8926,7 @@ Likewise, legitimate expense reimbursements should not automatically be characte
 
 Both activities require appropriate documentation and independent approval.
 
-### **5.18.17 Administrative Technology and Operational Efficiency**
+### **9.18.17 Administrative Technology and Operational Efficiency**
 
 Technology may allow a relatively small association to perform administrative functions with substantially less manual effort than traditional administrative models require.
 
@@ -8953,7 +8953,7 @@ Artificial intelligence may assist with organizing records, identifying discrepa
 
 Administrative cost savings should not be achieved by eliminating essential financial safeguards.
 
-### **5.18.18 Administrative Performance Evaluation**
+### **9.18.18 Administrative Performance Evaluation**
 
 Compensated administrative services should be evaluated periodically using measurable performance standards.
 
@@ -8979,7 +8979,7 @@ Performance standards should reflect activities within the administrator’s act
 
 An administrator should not be held solely responsible for financial outcomes resulting from board decisions, unauthorized expenditures by others, inaccurate approved budgets, or circumstances outside their assigned responsibilities.
 
-### **5.18.19 Administrative Cost Per Home**
+### **9.18.19 Administrative Cost Per Home**
 
 The association may establish Administrative Cost Per Home (ACPH) as an internal financial performance indicator.
 
@@ -9016,7 +9016,7 @@ The objective should not necessarily be to achieve the lowest possible administr
 
 The preferred objective is to achieve the greatest reasonable administrative value while maintaining effective financial controls.
 
-### **5.18.20 Administrative Personnel and Institutional Continuity**
+### **9.18.20 Administrative Personnel and Institutional Continuity**
 
 Compensated administrative personnel may provide operational continuity when volunteer directors change periodically.
 
@@ -9040,7 +9040,7 @@ Administrative personnel should contribute to institutional knowledge rather tha
 
 The financial continuity requirements established in Section 5.17 should apply equally to compensated administrators, contractors, and volunteer personnel.
 
-### **5.18.21 Minnesota Legal and Governance Considerations**
+### **9.18.21 Minnesota Legal and Governance Considerations**
 
 Administrative compensation, director compensation, employment relationships, and financial delegation may be subject to Minnesota association law, nonprofit corporation law, employment law, federal tax requirements, insurance provisions, and the association’s governing documents.
 
@@ -9064,7 +9064,7 @@ Employment classification, payroll obligations, workers’ compensation requirem
 
 Compensation policies should not be adopted solely on the assumption that nonprofit status or volunteer governance eliminates employment, taxation, or liability requirements.
 
-### **5.18.22 Administrative Personnel Performance Standards**
+### **9.18.22 Administrative Personnel Performance Standards**
 
 The association should establish measurable administrative governance standards that support operational efficiency and financial accountability.
 
@@ -9088,7 +9088,7 @@ The association should establish measurable administrative governance standards 
 
 These standards should apply consistently regardless of whether administrative personnel are homeowners, directors, employees, contractors, or outside professional service providers.
 
-### **5.18.23 Compensated Administration as a Sustainable Self-Management Model**
+### **9.18.23 Compensated Administration as a Sustainable Self-Management Model**
 
 A sustainable self-managed association should establish an appropriate balance between volunteer governance, compensated administration, professional expertise, technology, and independent financial oversight.
 
@@ -9124,7 +9124,7 @@ Compensation should reflect actual services performed, remain subject to indepen
 
 **Self-management does not mean that everyone must work for free. It means that the association retains ownership of its financial resources, control over its administrative systems, authority over its decisions, and accountability for its expenditures. Individuals may be compensated for performing necessary work, but compensation must never become a mechanism for acquiring unchecked financial or governance authority.**
 
-## **5.19 Annual Banking and Reserve Governance Calendar**
+## **9.19 Annual Banking and Reserve Governance Calendar**
 
 An annual banking and reserve governance calendar establishes a recurring schedule for financial administration, investment oversight, reserve planning, internal control verification, and institutional accountability.
 
@@ -9134,7 +9134,7 @@ The calendar should integrate the banking, investment, reserve funding, financia
 
 The objective is to transition financial governance from a reactive administrative process to a proactive, repeatable, and independently verifiable system that remains effective regardless of changes in board membership.
 
-### **5.19.1 Financial Governance Calendar Framework**
+### **9.19.1 Financial Governance Calendar Framework**
 
 The association should organize financial responsibilities according to their required frequency, financial significance, and administrative complexity.
 
@@ -9152,7 +9152,7 @@ The association should organize financial responsibilities according to their re
 
 Each scheduled activity should have an assigned responsible role, completion deadline, expected deliverable, and verification method.
 
-### **5.19.2 Weekly Banking and Financial Administration**
+### **9.19.2 Weekly Banking and Financial Administration**
 
 Weekly financial oversight should concentrate on transaction activity, immediate financial obligations, and emerging administrative concerns.
 
@@ -9173,7 +9173,7 @@ Weekly reviews should identify concerns before they affect the association’s a
 
 Routine weekly activities do not necessarily require a formal board meeting, provided that administrative responsibilities and authorization procedures have been properly established.
 
-### **5.19.3 Monthly Financial Governance**
+### **9.19.3 Monthly Financial Governance**
 
 Monthly financial administration represents the primary recurring financial control cycle of the association.
 
@@ -9231,7 +9231,7 @@ Illustrative administrative schedule following month-end. Statement availability
 
 Monthly financial reporting should follow the standards established in Section 5.14 and the transparency requirements established in Section 5.15.
 
-### **5.19.4 Quarterly Banking and Investment Oversight**
+### **9.19.4 Quarterly Banking and Investment Oversight**
 
 Quarterly financial reviews should evaluate broader financial trends that may not be apparent through individual monthly reporting periods.
 
@@ -9312,7 +9312,7 @@ October–December
 
 This quarterly structure assumes a calendar-year fiscal period. Associations operating under a different fiscal year should adjust the schedule accordingly.
 
-### **5.19.5 Semiannual Financial Control Review**
+### **9.19.5 Semiannual Financial Control Review**
 
 At least twice annually, the association should evaluate whether established financial safeguards remain appropriate and effective.
 
@@ -9332,7 +9332,7 @@ At least twice annually, the association should evaluate whether established fin
 
 Financial controls should also be reviewed immediately following material changes in personnel, technology, banking relationships, or financial responsibilities.
 
-### **5.19.6 Annual Reserve Planning and Investment Review**
+### **9.19.6 Annual Reserve Planning and Investment Review**
 
 The association should review its reserve funding strategy annually, even when a comprehensive professional reserve study is not scheduled during that fiscal year.
 
@@ -9366,7 +9366,7 @@ The annual reserve review should directly inform the association’s budget prep
 
 Reserve funding requirements should be established before determining whether available investment income or operating efficiencies justify assessment reductions.
 
-### **5.19.7 Annual Banking Governance Review**
+### **9.19.7 Annual Banking Governance Review**
 
 The association should conduct a comprehensive review of its banking arrangements at least annually.
 
@@ -9389,7 +9389,7 @@ Annual banking reviews should evaluate both financial value and operational suit
 
 A financial institution offering competitive interest rates may still be unsuitable if its administrative arrangements undermine financial controls, institutional ownership, or leadership continuity.
 
-### **5.19.8 Annual Investment Policy Review**
+### **9.19.8 Annual Investment Policy Review**
 
 The Investment Policy Statement established in Section 5.9 should be reviewed annually.
 
@@ -9411,7 +9411,7 @@ The review should determine whether the association’s investment strategy rema
 
 Investment policy amendments should be formally authorized, documented, and preserved within the association’s financial records.
 
-### **5.19.9 Twelve-Month Banking and Reserve Governance Calendar**
+### **9.19.9 Twelve-Month Banking and Reserve Governance Calendar**
 
 The following calendar provides an illustrative annual schedule for a self-managed association operating on a January-through-December fiscal year.
 
@@ -9565,7 +9565,7 @@ Prepare leadership transition records
 
 The association should customize this schedule according to its fiscal year, annual meeting date, statutory deadlines, contract renewal periods, investment maturities, and anticipated capital expenditures.
 
-### **5.19.10 Annual Budget and Reserve Planning Cycle**
+### **9.19.10 Annual Budget and Reserve Planning Cycle**
 
 Banking and reserve governance should be integrated into the annual budgeting process rather than administered as independent financial activities.
 
@@ -9613,7 +9613,7 @@ Financial planning should begin sufficiently early to allow directors to evaluat
 
 The association should avoid preparing an annual budget immediately before its approval deadline without adequate consideration of long-term financial obligations.
 
-### **5.19.11 Investment Maturity Governance Calendar**
+### **9.19.11 Investment Maturity Governance Calendar**
 
 Investment maturities should receive individual administrative attention regardless of the association’s ordinary reporting schedule.
 
@@ -9632,7 +9632,7 @@ These intervals should be adjusted to accommodate actual financial institution r
 
 The association should maintain control over investment renewal decisions rather than rely on automatic renewal arrangements.
 
-### **5.19.12 Professional Reserve Study Update Schedule**
+### **9.19.12 Professional Reserve Study Update Schedule**
 
 Professional reserve studies provide independent technical and financial evaluations of association-maintained components.
 
@@ -9654,7 +9654,7 @@ The applicable statutory requirements, governing documents, insurance requiremen
 
 A professional reserve study should not remain unchanged for an extended period when available evidence indicates that its assumptions are materially inaccurate.
 
-### **5.19.13 Three-Year Competitive Banking Review**
+### **9.19.13 Three-Year Competitive Banking Review**
 
 The association should conduct a comprehensive competitive review of its banking relationships approximately every three years.
 
@@ -9717,7 +9717,7 @@ A weighted score does not override mandatory legal, insurance, security, or fina
 
 The board should document its evaluation, alternatives considered, identified financial benefits, and rationale for retaining or replacing the existing banking relationship.
 
-### **5.19.14 Event-Driven Financial Governance Reviews**
+### **9.19.14 Event-Driven Financial Governance Reviews**
 
 Certain financial activities should occur in response to specific events rather than wait for the next scheduled governance review.
 
@@ -9740,7 +9740,7 @@ Certain financial activities should occur in response to specific events rather 
 
 The annual calendar should establish minimum recurring review activities, not restrict the board’s ability to respond promptly to emerging financial concerns.
 
-### **5.19.15 Financial Governance Responsibility Matrix**
+### **9.19.15 Financial Governance Responsibility Matrix**
 
 The association should assign financial governance activities to institutional roles rather than individual names.
 
@@ -9765,7 +9765,7 @@ A responsibility matrix may distinguish between individuals responsible for perf
 
 Delegation of responsibilities should remain consistent with the authority and internal control requirements established throughout this chapter.
 
-### **5.19.16 Annual Financial Governance Checklist**
+### **9.19.16 Annual Financial Governance Checklist**
 
 The following checklist consolidates recurring banking, investment, reserve, and financial oversight responsibilities.
 
@@ -9877,7 +9877,7 @@ Copy checklistReset
 
 Implementation checklist for establishing the governance calendar. Recurring activities must be tracked separately for each applicable reporting period.
 
-### **5.19.17 Governance Calendar Completion and Documentation**
+### **9.19.17 Governance Calendar Completion and Documentation**
 
 Scheduled financial governance activities should produce identifiable evidence of completion.
 
@@ -9900,7 +9900,7 @@ The association should maintain a governance activity register documenting recur
 
 For example, a bank reconciliation should not be considered complete solely because an administrator indicates that it has been performed. The completed reconciliation and evidence of its independent review should be preserved.
 
-### **5.19.18 Financial Governance Calendar Performance Indicators**
+### **9.19.18 Financial Governance Calendar Performance Indicators**
 
 The association should periodically evaluate whether scheduled financial governance activities are being completed accurately and consistently.
 
@@ -9927,7 +9927,7 @@ These performance indicators represent recommended internal governance objective
 
 A missed administrative deadline should trigger appropriate corrective action, particularly when it affects financial security, statutory compliance, reserve funding, or the association’s ability to satisfy contractual obligations.
 
-### **5.19.19 Integration With Institutional Knowledge and Technology**
+### **9.19.19 Integration With Institutional Knowledge and Technology**
 
 The annual financial governance calendar should be maintained within the association’s centralized administrative and institutional knowledge systems.
 
@@ -9950,7 +9950,7 @@ The governance calendar should remain accessible to authorized successor directo
 
 Automation should support accountability rather than replace independent verification, financial authorization, or professional judgment.
 
-### **5.19.20 Continuous Financial Governance**
+### **9.19.20 Continuous Financial Governance**
 
 The annual banking and reserve governance calendar connects the individual financial practices established throughout Chapter 5 into a single recurring administrative system.
 
@@ -9980,7 +9980,7 @@ A well-maintained financial governance calendar reduces administrative uncertain
 
 **Financial governance should be governed by a calendar, supported by documented procedures, measured through financial performance, and verified through independent oversight. The association’s financial responsibilities should continue automatically as institutional obligations, regardless of who temporarily occupies a position of authority.**
 
-## **5.20 Practical Example: A 68-Home Association**
+## **9.20 Practical Example: A 68-Home Association**
 
 The following case study demonstrates how a small to medium-sized homeowners association may integrate banking administration, reserve planning, conservative investment management, financial controls, and homeowner assessment stabilization into a coordinated financial governance strategy.
 
@@ -9990,7 +9990,7 @@ Rather than maintaining all financial resources in traditional deposit accounts 
 
 The objective is not simply to generate additional investment income. It is to demonstrate how responsible financial administration can protect association assets, strengthen reserve funding, improve transparency, and contribute to predictable homeowner assessments.
 
-### **5.20.1 Association Financial Profile**
+### **9.20.1 Association Financial Profile**
 
 The hypothetical association maintains the following financial and operational characteristics.
 
@@ -10025,7 +10025,7 @@ Replacement reserves
 
 These figures represent hypothetical planning assumptions rather than an audited financial statement or an actual reserve study.
 
-### **5.20.2 Initial Financial Assessment**
+### **9.20.2 Initial Financial Assessment**
 
 Before implementing a revised banking or investment strategy, the board conducts a comprehensive financial assessment.
 
@@ -10045,7 +10045,7 @@ Before implementing a revised banking or investment strategy, the board conducts
 
 The board should complete this assessment before committing financial resources to new investments, reducing reserve contributions, or modifying homeowner assessments.
 
-### **5.20.3 Establishing the Operating Budget**
+### **9.20.3 Establishing the Operating Budget**
 
 The association begins by identifying its recurring financial obligations and separating operating requirements from reserve funding requirements.
 
@@ -10117,7 +10117,7 @@ This budget establishes the association’s baseline financial requirements befo
 
 The association should preserve its required reserve contributions rather than reduce them merely to create a more favorable operating budget.
 
-### **5.20.4 Establishing the Banking Structure**
+### **9.20.4 Establishing the Banking Structure**
 
 The board establishes a banking structure that separates operating funds from replacement reserves and provides appropriate financial protection.
 
@@ -10162,7 +10162,7 @@ The association verifies deposit insurance coverage, account ownership, authoriz
 
 Maintaining separate accounts supports financial oversight but does not replace proper accounting classifications or reserve expenditure controls.
 
-### **5.20.5 Evaluating Reserve Funding Adequacy**
+### **9.20.5 Evaluating Reserve Funding Adequacy**
 
 The board reviews its reserve study to determine whether the accumulated $500,000 is sufficient relative to existing capital replacement obligations.
 
@@ -10205,7 +10205,7 @@ This deficiency does not necessarily require an immediate special assessment. It
 
 The board should use the long-term funding model to determine whether scheduled contributions and investment earnings will adequately support future expenditures.
 
-### **5.20.6 Establishing an Investment Ladder**
+### **9.20.6 Establishing an Investment Ladder**
 
 After reviewing anticipated capital expenditures and liquidity requirements, the association establishes a conservative investment ladder consistent with its Investment Policy Statement.
 
@@ -10236,7 +10236,7 @@ The investment ladder provides scheduled opportunities to access principal, revi
 
 The board does not automatically renew investments without evaluating anticipated expenditures and obtaining the required authorization.
 
-### **5.20.7 Investment Income Potential**
+### **9.20.7 Investment Income Potential**
 
 The association evaluates the potential financial benefits of conservative investment management under several hypothetical interest rate conditions.
 
@@ -10265,7 +10265,7 @@ These calculations assume constant invested principal and annual yields. Actual 
 
 The per-home amounts demonstrate the financial significance of investment income but do not represent an automatic entitlement to assessment reductions.
 
-### **5.20.8 Evaluating Management Cost Reduction**
+### **9.20.8 Evaluating Management Cost Reduction**
 
 The association evaluates whether its existing management services can be replaced with a more efficient self-management structure supported by compensated administrative personnel, technology, and independent professional services.
 
@@ -10311,7 +10311,7 @@ The association should verify that the replacement administrative structure prov
 
 Eliminating the management contract does not eliminate the responsibilities previously performed under that contract.
 
-### **5.20.9 Evaluating Operating Cost Efficiency**
+### **9.20.9 Evaluating Operating Cost Efficiency**
 
 In addition to administrative savings, the association reviews existing contracts and recurring financial expenditures to identify opportunities for legitimate cost reductions.
 
@@ -10328,7 +10328,7 @@ These savings should only be incorporated into the financial plan after the asso
 
 Cost reduction should not result from deferred maintenance, missed payments, reduced reserve contributions, or the elimination of essential insurance protections.
 
-### **5.20.10 Combining Operating Savings and Investment Income**
+### **9.20.10 Combining Operating Savings and Investment Income**
 
 The association evaluates the combined financial benefit of reducing administrative and operating expenses while improving investment efficiency.
 
@@ -10362,7 +10362,7 @@ Operating savings may reduce the association’s recurring financial requirement
 
 These financial benefits should not be treated as interchangeable without appropriate legal and financial analysis.
 
-### **5.20.11 Interactive Association Financial Model**
+### **9.20.11 Interactive Association Financial Model**
 
 The following model demonstrates how reserve investments, administrative savings, operating efficiencies, and income allocation may affect homeowner assessment requirements.
 
@@ -10434,7 +10434,7 @@ Defaults to retaining all net reserve investment income within reserves. Assumes
 
 The association should use financial modeling to evaluate alternatives rather than establish assessment reductions before confirming actual financial conditions.
 
-### **5.20.12 Alternative Financial Improvement Strategies**
+### **9.20.12 Alternative Financial Improvement Strategies**
 
 The board may allocate the financial benefits of improved administration and investment management toward several different objectives.
 
@@ -10471,7 +10471,7 @@ For an association experiencing historical reserve deficiencies or unfavorable o
 
 The board should determine which strategy best supports financial recovery, reserve adequacy, and sustainable homeowner contributions.
 
-### **5.20.13 Five-Year Reserve Funding Projection**
+### **9.20.13 Five-Year Reserve Funding Projection**
 
 The association evaluates whether maintaining its scheduled reserve contributions and retaining investment income will improve long-term financial preparedness.
 
@@ -10523,7 +10523,7 @@ This example demonstrates how retaining investment earnings may materially stren
 
 However, the ending reserve balance must still be evaluated against updated replacement costs and remaining capital obligations. An increasing balance does not independently establish adequate funding.
 
-### **5.20.14 Ten-Year Assessment Stabilization**
+### **9.20.14 Ten-Year Assessment Stabilization**
 
 The association evaluates the long-term consequences of operating efficiencies rather than focusing exclusively on immediate assessment reductions.
 
@@ -10566,7 +10566,7 @@ The model demonstrates that financial efficiency may substantially reduce the cu
 
 Assessment stabilization does not necessarily mean assessments remain unchanged indefinitely. It means that unnecessary increases are avoided through responsible financial stewardship.
 
-### **5.20.15 Responding to an Existing Structural Operating Deficit**
+### **9.20.15 Responding to an Existing Structural Operating Deficit**
 
 The association should not implement assessment reductions without first determining whether its existing operating model is financially sustainable.
 
@@ -10604,7 +10604,7 @@ Restricted reserve investment earnings should not be redirected merely to concea
 
 Under these circumstances, financial improvements should initially support recovery rather than assessment reductions.
 
-### **5.20.16 Establishing a Five-Year Financial Recovery Strategy**
+### **9.20.16 Establishing a Five-Year Financial Recovery Strategy**
 
 If the initial financial assessment identifies historical underfunding, excessive expenditures, or inadequate controls, the association may establish a phased financial recovery strategy.
 
@@ -10654,7 +10654,7 @@ A phased recovery strategy may prevent abrupt operational changes while establis
 
 Assessment reductions should be considered an outcome of successful financial management rather than the primary measure of short-term success.
 
-### **5.20.17 Implementing Financial Controls**
+### **9.20.17 Implementing Financial Controls**
 
 The association adopts the financial safeguards established throughout Chapter 5 to ensure that increased institutional independence does not create excessive financial risk.
 
@@ -10677,7 +10677,7 @@ The association adopts the financial safeguards established throughout Chapter 5
 
 Financial efficiencies should never be achieved by removing necessary safeguards or concentrating financial authority within a single individual.
 
-### **5.20.18 Evaluating Financial Performance**
+### **9.20.18 Evaluating Financial Performance**
 
 The association establishes measurable financial performance indicators to evaluate whether the revised financial governance strategy produces sustainable improvements.
 
@@ -10702,7 +10702,7 @@ Financial objectives should be established using verified starting conditions ra
 
 Progress should be measured regularly through monthly financial reports, quarterly investment reviews, and annual financial governance evaluations.
 
-### **5.20.19 Homeowner Financial Benefit**
+### **9.20.19 Homeowner Financial Benefit**
 
 The financial benefits of improved association governance extend beyond immediate assessment reductions.
 
@@ -10721,7 +10721,7 @@ The financial benefits of improved association governance extend beyond immediat
 
 The association should communicate these benefits in measurable financial terms while avoiding unsupported promises regarding future assessment levels or investment returns.
 
-### **5.20.20 Long-Term Financial Sustainability of the Association**
+### **9.20.20 Long-Term Financial Sustainability of the Association**
 
 The hypothetical 68-home association demonstrates that a relatively small community can establish sophisticated financial governance practices without requiring an unnecessarily complex administrative structure.
 
@@ -10782,13 +10782,13 @@ The association should recognize that financial improvement requires more than i
 **The success of a 68-home association should not be measured solely by how much money it possesses or how low its assessments appear. It should be measured by its ability to fulfill current obligations, fund future responsibilities, protect homeowner contributions, and continuously improve financial performance without transferring unnecessary financial burdens to future homeowners.**
 
 
-## 5.21 Minnesota Legal and Governance Considerations
+## 9.21 Minnesota Legal and Governance Considerations
 
 Review the current text and applicability of Minnesota Common Interest Ownership Act (Minn. Stat. ch. 515B), including §§ 515B.3-102 (association powers), 515B.3-103 (board/officers), 515B.3-114 (surplus funds), 515B.3-1141 (replacement reserves), 515B.3-115 (common expense assessments), and 515B.3-118 (records). Minnesota Nonprofit Corporation Act (ch. 317A) may also govern corporate administration and directors’ duties.
 
 Federal deposit-insurance and tax rules may also apply. Particular statutory provisions, exemptions, creation dates, and the declaration can change which requirements apply. Check current law and obtain professional review before adopting reserve funding or transfer rules. This chapter is operational guidance, not a legal opinion.
 
-## ## **5.22 Recommended Board Policies**
+## ## **9.22 Recommended Board Policies**
 
 Effective financial governance requires formally established policies that define how association financial resources are collected, administered, protected, invested, and expended. Written policies establish consistent expectations for directors, officers, administrative personnel, contractors, and authorized volunteers while reducing dependency on individual judgment and historical practices.
 
@@ -10798,7 +10798,7 @@ Financial policies should establish authority, limitations, responsibilities, re
 
 The objective is to create a permanent financial governance framework that remains effective regardless of changes in board membership, administrative personnel, financial institutions, or management arrangements.
 
-### **5.22.1 Financial Policy Framework**
+### **9.22.1 Financial Policy Framework**
 
 The association should distinguish between governing documents, board policies, standard operating procedures, and supporting administrative records.
 
@@ -10830,7 +10830,7 @@ Demonstrates compliance, authorization, and financial accountability.
 
 Board policies must remain consistent with applicable law and governing documents. A board policy cannot independently override statutory requirements, amend the declaration, eliminate homeowner rights, or expand board authority beyond legally established limitations.
 
-### **5.22.2 Recommended Financial Policy Register**
+### **9.22.2 Recommended Financial Policy Register**
 
 The association should maintain a centralized register identifying its adopted financial policies, responsible officers, approval dates, revision histories, and scheduled review dates.
 
@@ -10849,7 +10849,7 @@ The association should maintain a centralized register identifying its adopted f
 
 These policies may be maintained as individual documents or consolidated into a comprehensive Association Financial Governance Policy Manual.
 
-### **5.22.3 Banking Policy**
+### **9.22.3 Banking Policy**
 
 **Policy Identifier: FIN-POL-001**
 
@@ -10876,7 +10876,7 @@ All association financial accounts should remain under direct institutional owne
 
 The association should not permit financial accounts to become the personal property of a director, administrator, or management company.
 
-### **5.22.4 Cash Management Policy**
+### **9.22.4 Cash Management Policy**
 
 **Policy Identifier: FIN-POL-002**
 
@@ -10901,7 +10901,7 @@ The policy should ensure that sufficient financial resources remain available to
 
 The association should not artificially improve reported cash balances by unnecessarily delaying vendor payments, withholding reserve contributions, or failing to recognize outstanding financial obligations.
 
-### **5.22.5 Investment Policy Statement**
+### **9.22.5 Investment Policy Statement**
 
 **Policy Identifier: FIN-POL-003**
 
@@ -10940,7 +10940,7 @@ Generate competitive returns within approved risk limitations.
 
 The association should not pursue higher investment returns by accepting risks inconsistent with its financial obligations or fiduciary responsibilities.
 
-### **5.22.6 Reserve Funding and Protection Policy**
+### **9.22.6 Reserve Funding and Protection Policy**
 
 **Policy Identifier: FIN-POL-004**
 
@@ -10966,7 +10966,7 @@ Reserve funds should remain dedicated to the purposes for which they were establ
 
 The association should not reduce scheduled reserve contributions merely to accommodate increased operating expenditures or preserve artificially low homeowner assessments.
 
-### **5.22.7 Financial Internal Control Policy**
+### **9.22.7 Financial Internal Control Policy**
 
 **Policy Identifier: FIN-POL-005**
 
@@ -11014,7 +11014,7 @@ For example, an authorized $3,000 purchase of replacement mailbox materials may 
 
 The purpose of purchasing controls is to prevent unauthorized spending and recurring abuse, not obstruct necessary association maintenance.
 
-### **5.22.8 Financial Records and Transparency Policy**
+### **9.22.8 Financial Records and Transparency Policy**
 
 **Policy Identifier: FIN-POL-006**
 
@@ -11045,7 +11045,7 @@ Financial records should remain visible within the association’s document inve
 
 A restricted classification should ordinarily establish a controlled request process rather than automatically remove the record from institutional visibility.
 
-### **5.22.9 Financial Oversight and Reporting Policy**
+### **9.22.9 Financial Oversight and Reporting Policy**
 
 **Policy Identifier: FIN-POL-007**
 
@@ -11090,7 +11090,7 @@ The association should establish an objective of avoiding unfavorable cumulative
 
 An unfavorable variance should trigger analysis and corrective action rather than automatic assumptions of misconduct or financial failure.
 
-### **5.22.10 Financial Continuity and Transition Policy**
+### **9.22.10 Financial Continuity and Transition Policy**
 
 **Policy Identifier: FIN-POL-008**
 
@@ -11114,7 +11114,7 @@ The Financial Continuity and Transition Policy establishes requirements for pres
 
 Financial continuity should not depend on a departing director, administrator, or management company continuing to provide voluntary assistance.
 
-### **5.22.11 Administrative Compensation and Reimbursement Policy**
+### **9.22.11 Administrative Compensation and Reimbursement Policy**
 
 **Policy Identifier: FIN-POL-009**
 
@@ -11142,7 +11142,7 @@ Compensation arrangements should not establish exclusive control over financial 
 
 Detailed director compensation requirements are addressed in Chapter 11 — Board Compensation and Accountability.
 
-### **5.22.12 Financial Governance Calendar Policy**
+### **9.22.12 Financial Governance Calendar Policy**
 
 **Policy Identifier: FIN-POL-010**
 
@@ -11165,7 +11165,7 @@ The Financial Governance Calendar Policy establishes recurring administrative re
 
 The calendar should establish recurring institutional responsibilities rather than rely on individual directors to remember administrative deadlines.
 
-### **5.22.13 Standard Financial Policy Structure**
+### **9.22.13 Standard Financial Policy Structure**
 
 Each financial policy should follow a standardized document structure to improve consistency, interpretation, administration, and institutional continuity.
 
@@ -11262,7 +11262,7 @@ Financial policies should clearly distinguish mandatory requirements from recomm
 
 Terms such as _shall_ and _must_ should generally identify adopted mandatory requirements, while _should_ and _may_ should identify recommendations or permitted discretion.
 
-### **5.22.14 Financial Policy Development and Approval**
+### **9.22.14 Financial Policy Development and Approval**
 
 Financial policies should be developed through a standardized process that evaluates operational requirements, legal authority, financial consequences, and implementation feasibility.
 
@@ -11306,7 +11306,7 @@ Financial policy adoption should comply with applicable meeting, voting, notice,
 
 A policy should not become effective merely because an individual director or administrator introduces a new administrative practice.
 
-### **5.22.15 Financial Policy Exceptions**
+### **9.22.15 Financial Policy Exceptions**
 
 Financial policies should establish appropriate exception procedures for circumstances in which ordinary requirements cannot reasonably be followed.
 
@@ -11329,7 +11329,7 @@ Policy exceptions should not override statutory requirements, enforceable govern
 
 Repeated exceptions involving the same financial activity may indicate that the policy requires revision or that administrative compliance has deteriorated.
 
-### **5.22.16 Financial Policy Review and Revision Control**
+### **9.22.16 Financial Policy Review and Revision Control**
 
 The association should review its financial policies at least annually and following material changes in legal requirements, financial conditions, operational responsibilities, or administrative technology.
 
@@ -11348,7 +11348,7 @@ Superseded policies should be retained according to the association’s records 
 
 Financial policies should not be retroactively modified to justify previously unauthorized transactions or conceal historical policy violations.
 
-### **5.22.17 Financial Policy Compliance Monitoring**
+### **9.22.17 Financial Policy Compliance Monitoring**
 
 The association should monitor compliance with adopted financial policies through regular reporting, independent verification, financial reviews, and documented corrective actions.
 
@@ -11376,7 +11376,7 @@ The board should distinguish intentional violations from administrative errors, 
 
 Corrective actions should address both the identified deficiency and its underlying cause.
 
-### **5.22.18 Recommended Financial Policy Adoption Checklist**
+### **9.22.18 Recommended Financial Policy Adoption Checklist**
 
 The following checklist provides a practical framework for establishing the association’s financial policy system.
 
@@ -11488,7 +11488,7 @@ Policy adoption should be followed by administrative implementation, personnel t
 
 A written policy that is not implemented provides limited institutional protection.
 
-### **5.22.19 Integration With Other Association Governance Policies**
+### **9.22.19 Integration With Other Association Governance Policies**
 
 Financial policies should operate as part of the association’s comprehensive governance framework rather than exist as isolated administrative documents.
 
@@ -11511,7 +11511,7 @@ The association should avoid maintaining contradictory or unnecessarily duplicat
 
 Where multiple policies address related responsibilities, cross-references should establish their relationships and applicable requirements.
 
-### **5.22.20 Financial Policies as Institutional Safeguards**
+### **9.22.20 Financial Policies as Institutional Safeguards**
 
 Financial policies establish the permanent institutional expectations governing the association’s financial resources.
 
@@ -11570,7 +11570,7 @@ Policies should protect the association from inappropriate decisions while also 
 **Financial policies should govern the office rather than the individual occupying it. Directors may change, administrators may be replaced, and management arrangements may evolve, but the association’s commitment to financial responsibility, transparency, institutional independence, and homeowner accountability should remain consistent.**
 
 
-## **5.23 Implementation Checklist**
+## **9.23 Implementation Checklist**
 
 The following implementation checklist consolidates the banking, cash management, investment, reserve funding, financial oversight, and institutional continuity practices established throughout Chapter 5.
 
@@ -11578,7 +11578,7 @@ The association should use this checklist to evaluate its existing financial gov
 
 Each activity should have an assigned responsible individual, an established completion date, and supporting documentation demonstrating implementation. Completion should be based on independently verifiable evidence rather than verbal assurances.
 
-### **5.23.1 Banking Structure and Institutional Ownership**
+### **9.23.1 Banking Structure and Institutional Ownership**
 
 ☐ Verify that all financial accounts are registered in the association’s legal name.
 
@@ -11600,7 +11600,7 @@ Each activity should have an assigned responsible individual, an established com
 
 ☐ Establish a competitive banking relationship review schedule.
 
-### **5.23.2 Cash Management and Operating Liquidity**
+### **9.23.2 Cash Management and Operating Liquidity**
 
 ☐ Establish minimum operating liquidity requirements.
 
@@ -11622,7 +11622,7 @@ Each activity should have an assigned responsible individual, an established com
 
 ☐ Ensure replacement reserves are not used as an unauthorized operating subsidy.
 
-### **5.23.3 Financial Internal Controls**
+### **9.23.3 Financial Internal Controls**
 
 ☐ Adopt a formal Financial Internal Control Policy.
 
@@ -11652,7 +11652,7 @@ Each activity should have an assigned responsible individual, an established com
 
 ☐ Establish financial exception reporting and corrective action procedures.
 
-### **5.23.4 Reserve Planning and Funding**
+### **9.23.4 Reserve Planning and Funding**
 
 ☐ Confirm the association’s maintenance and replacement responsibilities.
 
@@ -11686,7 +11686,7 @@ Each activity should have an assigned responsible individual, an established com
 
 ☐ Schedule future professional reserve study updates.
 
-### **5.23.5 Investment Management**
+### **9.23.5 Investment Management**
 
 ☐ Adopt a formal Investment Policy Statement.
 
@@ -11720,7 +11720,7 @@ Each activity should have an assigned responsible individual, an established com
 
 ☐ Review investment policy compliance annually.
 
-### **5.23.6 Financial Oversight and Reporting**
+### **9.23.6 Financial Oversight and Reporting**
 
 ☐ Establish a standardized monthly financial reporting package.
 
@@ -11752,7 +11752,7 @@ Each activity should have an assigned responsible individual, an established com
 
 ☐ Obtain independent professional financial assistance where necessary.
 
-### **5.23.7 Financial Transparency and Records Management**
+### **9.23.7 Financial Transparency and Records Management**
 
 ☐ Establish an association-controlled digital financial archive.
 
@@ -11786,7 +11786,7 @@ Each activity should have an assigned responsible individual, an established com
 
 ☐ Verify compliance with applicable records retention and disclosure requirements.
 
-### **5.23.8 Fraud Prevention and Financial Risk Management**
+### **9.23.8 Fraud Prevention and Financial Risk Management**
 
 ☐ Conduct a financial fraud risk assessment.
 
@@ -11816,7 +11816,7 @@ Each activity should have an assigned responsible individual, an established com
 
 ☐ Provide financial control and fraud prevention training.
 
-### **5.23.9 Administrative Personnel and Compensation**
+### **9.23.9 Administrative Personnel and Compensation**
 
 ☐ Identify recurring financial administrative responsibilities.
 
@@ -11842,7 +11842,7 @@ Each activity should have an assigned responsible individual, an established com
 
 ☐ Establish qualified backup administrative arrangements.
 
-### **5.23.10 Financial Continuity and Succession**
+### **9.23.10 Financial Continuity and Succession**
 
 ☐ Document financial authority and signatory succession procedures.
 
@@ -11872,7 +11872,7 @@ Each activity should have an assigned responsible individual, an established com
 
 ☐ Establish formal financial transition acknowledgment procedures.
 
-### **5.23.11 Financial Policy Adoption**
+### **9.23.11 Financial Policy Adoption**
 
 ☐ Adopt FIN-POL-001 — Banking Policy.
 
@@ -11902,7 +11902,7 @@ Each activity should have an assigned responsible individual, an established com
 
 ☐ Establish annual policy review requirements.
 
-### **5.23.12 Recurring Financial Governance**
+### **9.23.12 Recurring Financial Governance**
 
 | Frequency                     | Implementation requirement                                                       |
 | ----------------------------- | -------------------------------------------------------------------------------- |
@@ -11922,7 +11922,7 @@ Each activity should have an assigned responsible individual, an established com
 | Upon leadership change        | ☐ Update financial authority, access permissions, and institutional records.     |
 | Upon material financial event | ☐ Evaluate financial consequences and implement appropriate corrective actions.  |
 
-### **5.23.13 Recommended Implementation Roadmap**
+### **9.23.13 Recommended Implementation Roadmap**
 
 The association should prioritize implementation activities according to financial risk, operational necessity, and administrative readiness.
 
@@ -11968,7 +11968,7 @@ Not every financial improvement must be implemented simultaneously. However, act
 
 Illustrative implementation schedule. Urgent financial risks and applicable legal or contractual deadlines take precedence.
 
-### **5.23.14 Implementation Readiness Assessment**
+### **9.23.14 Implementation Readiness Assessment**
 
 The board may use the following assessment to evaluate the maturity of its financial governance framework.
 
@@ -12087,7 +12087,7 @@ Copy assessmentReset
 
 This proposed internal assessment is not an independent audit, legal compliance certification, or standardized industry maturity rating. Critical control deficiencies require attention regardless of the overall score.
 
-### **5.23.15 Implementation Documentation and Accountability**
+### **9.23.15 Implementation Documentation and Accountability**
 
 The association should maintain a centralized implementation register to document financial governance improvements and unresolved deficiencies.
 
@@ -12110,7 +12110,7 @@ Implementation activities should be classified as not started, in progress, pend
 
 A financial safeguard should not be considered fully implemented merely because a policy has been adopted. The association should verify that the policy is operational, understood by responsible personnel, consistently followed, and supported by appropriate financial records.
 
-### **5.23.16 Implementation and Continuous Improvement**
+### **9.23.16 Implementation and Continuous Improvement**
 
 The implementation checklist should remain an active governance instrument rather than a one-time administrative exercise.
 
@@ -12149,7 +12149,7 @@ Incoming directors should receive the current implementation register as part of
 **The objective of financial governance implementation is not simply to complete a checklist. It is to establish a permanent institutional capability to protect association assets, fund current and future obligations, maintain transparent financial records, and continuously improve financial performance regardless of changes in leadership.**
 
 
-## **5.24 Chapter Summary**
+## **9.24 Chapter Summary**
 
 Sound banking practices, conservative investment management, adequate reserve funding, and independent financial oversight establish the financial foundation of a sustainable homeowners association. These responsibilities extend beyond maintaining positive account balances or generating investment income. They require a coordinated financial governance system that protects homeowner contributions, anticipates future obligations, controls financial risk, and preserves institutional knowledge.
 

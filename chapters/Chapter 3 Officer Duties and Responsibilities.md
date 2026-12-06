@@ -1,4 +1,4 @@
-## 2.5 Officer Duties and Responsibilities
+## 3 Officer Duties and Responsibilities
 
 Effective association governance requires a clear distribution of responsibilities among directors and officers. Establishing defined roles promotes organizational efficiency, strengthens internal controls, prevents excessive concentration of authority, and ensures accountability for the administration of association affairs.
 
@@ -25,7 +25,7 @@ The following subsections establish recommended responsibilities, authority limi
 The objective is to establish an organizational structure founded upon distributed responsibilities, collective authority, independent judgment, and shared accountability.
 
 
-### 2.5.1 President
+### 3.5.1 President
 
 The president serves as the principal coordinating officer of the association and is responsible for facilitating effective governance, maintaining orderly Board operations, coordinating organizational responsibilities, and overseeing the implementation of authorized decisions.
 
@@ -574,7 +574,7 @@ The president leads the Board, the Board governs collectively, and the membershi
 The ultimate measure of presidential leadership is not the amount of authority exercised personally, but the ability to establish an organization that functions effectively through distributed responsibility, collective judgment, and institutional accountability.
 
 
-### 2.5.2 Vice President
+### 3.5.2 Vice President
 
 The vice president supports the president and the Board of Directors by coordinating assigned organizational responsibilities, overseeing delegated operational activities, facilitating strategic initiatives, and maintaining leadership continuity.
 
@@ -1207,7 +1207,7 @@ An effective vice president does not merely prepare to replace the president. An
 The presidency provides governance coordination, the vice presidency supports operational continuity, and both positions remain accountable to the collective authority of the Board.
 
 
-### 2.5.3 Secretary
+### 3.5.3 Secretary
 
 The secretary serves as the principal governance records officer of the association and is responsible for maintaining the accuracy, integrity, accessibility, security, and continuity of its official organizational records.
 
@@ -2102,7 +2102,7 @@ Directors may change, management companies may be replaced, policies may evolve,
 A well-governed association should never have to reconstruct its institutional history from the personal recollections of former directors.
 
 
-### 2.5.4 Treasurer
+### 3.5.4 Treasurer
 
 The treasurer serves as the principal financial officer of the association and is responsible for overseeing financial administration, accounting accuracy, budget performance, banking relationships, investment management, reserve funding, and financial accountability.
 
@@ -2880,7 +2880,7 @@ A recommended corrective action process includes:
 
 Potential corrective measures may include accounting adjustments, recovery of erroneous payments, contract renegotiation, expenditure reductions
 
-### 2.5.5 Member at Large
+### 3.5.5 Member at Large
 
 The Member at Large, also commonly referred to as a Director at Large, serves as a full participating member of the Board of Directors and contributes to collective governance through independent judgment, membership representation, organizational oversight, and institutional accountability.
 
@@ -3755,11 +3755,11 @@ The Member at Large helps ensure that accountability remains an active instituti
 
 
 
-## 2.6 Board Meetings and Member Meetings
+## 3.6 Board Meetings and Member Meetings
 
 Meetings are the formal means through which governance authority is exercised. They require appropriate notice, a clear purpose, quorum, and accurate records.
 
-### 2.6.1 Board Meetings
+### 3.6.1 Board Meetings
 
 A standard agenda is:
 
@@ -3781,11 +3781,11 @@ A standard agenda is:
 
 Section 515B.3-103 addresses executive-board meetings, openness, and exceptions. Review the law before closed sessions or action outside a meeting.
 
-### 2.6.2 Annual Membership Meetings
+### 3.6.2 Annual Membership Meetings
 
 Annual meetings facilitate director elections, financial reporting, budgets, proposed amendments, and membership decisions. Section 515B.3-108 addresses association meetings.
 
-### 2.6.3 Special Membership Meetings
+### 3.6.3 Special Membership Meetings
 
 A special meeting addresses identified matters outside the annual meeting. Section 515B.3-108 includes a member-petition mechanism involving 20 percent of votes, subject to statutory and governing-document requirements.
 

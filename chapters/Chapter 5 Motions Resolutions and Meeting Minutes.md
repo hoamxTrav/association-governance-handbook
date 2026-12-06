@@ -1,8 +1,8 @@
-## 2.8 Motions, Resolutions, and Meeting Minutes
+## 5 Motions, Resolutions, and Meeting Minutes
 
 A motion proposes action; a resolution formally records an approved decision, particularly policies, delegations, and major administrative matters.
 
-### 2.8.1 Standard Motion Procedure
+### 5.8.1 Standard Motion Procedure
 
 A motion is a formal proposal presented to an authorized governing body for consideration, deliberation, and potential adoption.
 
@@ -1222,7 +1222,7 @@ A well-constructed motion identifies not only what the association has decided t
 Collective authorization should be clear enough to guide implementation and sufficiently documented to support institutional accountability.
 
 
-### 2.8.2 Classification and Types of Motions
+### 5.8.2 Classification and Types of Motions
 
 Motions provide the formal mechanisms through which an authorized governing body introduces organizational business, modifies pending proposals, resolves procedural questions, administers meetings, and exercises collective decision-making authority.
 
@@ -2356,7 +2356,7 @@ The purpose of parliamentary procedure is not to establish technical superiority
 
 Its purpose is to ensure that collective authority is exercised through an orderly, understandable, fair, and accountable process.
 
-### 2.8.3 Formal Resolutions
+### 5.8.3 Formal Resolutions
 
 A formal resolution is a documented declaration of a decision, authorization, policy, or organizational position adopted by an authorized governing body.
 
@@ -3680,7 +3680,7 @@ Directors and officers occupy their positions temporarily. The lawful decisions 
 
 Formal resolutions transform collective decisions into enduring institutional knowledge.
 
-### 2.8.4 Meeting Minutes
+### 5.8.4 Meeting Minutes
 
 Meeting minutes constitute the official institutional record of the proceedings, decisions, authorizations, and significant procedural activities of an association's governing bodies.
 
@@ -5279,7 +5279,7 @@ The purpose of meeting minutes is not to establish that the association was gove
 
 Their purpose is to establish a reliable institutional record of how the association was actually governed.
 
-### 2.8.5 Approval, Correction, and Amendment of Minutes
+### 5.8.5 Approval, Correction, and Amendment of Minutes
 
 The approval, correction, and amendment of meeting minutes represent essential administrative controls for maintaining accurate institutional records, representative accountability, procedural integrity, and organizational continuity.
 
@@ -6575,7 +6575,7 @@ Credibility is established by demonstrating that identified errors are openly ev
 
 Correcting the historical record strengthens institutional integrity. Rewriting history to conceal organizational conduct undermines it.
 
-### 2.8.6 Resolution and Decision Registers
+### 5.8.6 Resolution and Decision Registers
 
 Resolution and decision registers provide a centralized institutional framework for identifying, organizing, monitoring, and preserving the significant governing decisions of an association.
 
@@ -7828,7 +7828,7 @@ The authority of the association should remain identifiable regardless of who cu
 
 A governing decision should not disappear from institutional awareness merely because the meeting has adjourned, the responsible officer has resigned, or the management agreement has terminated.
 
-### 2.8.7 Implementation and Action Item Management
+### 5.8.7 Implementation and Action Item Management
 
 Implementation and action item management establish the administrative framework through which authorized governing decisions are translated into measurable organizational activities and completed responsibilities.
 
@@ -9279,7 +9279,7 @@ A governing decision establishes what the association intends and authorizes. Im
 
 Institutional accountability requires that the relationship between those two conditions remain visible, measurable, and independently verifiable.
 
-### 2.8.8 Records Preservation, Accessibility, and Institutional Accountability
+### 5.8.8 Records Preservation, Accessibility, and Institutional Accountability
 
 Records preservation, accessibility, and institutional accountability establish the administrative framework through which an association maintains its organizational history, demonstrates lawful governing authority, protects membership rights, and preserves institutional knowledge.
 

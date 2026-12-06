@@ -1,6 +1,6 @@
-## 2.7 Voting, Quorum, and Decision-Making
+## 4 Voting, Quorum, and Decision-Making
 
-### 2.7.1 Voting Rights
+### 4.7.1 Voting Rights
 
 Voting rights represent a fundamental component of representative association governance. Through authorized voting procedures, members elect directors, consider governing document amendments, authorize certain financial obligations, and exercise other governing powers reserved to the membership.
 
@@ -993,7 +993,7 @@ Directors are entrusted with administering those rights, not independently deter
 A homeowner's voting rights should be determined by applicable law and governing documents, not by whether the homeowner agrees with those currently exercising governing authority.
 
 
-### 2.7.2 Quorum
+### 4.7.2 Quorum
 
 Quorum represents the minimum participation required for an authorized governing body to conduct particular organizational business.
 
@@ -2342,7 +2342,7 @@ Quorum establishes the authority to proceed. Voting thresholds establish the aut
 A well-governed association should ensure that every significant collective decision can be traced to sufficient representation, lawful authority, appropriate voting procedures, and accurate institutional documentation.
 
 
-### 2.7.3 Voting Thresholds
+### 4.7.3 Voting Thresholds
 
 Voting thresholds establish the minimum affirmative voting support necessary for an authorized governing body to approve a proposed organizational action.
 
@@ -3753,7 +3753,7 @@ Effective representative governance requires more than obtaining sufficient supp
 Quorum establishes sufficient representation. Voting thresholds establish sufficient authorization. Governing law establishes the limits of both.
 
 
-### 2.7.4 Proxies and Written Ballots
+### 4.7.4 Proxies and Written Ballots
 
 Proxies, written ballots, absentee ballots, and other authorized voting arrangements provide mechanisms through which association members may exercise their voting rights without necessarily participating in person during formal membership proceedings.
 
@@ -5386,7 +5386,7 @@ A proxy delegates the exercise of voting authority. A written ballot directly ex
 
 Representative governance should remain accessible to the entire eligible membership, not merely those individuals who are able to attend a meeting in person.
 
-### 2.7.5 Voting Methods and Procedures
+### 4.7.5 Voting Methods and Procedures
 
 Voting methods establish the administrative mechanisms through which directors, homeowners, and authorized representatives exercise their governing authority.
 
@@ -6585,7 +6585,7 @@ An effective voting procedure should allow every authorized participant to under
 
 A vote should resolve the organizational question presented. The voting procedure itself should not become a mechanism for determining the outcome.
 
-### 2.7.6 Abstentions, Recusals, and Conflicts of Interest
+### 4.7.6 Abstentions, Recusals, and Conflicts of Interest
 
 Abstentions, recusals, and conflicts of interest represent important considerations in association voting procedures, fiduciary responsibilities, ethical governance, and institutional accountability.
 
@@ -7833,7 +7833,7 @@ The responsibility of elected leadership is to exercise independent judgment whe
 The existence of a conflict is not necessarily a failure of governance. The concealment, improper administration, or exploitation of that conflict may be.
 
 
-### 2.7.7 Vote Counting, Verification, and Certification
+### 4.7.7 Vote Counting, Verification, and Certification
 
 Vote counting, verification, and certification represent the institutional processes through which individual voting selections are converted into accurately documented collective governance decisions.
 
@@ -9279,7 +9279,7 @@ Representative governance requires more than allowing members to vote. It requir
 The authority of a certified decision derives from the governing framework and the legitimate votes cast under that framework, not from the personal approval of those responsible for administering the process.
 
 
-### 2.7.8 Tied Votes, Failed Motions, and Reconsideration
+### 4.7.8 Tied Votes, Failed Motions, and Reconsideration
 
 Tied votes, failed motions, and reconsideration procedures represent important components of collective decision-making, institutional accountability, and organizational adaptability.
 
@@ -10906,7 +10906,7 @@ Collective governance requires both respect for established decisions and the la
 Institutional integrity is demonstrated not by an organization's inability to make mistakes, but by its ability to identify, document, correct, and learn from them.
 
 
-### 2.7.9 Voting Disputes and Procedures
+### 4.7.9 Voting Disputes and Procedures
 
 Voting disputes and procedural challenges represent important mechanisms for protecting representative governance, membership rights, procedural integrity, and institutional accountability.
 

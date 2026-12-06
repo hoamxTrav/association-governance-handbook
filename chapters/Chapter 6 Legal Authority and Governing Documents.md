@@ -1,4 +1,4 @@
-## ## 2.9 Legal Authority and Governing Documents
+## ## 6 Legal Authority and Governing Documents
 
 The authority of a homeowners association arises from applicable law and its governing documents. Neither the Board of Directors, individual officers, management companies, nor the membership collectively possesses unrestricted governing authority.
 
@@ -20,7 +20,7 @@ This hierarchy represents a practical interpretive framework rather than an abso
 
 A Board resolution, policy, or administrative procedure cannot independently create authority that is inconsistent with controlling law or governing documents.
 
-### 2.9.1 Minnesota Common Interest Ownership Act
+### 6.9.1 Minnesota Common Interest Ownership Act
 
 The Minnesota Common Interest Ownership Act (MCIOA), codified under Minnesota Statutes Chapter 515B, establishes the principal legal framework governing many Minnesota common interest communities.
 
@@ -77,7 +77,7 @@ A unanimous Board vote does not substitute for required membership approval, ind
 
 Historical administrative practices do not independently establish lawful authority.
 
-### 2.9.2 Minnesota Nonprofit Corporation Act
+### 6.9.2 Minnesota Nonprofit Corporation Act
 
 Many Minnesota homeowners associations are organized as nonprofit corporations under Minnesota Statutes Chapter 317A.
 
@@ -142,7 +142,7 @@ Detailed legal interpretation, legislative monitoring, insurance, liability, enf
 
 Authority must precede authorization. A majority vote establishes collective approval, but it cannot independently create a power that the association does not lawfully possess.
 
-## 2.10 Conflicts of Interest and Ethical Governance
+## 6.10 Conflicts of Interest and Ethical Governance
 
 Ethical governance requires directors, officers, committee members, and authorized representatives to exercise organizational authority in the best interests of the association rather than for personal, professional, political, or financial advantage.
 
@@ -339,7 +339,7 @@ The association's governing authority should never become an instrument of perso
 Directors are entrusted with authority to serve the association, not authority to serve themselves.
 
 
-## 2.11 Board Compensation and Volunteer Service
+## 6.11 Board Compensation and Volunteer Service
 
 Homeowners associations traditionally rely on volunteer directors to fulfill governance responsibilities. However, volunteer service is not the only organizational model available to an association.
 
@@ -478,7 +478,7 @@ Detailed compensation models, service documentation, approval procedures, perfor
 Compensation is a mechanism for recognizing authorized service. It is not an entitlement associated with governing authority.
 
 
-## 2.12 Delegation, Committees, and Operational Management
+## 6.12 Delegation, Committees, and Operational Management
 
 Effective association governance requires a clear distinction between governing authority and operational responsibility. The Board of Directors establishes organizational priorities, approves expenditures, adopts policies, and provides oversight. Officers, committees, employees, volunteers, contractors, and management companies perform authorized operational activities.
 
@@ -652,7 +652,7 @@ Delegation should be capable of modification or termination through the applicab
 
 Outstanding responsibilities should remain identifiable when delegated authority is transferred or terminated.
 
-### 2.12.1 Continuity and Succession
+### 6.12.1 Continuity and Succession
 
 Institutional continuity requires the association to remain operational regardless of changes in directors, officers, committee members, volunteers, management companies, or other administrative representatives.
 
@@ -711,7 +711,7 @@ Delegation distributes responsibility without surrendering accountability. Succe
 Institutional knowledge belongs to the association and should remain available to those lawfully entrusted with its future administration.
 
 
-## 2.13 Governance Accountability and Member Participation
+## 6.13 Governance Accountability and Member Participation
 
 Effective association governance depends on a meaningful relationship between the Board of Directors and the membership. Directors exercise representative governing authority while remaining accountable to the association and its members.
 
@@ -836,7 +836,7 @@ Similarly, the Board should not characterize legitimate financial questions, rec
 
 Effective accountability requires respect for both representative governing authority and lawful membership oversight.
 
-### 2.13.1 Addressing Member Concerns
+### 6.13.1 Addressing Member Concerns
 
 The association should maintain consistent and accessible procedures for receiving, evaluating, responding to, and resolving homeowner concerns.
 
@@ -967,7 +967,7 @@ The Board governs on behalf of the association. The membership participates in s
 A healthy association does not measure its success by the absence of criticism, but by its ability to receive criticism, evaluate concerns fairly, correct identified deficiencies, and continue governing effectively.
 
 
-## 2.14 Practical Governance Checklist
+## 6.14 Practical Governance Checklist
 
 The following checklist provides a practical framework for evaluating the association's governance structure, administrative responsibilities, decision-making procedures, and institutional accountability.
 
@@ -1258,7 +1258,7 @@ This checklist represents a practical governance assessment framework. Each item
 The purpose of governance assessment is continuous institutional improvement rather than the assignment of personal blame.
 
 
-## 2.15 Chapter Summary
+## 6.15 Chapter Summary
 
 Effective association governance establishes the foundation upon which all financial, administrative, and operational responsibilities depend. A homeowners association functions most effectively when authority is clearly defined, responsibilities are appropriately distributed, decisions are lawfully authorized, and organizational performance remains subject to meaningful accountability.
 
