@@ -104,7 +104,7 @@ History: 1941 c 492 s 1; 1988 c 479 s 5
 
 Each act, except one making appropriations, enacted finally at any session of the legislature takes effect on August 1 next following its final enactment, unless a different date is specified in the act. A special law required to be approved by the local government unit affected before it goes into effect becomes effective as to the approving unit the day following the day on which the certificate of approval prescribed by section
 
-### 645.021 is filed with the secretary of state, unless a later date is specified in the act. When approval of such
+645.021 is filed with the secretary of state, unless a later date is specified in the act. When approval of such
 
 a special law is required by two or more local government units before it may become effective, the day after the day when the last of the required certificates is filed is the effective date, unless a later date is specified in the act.
 
